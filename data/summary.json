@@ -1,26 +1,26 @@
 {
-  "records": 60,
+  "records": 59,
   "rarity": {
-    "传说": 46,
+    "传说": 45,
     "史诗": 14
   },
   "stars": {
     "5": 12,
-    "6": 30,
+    "6": 32,
     "6*": 3,
     "5*": 7,
-    "—": 8
+    "—": 5
   },
   "level": {
     "50": 19,
-    "60": 33,
-    "50*": 2,
-    "—": 6
+    "60": 35,
+    "50*": 1,
+    "—": 4
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 33,
+    "—": 32,
     "A4*": 1,
     "A0": 4,
     "A0*": 1,
@@ -32,15 +32,15 @@
   },
   "skills": {
     "满级": 22,
-    "—": 23,
+    "—": 22,
     "未满": 9,
     "基本满": 6
   },
   "role_rows": [
     [
       "战士",
+      14,
       13,
-      12,
       1,
       7,
       4
@@ -55,8 +55,8 @@
     ],
     [
       "射手",
-      9,
       8,
+      7,
       1,
       6,
       6
@@ -66,7 +66,7 @@
       9,
       5,
       4,
-      3,
+      5,
       4
     ],
     [
@@ -87,8 +87,8 @@
     ],
     [
       "待核实",
-      2,
-      2,
+      1,
+      1,
       0,
       0,
       0
@@ -111,7 +111,7 @@
       "噩梦议会",
       11,
       "托罗多",
-      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、哈苏（Hatssut）、巴拉隆、贪婪"
+      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、骷洛维兹、巴拉隆、贪婪"
     ],
     [
       "诅咒神教",
@@ -151,45 +151,43 @@
     ],
     [
       "待核实",
-      2,
+      1,
       "—",
-      "古洛维茨、杰诺斯"
+      "杰诺斯"
     ]
   ],
   "exclusive_current": 10,
   "exclusive_historical": 1,
   "lord_records": 7,
   "ownership_review": {
-    "historical": [
-      "哈苏（Hatssut）"
-    ],
+    "historical": [],
     "possible_duplicate": [
       "杰诺斯"
     ]
   },
   "coverage": {
     "stars": {
-      "current": 42,
+      "current": 44,
       "historical": 10,
-      "unknown": 8,
+      "unknown": 5,
       "approximate": 0
     },
     "level": {
-      "current": 52,
-      "historical": 2,
-      "unknown": 6,
+      "current": 54,
+      "historical": 1,
+      "unknown": 4,
       "approximate": 0
     },
     "awakening": {
       "current": 19,
       "historical": 8,
-      "unknown": 33,
+      "unknown": 32,
       "approximate": 0
     },
     "skills": {
       "current": 31,
       "historical": 0,
-      "unknown": 23,
+      "unknown": 22,
       "approximate": 6
     }
   }

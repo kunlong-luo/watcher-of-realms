@@ -557,15 +557,15 @@
   {
     "name": "托罗多",
     "rarity": "传说",
-    "stars": "—",
-    "level": "50*",
+    "stars": "6",
+    "level": "60",
     "awakening": "—",
     "skills": "—",
     "exclusive_artifact": "—",
     "role": "守护者",
     "factions": "噩梦议会",
     "lord_of": "噩梦议会",
-    "notes": "10月截图等级",
+    "notes": "10月截图等级；2026-12-13 用户确认六星60级",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -587,15 +587,15 @@
   {
     "name": "哈尔兹王",
     "rarity": "传说",
-    "stars": "—",
-    "level": "—",
+    "stars": "6",
+    "level": "60",
     "awakening": "—",
     "skills": "—",
     "exclusive_artifact": "—",
     "role": "守护者",
     "factions": "北境王座",
     "lord_of": "北境王座",
-    "notes": "领主",
+    "notes": "领主；2026-12-13 用户确认六星；按六星60级约定",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -615,18 +615,18 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "古洛维茨",
+    "name": "骷洛维兹",
     "rarity": "传说",
     "stars": "—",
     "level": "—",
     "awakening": "—",
     "skills": "—",
     "exclusive_artifact": "—",
-    "role": "待核实",
-    "factions": "待核实",
+    "role": "战士",
+    "factions": "噩梦议会",
     "lord_of": "—",
-    "notes": "历史名单",
-    "classification_evidence": "译名待核实",
+    "notes": "用户确认骷髅战士；公开图鉴对应骷洛维兹 Clavicus；保留原传说品质记录，星级、等级待核。",
+    "classification_evidence": "2026-12-13 用户确认战士；中文图鉴与骨气之旅攻略交叉核实",
     "ownership_evidence": "现有档案记录"
   },
   {
@@ -673,21 +673,6 @@
     "notes": "2026-12-13用户确认六星60级、专属+13；觉醒、技能待核",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
-  },
-  {
-    "name": "哈苏（Hatssut）",
-    "rarity": "传说",
-    "stars": "—",
-    "level": "—",
-    "awakening": "—",
-    "skills": "—",
-    "exclusive_artifact": "—",
-    "role": "射手",
-    "factions": "噩梦议会",
-    "lord_of": "—",
-    "notes": "10月历史拥有记录；射手/噩梦",
-    "classification_evidence": "V1.2 分类，待游戏内核对",
-    "ownership_evidence": "历史拥有"
   },
   {
     "name": "伊德丽尔",

@@ -23,3 +23,7 @@
 
 18. 外部英雄关注目标只写入 data/recruitment-targets.json；未记录拥有不等于确认没有，可能已拥有的译名冲突单独标记。用户确认拥有后才修改主名录及实际阵容。
 19. 召唤优先级为条件式建议，禁止编造实时卡池、保底进度、材料余额或觉醒收益；游戏内规则优先，先用现有英雄解决机制缺口。
+
+20. V2.0 起以 docs/00-overview.md 与 docs/22-hero-index.md 为快速入口。账号进度以 account.json 为准，英雄培养以 heroes.json 为准，攻略与外部候选继续独立。
+21. 生成文件不得手动修改；编辑源 JSON 后运行 python scripts/rebuild.py、python scripts/rebuild.py --check、python scripts/validate.py。未生成的专项文章需同步；无法执行时披露限制。
+22. 新会话参考 docs/23-session-handoff.md；维护验收与已知缺口见 docs/24-maintenance-and-acceptance.md。不要为凑版本新增重复内容或猜测数据。

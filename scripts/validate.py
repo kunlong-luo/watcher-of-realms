@@ -100,3 +100,8 @@ for t in targets:
 for r in recruit['identity_review']:
     assert r['name'] in by_name and r['possible_english'].casefold() not in {t['english_name'].casefold() for t in targets}
 print('PASS: mechanism gaps, external target separation and identity review:',len(gaps),len(targets))
+
+# V2.0: check all generated views without modifying the repository.
+import subprocess, sys
+subprocess.run([sys.executable, str(root/'scripts/rebuild.py'), '--check'], check=True)
+print('PASS: generated views are current')

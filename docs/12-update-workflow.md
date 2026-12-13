@@ -19,3 +19,7 @@
 6. 验证远程 main；报告变更、未确认项及提交链接。
 
 疑似同名：杰诺斯/杰努斯、火箭枪/火尖枪、马尔丽/旧译名，须核实再合并。新增英雄不要直接套用其他英雄的觉醒或装备。禁止新增消耗资源余额模块。
+
+## V2.0 自动生成
+
+编辑主 JSON 后运行 `python scripts/rebuild.py`、`python scripts/rebuild.py --check`、`python scripts/validate.py`。手工同步未生成的专项文章和历史记录。详见 [维护验收](24-maintenance-and-acceptance.md)。新会话直接使用 [恢复指引](23-session-handoff.md)。

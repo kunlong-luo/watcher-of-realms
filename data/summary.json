@@ -19,15 +19,16 @@
     "50*": 9
   },
   "awakening": {
-    "A2": 2,
-    "A1": 2,
+    "A2*": 2,
+    "A1*": 4,
     "—": 35,
-    "A2*": 1,
-    "A4": 2,
-    "A1*": 3,
+    "A4*": 1,
     "A0*": 1,
     "A0": 2,
+    "A1": 1,
     "A5": 11,
+    "A2": 1,
+    "A4": 1,
     "A5*": 1
   },
   "skills": {
@@ -157,5 +158,40 @@
     ]
   ],
   "exclusive_current": 7,
-  "exclusive_historical": 1
+  "exclusive_historical": 1,
+  "lord_records": 7,
+  "ownership_review": {
+    "historical": [
+      "哈苏（Hatssut）"
+    ],
+    "possible_duplicate": [
+      "杰诺斯"
+    ]
+  },
+  "coverage": {
+    "stars": {
+      "current": 38,
+      "historical": 10,
+      "unknown": 12,
+      "approximate": 0
+    },
+    "level": {
+      "current": 24,
+      "historical": 9,
+      "unknown": 27,
+      "approximate": 0
+    },
+    "awakening": {
+      "current": 16,
+      "historical": 9,
+      "unknown": 35,
+      "approximate": 0
+    },
+    "skills": {
+      "current": 30,
+      "historical": 0,
+      "unknown": 24,
+      "approximate": 6
+    }
+  }
 }

@@ -10,3 +10,7 @@
 8. 不需要反复询问档案中已确认的信息。
 9. 原始 Word 仅用于追溯；后续以最新结构化数据及更新日志为准。
 10. 更新后运行 python scripts/validate.py，核对变更并提交 GitHub。
+
+11. 依据 docs/11-sources.md 区分用户确认、历史与公开图鉴；禁止把公开英雄图鉴当作账号持有证据。
+12. 领主席位不等于可部署英雄；地形限制、实测通关与候选分开记录。新尝试写入 docs/10-battle-log.md。
+13. 依据 docs/12-update-workflow.md 进行增量更新；同步 data/account.json 与账号进度。

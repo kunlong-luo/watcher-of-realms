@@ -18,4 +18,28 @@ for r in s['faction_rows']:
     assert len(hs)==r[1] and '、'.join(h['name'] for h in hs)==r[3]
 assert s['exclusive_current']==sum(h['exclusive_artifact']!='—' and '历史' not in h['exclusive_artifact'] for h in heroes)
 assert s['exclusive_historical']==sum('历史' in h['exclusive_artifact'] for h in heroes)
-print('PASS: CSV / JSON / summary consistency; records:',len(heroes))
+assert {r[0] for r in s['role_rows']} == {h['role'] for h in heroes}
+assert sum(r[1] for r in s['role_rows']) == len(heroes)
+assert {r[0] for r in s['faction_rows']} == {f for h in heroes for f in h['factions'].split('、')}
+assert s['lord_records'] == sum(h['lord_of'] != '—' for h in heroes)
+for h in heroes:
+    assert h['lord_of'] == '—' or h['lord_of'] in h['factions'].split('、')
+    assert h['rarity'] in ('传说','史诗')
+    assert h['stars'] in ('—', *[str(i)+suffix for i in range(1,7) for suffix in ('','*')])
+    assert h['awakening'] in ('—', *['A'+str(i)+suffix for i in range(6) for suffix in ('','*')])
+    assert h['skills'] in ('—','满级','未满','基本满')
+for r in s['faction_rows']:
+    lords = '、'.join(h['name'] for h in heroes if h['lord_of']==r[0])
+    assert r[2] == (lords or ('—' if r[0]=='待核实' else '未确认'))
+for k,v in s['coverage'].items():
+    expected = {'current':sum(h[k]!='—' and not h[k].endswith('*') and h[k]!='基本满' for h in heroes),
+                'historical':sum(h[k].endswith('*') for h in heroes),
+                'unknown':sum(h[k]=='—' for h in heroes),
+                'approximate':sum(h[k]=='基本满' for h in heroes)}
+    assert v == expected and sum(v.values()) == len(heroes), k
+assert s['ownership_review']['historical'] == [h['name'] for h in heroes if h['ownership_evidence']=='历史拥有']
+assert s['ownership_review']['possible_duplicate'] == [h['name'] for h in heroes if '疑似重复' in h['ownership_evidence']]
+account=json.loads((root/'data/account.json').read_text(encoding='utf-8'))
+assert isinstance(account['level'], int) and account['level']>0
+assert '账号等级 | '+str(account['level'])+'级' in (root/'docs/01-account.md').read_text(encoding='utf-8')
+print('PASS: CSV / JSON / summary / coverage / account consistency; records:',len(heroes))

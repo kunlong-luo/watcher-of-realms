@@ -58,3 +58,23 @@ for h,p in zip(heroes, profiles):
     assert set(p['gear']) == {'main','sub','sets','artifact'}
     assert p['sources'] and p['priority']
 print('PASS: profile coverage, status counts and role references')
+
+plans=json.loads((root/'data/lineup-plans.json').read_text(encoding='utf-8'))
+tasks=json.loads((root/'data/training-plan.json').read_text(encoding='utf-8'))
+by_name={h['name']:h for h in heroes}
+assert len({p['id'] for p in plans})==len(plans)
+assert len({t['id'] for t in tasks})==len(tasks)
+assert [t['rank'] for t in tasks]==list(range(1,len(tasks)+1))
+for p in plans:
+    assert p['status']=='候选待实测'
+    assert p['priority'] in ('P0','P1','P2','P3')
+    assert p['core'] and p['setup'] and p['test'] and p['gate'] and p['sources']
+    for k in ('lords','core','support','reserve'):
+        assert len(set(p[k]))==len(p[k]), (p['id'],k)
+        assert all(n in by_name for n in p[k]), (p['id'],k)
+    assert all(by_name[n]['lord_of']!='—' for n in p['lords'])
+    assert all(by_name[n]['ownership_evidence']=='现有档案记录' for n in p['core']+p['support'])
+for t in tasks:
+    assert all(n in by_name for n in t['heroes']), t['id']
+    assert t['condition'] and t['accept'] and t['resource']
+print('PASS: lineup references, lord candidates, evidence and training tasks:',len(plans),len(tasks))

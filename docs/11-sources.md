@@ -43,3 +43,20 @@
 | [WOR INDEX](https://worindex.com/) | 英文英雄名单、职业及阵营交叉核对；不证明中文映射 |
 | [Fastidious 英雄索引](https://fastidious.gg/heroes) | 补充英文检索入口 |
 | [AyumiLove 装备套装](https://ayumilove.net/WOR-GEAR-SETS-GUIDE/) | 装备属性和套装参考 |
+
+## V1.6 关卡与玩法资料
+
+以下为本次查到的公开攻略、地图及模式资料；部分社区Wiki页面直接打开受限，本次只使用检索可见摘要，不视作完整技能核验。实际地图和版本以游戏内为准。
+
+| 内容 | 来源 | 用途 |
+| --- | --- | --- |
+| 神器23 | [地面阵容攻略](https://www.youtube.com/watch?v=zjTVtPu-WO8) / [关卡地图](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) | 地形限制与公开关卡参考 |
+| 装备Ⅰ | [GR I](https://watcher-of-realms.fandom.com/wiki/Gear_Raid_I) | 重甲群怪、敌方回血与禁疗 |
+| 装备Ⅱ | [GR II](https://watcher-of-realms.fandom.com/wiki/Gear_Raid_II) / [22地图](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) | 承伤与撤退思路 |
+| 装备Ⅲ | [GR III](https://watcher-of-realms.fandom.com/wiki/Gear_Raid_III) / [22地图](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) | 对空及禁疗敌人 |
+| 地下城Ⅰ | [7关地图](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7) | 独立BOSS及波次 |
+| 地下城Ⅱ | [GD II](https://watcher-of-realms.fandom.com/wiki/Gear_Dungeon_II) / [7关地图](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7) | 旧版7–10关免疫词条，需当前版本确认 |
+| 地下城Ⅲ | [7关地图](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-6/stage-7) | 独立关卡机制 |
+| 每日公会BOSS | [Drake's Chasm](https://watcher-of-realms.fandom.com/wiki/Drake%27s_Chasm) | 每日伤害与奖励 |
+| 阵营试炼 | [Game Modes](https://minislop.studio/en/watcher-of-realms/modes) | 模式参考 |
+| 竞技场 | [Arena](https://watcher-of-realms.fandom.com/wiki/Arena) / [单体](https://watcher-of-realms.fandom.com/wiki/Single-Target_DPS_Arena) / [群体](https://watcher-of-realms.fandom.com/wiki/AoE_DPS_Arena) | 三种竞技场及费用策略 |

@@ -1,0 +1,979 @@
+{
+  "as_of": "2026-12-13",
+  "ranking": {
+    "importance_max": 60,
+    "training_max": 40,
+    "importance_method": "按当前副本推进、跨玩法及稀缺机制主观评估1–5分×12",
+    "training_method": "等级10、星级8、技能12（满12/基本满9/未满4）、觉醒5、专属5；未知不加分，不表示未培养；历史值用最近记录，保留原证据",
+    "tiers": "S 前15，A 16–35，B 其余；身份或持有不明不排名",
+    "tie_break": "重要性、练度、主名录顺序",
+    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，觉醒列只表示持有等级"
+  },
+  "heroes": [
+    {
+      "name": "孙悟空",
+      "importance": 60,
+      "training": 35.2,
+      "score": 95.2,
+      "rank": 2,
+      "tier": "S",
+      "special_skill": "分身协战、眩晕免疫目标转为额外伤害；满层破防后大招无视部分防御",
+      "exclusive_name": "如意金箍棒",
+      "exclusive_effect": "召唤分身额外回怒；强化增加伤害",
+      "key_awakening": "A1 首次大招使附近友军获得猴戏增益；A3 分身可触发眩晕/额外伤害",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/golden-cudgel"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "哪吒",
+      "importance": 55.2,
+      "training": 33,
+      "score": 88.2,
+      "rank": 12,
+      "tier": "S",
+      "special_skill": "切换武器；击杀缩短攻击间隔并延长大招",
+      "exclusive_name": "火尖枪",
+      "exclusive_effect": "切换武器叠加攻击",
+      "key_awakening": "A1 乾坤圈强化攻击附减速",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/fire-tipped-spear"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "奥伦",
+      "importance": 56.4,
+      "training": 30,
+      "score": 86.4,
+      "rank": 17,
+      "tier": "A",
+      "special_skill": "仲裁领主积攒神性发动审判，部署同阵营成员协同强化；竞技场费用降低",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/oren"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "瓦雷亚",
+      "importance": 54,
+      "training": 30,
+      "score": 84,
+      "rank": 21,
+      "tier": "A",
+      "special_skill": "候选 Valara：击退、降魔抗；大招对侵蚀目标附真实伤害",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/valara"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "艾吉奥",
+      "importance": 58.8,
+      "training": 37,
+      "score": 95.8,
+      "rank": 1,
+      "tier": "S",
+      "special_skill": "刺杀与信条叠层；大招期间可追加刺杀",
+      "exclusive_name": "奥迪托雷袖剑",
+      "exclusive_effect": "满级单体伤害+30%，未开大时普攻15%概率触发刺杀",
+      "key_awakening": "A1 刺杀倍率提高、致命本能后两次攻击必刺杀；A3 大招即触发致命本能",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/auditore-blade"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "关羽",
+      "importance": 49.2,
+      "training": 30,
+      "score": 79.2,
+      "rank": 25,
+      "tier": "A",
+      "special_skill": "大招位移；刀势层数影响击杀回怒",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 大招为附近友军增伤并给自身可叠加护盾",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/guan-yu"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "沃尔卡",
+      "importance": 57.6,
+      "training": 34,
+      "score": 91.6,
+      "rank": 6,
+      "tier": "S",
+      "special_skill": "友军普攻回血；强化攻击降低敌人伤害",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 友军再部署时间-25%；A3 大招期间回血翻倍",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/volka"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "塔林",
+      "importance": 56.4,
+      "training": 30,
+      "score": 86.4,
+      "rank": 18,
+      "tier": "A",
+      "special_skill": "地面/高台两种形态；高台强化攻击可驱散，地面形态改为践踏；荆棘护盾",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/talin"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "菈雅",
+      "importance": 57.6,
+      "training": 30,
+      "score": 87.6,
+      "rank": 13,
+      "tier": "S",
+      "special_skill": "守望领主：阵营成员受治疗后增伤；范围内友军开大触发治疗",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 延长大招增伤5秒；A3 大招也为自己回怒",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "阿斯莱特",
+      "importance": 58.8,
+      "training": 18,
+      "score": 76.8,
+      "rank": 27,
+      "tier": "A",
+      "special_skill": "邻近友军普攻命中回血；受其护盾保护时回血翻倍",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 深咬爆发强化并叠加暴伤",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/astrael"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "萨拉查",
+      "importance": 45.6,
+      "training": 18,
+      "score": 63.6,
+      "rank": 42,
+      "tier": "B",
+      "special_skill": "流血目标大招必暴；大招期间免伤，暴击自我回血",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/salazar"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "璐璐（露露）",
+      "importance": 49.2,
+      "training": 18,
+      "score": 67.2,
+      "rank": 38,
+      "tier": "B",
+      "special_skill": "大招可移动到空地并眩晕；闪避直接伤害；施加物理易伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 解锁第六段连击、击退及眩晕",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/lulu"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "罗莎莉亚",
+      "importance": 49.2,
+      "training": 18,
+      "score": 67.2,
+      "rank": 39,
+      "tier": "B",
+      "special_skill": "染色地块联动定身；大招击退群怪并减伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/rosalia"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "葛雷琴",
+      "importance": 43.2,
+      "training": 18,
+      "score": 61.2,
+      "rank": 44,
+      "tier": "B",
+      "special_skill": "大招免负面但持续耗自身生命；为附近非医师/坦克队友回怒，满能量加暴伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/gretchen"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "特维拉",
+      "importance": 45.6,
+      "training": 19,
+      "score": 64.6,
+      "rank": 41,
+      "tier": "B",
+      "special_skill": "候选 Veyrathia：单敌时强化暗焰攻击",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 单敌攻击倍率提高25%（对应身份待核）",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/veyrathia"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "范海辛",
+      "importance": 57.6,
+      "training": 32.6,
+      "score": 90.2,
+      "rank": 8,
+      "tier": "S",
+      "special_skill": "弩箭与巨斧联动；低血普通敌人斩杀，击杀回怒",
+      "exclusive_name": "Consecrated Edge（中文名待核）",
+      "exclusive_effect": "大招巨斧攻击补装4枚秘银弩箭",
+      "key_awakening": "A3 大招延长5秒；A5 大招攻击间隔缩短30%",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
+        "https://worindex.com/hero.php?h=dr-van-helsing"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "巴耶克",
+      "importance": 54,
+      "training": 33,
+      "score": 87,
+      "rank": 15,
+      "tier": "S",
+      "special_skill": "爆炸箭扩散，对空增伤，命中回怒",
+      "exclusive_name": "阿蒙霍特普之弓",
+      "exclusive_effect": "赛努标记敌人死亡引发邻近群伤",
+      "key_awakening": "A1 击杀回怒，空中目标死亡额外补爆炸箭；A3 标记斩杀联动额外箭",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/bayek",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/amenhoteps-bow"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "伊薇·弗莱",
+      "importance": 54,
+      "training": 32.6,
+      "score": 86.6,
+      "rank": 16,
+      "tier": "A",
+      "special_skill": "落地即爆发、穿透及对空增伤；落地标记减速",
+      "exclusive_name": "M1877雷神",
+      "exclusive_effect": "再部署时间-15秒；无相邻队友时额外攻击",
+      "key_awakening": "A1 延长大招并让装弹随攻速加快",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/evie-frye",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/m1877-thunderer"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "亚琪拉",
+      "importance": 56.4,
+      "training": 33.8,
+      "score": 90.2,
+      "rank": 9,
+      "tier": "S",
+      "special_skill": "冰冻/寒冬标记使导弹伤害翻倍；护盾下攻击为自己与邻近队友回怒",
+      "exclusive_name": "机核",
+      "exclusive_effect": "命中冰冻/寒冬标记敌人增加攻击",
+      "key_awakening": "A1 幻影部署即开大；A5 导弹变为多目标范围伤害",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/akira",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/mech-core"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "杰努斯",
+      "importance": 57.6,
+      "training": 30,
+      "score": 87.6,
+      "rank": 14,
+      "tier": "S",
+      "special_skill": "召唤凤凰及凤凰蛋，召唤满额时加快孵化并增加暴伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A2 部署立即召唤3只凤凰；A3 凤凰死亡回怒并可能再生蛋",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/janus-grismore"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "卡美特",
+      "importance": 57.6,
+      "training": 24,
+      "score": 81.6,
+      "rank": 23,
+      "tier": "A",
+      "special_skill": "击杀后魔法弹射其他敌人；诅咒触发额外爆发",
+      "exclusive_name": "法老王之冠",
+      "exclusive_effect": "大招范围伤害提升",
+      "key_awakening": "A1 击杀弹射多一目标；A3 大招射程扩大",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/pharaohs-pschent"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "索拉利斯",
+      "importance": 50.4,
+      "training": 22,
+      "score": 72.4,
+      "rank": 34,
+      "tier": "A",
+      "special_skill": "部署自带护盾，护盾强度转伤害；友军撤退/阵亡强化后续奥术风暴",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 风暴命中回怒；A3 风暴触发护盾",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/solaris-skyre"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "维尔娜",
+      "importance": 57.6,
+      "training": 24.6,
+      "score": 82.2,
+      "rank": 22,
+      "tier": "A",
+      "special_skill": "吸魂叠攻击，消耗灵魂增加普攻目标；斩杀与骨盾；普攻间隔特殊",
+      "exclusive_name": "Crown of Souls（中文名待核）",
+      "exclusive_effect": "灵魂汲取不再消耗灵魂",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/crown-of-souls"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "伊希尔卓拉",
+      "importance": 54,
+      "training": 26.2,
+      "score": 80.2,
+      "rank": 24,
+      "tier": "A",
+      "special_skill": "友军触发寒冬标记/冰冻时授予护盾；冰域联动",
+      "exclusive_name": "Staff of Everstill（中文名待核）",
+      "exclusive_effect": "晶盾触发时另授穿透提升",
+      "key_awakening": "A1 大招结束后下次天赋产生3个冰域；A3 普攻循环回怒",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/ysildra",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/staff-of-everstill"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "别西卜",
+      "importance": 55.2,
+      "training": 22,
+      "score": 77.2,
+      "rank": 26,
+      "tier": "A",
+      "special_skill": "召唤虫群聚怪减速、魔法易伤、诅咒队友范围减伤；激励及召唤物加速",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "赛雷菲娜",
+      "importance": 39.6,
+      "training": 19,
+      "score": 58.6,
+      "rank": 47,
+      "tier": "B",
+      "special_skill": "候选 Serephina：积蓄秘焰，大招三层齐发；强化攻击附诅咒",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/serephina"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "诺克图恩",
+      "importance": 44.4,
+      "training": 19,
+      "score": 63.4,
+      "rank": 43,
+      "tier": "B",
+      "special_skill": "大招扩射程、优先高防敌人；攻击概率附真实伤害",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/nocturne"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "勒西尔（乐希尔）",
+      "importance": 54,
+      "training": 19,
+      "score": 73,
+      "rank": 33,
+      "tier": "A",
+      "special_skill": "范围禁疗、叠沙蚀减速；死亡传递沙蚀",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "维诺玛",
+      "importance": 49.2,
+      "training": 19,
+      "score": 68.2,
+      "rank": 37,
+      "tier": "B",
+      "special_skill": "秘法领主降低阵营技能费用，所有友军首次部署获得怒气；诅咒减速",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 诅咒敌人死亡引发范围伤害",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "埃德尔",
+      "importance": 45.6,
+      "training": 15,
+      "score": 60.6,
+      "rank": 46,
+      "tier": "B",
+      "special_skill": "候选 Elddr：领主周期护盾，受盾阵营成员增攻；受伤自盾",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 雷霆状态给予邻近友军部分雷盾效果",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/elddr"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "伊迪丝",
+      "importance": 37.2,
+      "training": 15,
+      "score": 52.2,
+      "rank": 52,
+      "tier": "B",
+      "special_skill": "大招群体击退；击中多个敌人加快护盾充能",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/edith"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "卡丽丝特",
+      "importance": 37.2,
+      "training": 15,
+      "score": 52.2,
+      "rank": 53,
+      "tier": "B",
+      "special_skill": "击退叠加伤害，标记敌人移动时追加伤害",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 击退附眩晕",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/calista"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "林克斯",
+      "importance": 39.6,
+      "training": 15,
+      "score": 54.6,
+      "rank": 49,
+      "tier": "B",
+      "special_skill": "寒冬标记/冻结目标额外伤害；冻域与追击联动",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/lynx"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "克莉娅",
+      "importance": 37.2,
+      "training": 15,
+      "score": 52.2,
+      "rank": 54,
+      "tier": "B",
+      "special_skill": "候选 Kria：乌鸦召唤物强化，攻击附减速",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/kria"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "克博洛斯",
+      "importance": 38.4,
+      "training": 15,
+      "score": 53.4,
+      "rank": 51,
+      "tier": "B",
+      "special_skill": "首次部署减费，首次阵亡为法师减费；死亡留下持续伤害地块",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/cerberus"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "马尔里克",
+      "importance": 39.6,
+      "training": 15,
+      "score": 54.6,
+      "rank": 50,
+      "tier": "B",
+      "special_skill": "火球/暴雪双形态；持续同形态攻击触发额外元素技能",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/malrik"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "迈卡",
+      "importance": 36,
+      "training": 8.3,
+      "score": 44.3,
+      "rank": 55,
+      "tier": "B",
+      "special_skill": "大招魔抗穿透、羽焰暴伤叠层后翻倍",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/myca"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "托罗多",
+      "importance": 52.8,
+      "training": 8.3,
+      "score": 61.1,
+      "rank": 45,
+      "tier": "B",
+      "special_skill": "噩梦领主叠攻速，阵营普攻概率追加一击；每次部署可复活一次",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/torodor"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "艾瑞斯",
+      "importance": 50.4,
+      "training": 19,
+      "score": 69.4,
+      "rank": 36,
+      "tier": "B",
+      "special_skill": "候选 Aeris：地面魔法战士可对空，攻击叠增攻",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 普攻射程+1、降敌伤害、费用-2（对应身份待核）",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "哈尔兹王",
+      "importance": 55.2,
+      "training": 0,
+      "score": 55.2,
+      "rank": 48,
+      "tier": "B",
+      "special_skill": "北境领主周期给阵营及其他友军护盾；受盾阵营防御提升",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 大招盾扩及邻近友军；A2 阵营受盾提升",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "艾尔莉丝",
+      "importance": 56.4,
+      "training": 30,
+      "score": 86.4,
+      "rank": 19,
+      "tier": "A",
+      "special_skill": "单体治疗（用户确认）；若对应 Eirlys：范围免一次致死、在场友军回怒，护佑目标回怒更强",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "候选 A1 单体直接治疗联动护佑友军",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "古洛维茨",
+      "importance": null,
+      "training": 0,
+      "score": null,
+      "rank": null,
+      "tier": "待核",
+      "special_skill": "",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [],
+      "identity_status": "未映射"
+    },
+    {
+      "name": "杰诺斯",
+      "importance": null,
+      "training": 0,
+      "score": null,
+      "rank": null,
+      "tier": "待核",
+      "special_skill": "",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [],
+      "identity_status": "未映射"
+    },
+    {
+      "name": "亚洛特",
+      "importance": 39.6,
+      "training": 0,
+      "score": 39.6,
+      "rank": 57,
+      "tier": "B",
+      "special_skill": "候选 Knight Arlott：大招聚怪、眩晕、增阻挡，窗口内首次致死保命；燃烧联动自疗",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/knight-arlott"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "雷古拉斯",
+      "importance": 52.8,
+      "training": 20.6,
+      "score": 73.4,
+      "rank": 31,
+      "tier": "A",
+      "special_skill": "低血量触发免伤，每次部署一次；受击次数触发阻挡敌人群晕",
+      "exclusive_name": "Lionheart Pommel（中文名待核）",
+      "exclusive_effect": "部署阻挡+1；大招增加自身及范围友军生命上限",
+      "key_awakening": "A1 大招范围增防；A3 在场守护者减伤；A5 低血免伤触发时回满血",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/regulus",
+        "https://minislop.studio/en/watcher-of-realms/artifacts/lionheart-pommel"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "哈苏（Hatssut）",
+      "importance": null,
+      "training": 0,
+      "score": null,
+      "rank": null,
+      "tier": "待核",
+      "special_skill": "",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [],
+      "identity_status": "历史明确英文名"
+    },
+    {
+      "name": "伊德丽尔",
+      "importance": 57.6,
+      "training": 35,
+      "score": 92.6,
+      "rank": 5,
+      "tier": "S",
+      "special_skill": "大招扩展覆盖，可收割分路敌人；队友开大强化下一击",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 开大为队友回怒；A5 击杀延长大招3秒",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/idril"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "德洛丽丝",
+      "importance": 60,
+      "training": 35,
+      "score": 95,
+      "rank": 3,
+      "tier": "S",
+      "special_skill": "攻击激励为输出队友放大爆发",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 激励增强；A5 大招结束回怒触发率80%",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "哈洛",
+      "importance": 60,
+      "training": 35,
+      "score": 95,
+      "rank": 4,
+      "tier": "S",
+      "special_skill": "大招持续为范围内队友回怒",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 治疗自回怒；A5 每次开大叠加回怒效率",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "奥格拉",
+      "importance": 56.4,
+      "training": 35,
+      "score": 91.4,
+      "rank": 7,
+      "tier": "S",
+      "special_skill": "周期自盾；大招承伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A5 大招给相邻友军物理减伤",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "埃索尔德",
+      "importance": 56.4,
+      "training": 32,
+      "score": 88.4,
+      "rank": 10,
+      "tier": "S",
+      "special_skill": "北境领主周期给予同阵营护盾",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 大招按阻挡层数叠加自身护盾",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/isolde"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "梅利尔",
+      "importance": 56.4,
+      "training": 32,
+      "score": 88.4,
+      "rank": 11,
+      "tier": "S",
+      "special_skill": "防御倍率治疗；适合全地面近邻保护",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A5 在场恢复3名相邻友军生命",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/meriel"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "巴拉隆",
+      "importance": 43.2,
+      "training": 32,
+      "score": 75.2,
+      "rank": 28,
+      "tier": "A",
+      "special_skill": "候选 Baron：濒死保命与护盾",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A5 保命状态结束恢复50%生命",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/baron"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "贪婪",
+      "importance": 45.6,
+      "training": 28,
+      "score": 73.6,
+      "rank": 30,
+      "tier": "A",
+      "special_skill": "普攻特殊效果交替；大招与灵魂层数联动",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 特效交替；A5 大招同时触发两种特效",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/greed"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "劳雷尔",
+      "importance": 55.2,
+      "training": 29,
+      "score": 84.2,
+      "rank": 20,
+      "tier": "A",
+      "special_skill": "晋升后撤退/阵亡为范围内友军回怒；队友开大联动增伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 部署减费；A5 大招多一回怒目标",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/laurel"
+      ],
+      "identity_status": "高置信候选"
+    },
+    {
+      "name": "马尔丽",
+      "importance": 45.6,
+      "training": 29,
+      "score": 74.6,
+      "rank": 29,
+      "tier": "A",
+      "special_skill": "候选 Marri：减速与冰冻控场",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A4 再部署时间-10秒；A5 减速/冰冻延长1秒",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/marri"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "艾",
+      "importance": 44.4,
+      "training": 29,
+      "score": 73.4,
+      "rank": 32,
+      "tier": "A",
+      "special_skill": "候选 Ai：冰晶炸弹可增强、范围冻结",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 低增强炸弹多两个目标；A5 冻结延长",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/ai"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "奥西伦",
+      "importance": 37.2,
+      "training": 29,
+      "score": 66.2,
+      "rank": 40,
+      "tier": "B",
+      "special_skill": "候选 Osiren：地面持续伤害、低血目标增伤",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 击杀回怒；A5 击杀概率追加普攻",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/osiren"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "法伊琳",
+      "importance": 40.8,
+      "training": 29,
+      "score": 69.8,
+      "rank": 35,
+      "tier": "A",
+      "special_skill": "候选 Faelin：毒素范围扩散",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A3 范围减速；A5 多叠一层毒",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/faelin"
+      ],
+      "identity_status": "候选映射"
+    },
+    {
+      "name": "阿特洛克斯",
+      "importance": 36,
+      "training": 5,
+      "score": 41,
+      "rank": 56,
+      "tier": "B",
+      "special_skill": "候选 Atrox：死亡留下持续伤害地块，亦可伤空中目标",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 再部署-5秒；A3 减费；A5 死亡地块伤害提高",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/atrox"
+      ],
+      "identity_status": "候选映射"
+    }
+  ]
+}

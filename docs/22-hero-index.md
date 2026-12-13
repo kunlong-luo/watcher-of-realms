@@ -10,7 +10,7 @@
 | 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | 60 | A1* | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 瓦雷亚 | Valara | 候选映射 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
-| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2* | 满级 | — | AMR23、GD2、GB-DAILY、ARENA-ST |
+| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2* | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔林 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
@@ -44,13 +44,13 @@
 | 马尔里克 | Malrik | 高置信候选 | 法师 | 5* | 50 | — | — | — | — |
 | 迈卡 | Myca | 高置信候选 | 射手 | — | 50* | — | — | — | — |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | — | 50* | — | — | — | GB-DAILY、FACTION、ARENA-ST |
-| 艾瑞丝 | Aeris | 候选映射 | 战士 | — | 50* | A1* | — | — | — |
+| 艾瑞斯 | Aeris | 候选映射 | 战士 | 6 | 60 | A1 | — | — | — |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | — | — | — | — | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
 | 艾尔莉丝 | Eirlys | 候选映射 | 医师 | 6 | 60 | A0 | 满级 | — | — |
 | 古洛维茨 | — | 未映射 | 待核实 | — | — | — | — | — | — |
 | 杰诺斯 | — | 未映射 | 待核实 | — | — | — | — | — | — |
 | 亚洛特 | Knight Arlott | 候选映射 | 守护者 | — | — | — | — | — | — |
-| 雷古拉斯 | Regulus | 高置信候选 | 守护者 | — | — | — | — | — | — |
+| 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | — | — | +13 | — |
 | 哈苏（Hatssut） | Hatssut | 历史明确英文名 | 射手 | — | — | — | — | — | GR3 |
 | 伊德丽尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
 | 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |

@@ -105,3 +105,15 @@ print('PASS: mechanism gaps, external target separation and identity review:',le
 import subprocess, sys
 subprocess.run([sys.executable, str(root/'scripts/rebuild.py'), '--check'], check=True)
 print('PASS: generated views are current')
+
+# Account-specific features and rank: independent from public profile and owned data.
+feature_doc=json.loads((root/'data/hero-features.json').read_text(encoding='utf-8'))
+features=feature_doc['heroes']
+assert [f['name'] for f in features]==[h['name'] for h in heroes]
+ranked=[f for f in features if f['rank'] is not None]
+assert sorted(f['rank'] for f in ranked)==list(range(1,len(ranked)+1))
+for h,f in zip(heroes,features):
+    assert f['score'] is None or abs(f['score']-(f['importance']+f['training']))<0.11
+    assert h['exclusive_artifact']=='—' or f['exclusive_name']
+    assert f['special_skill']=='' or f['sources']
+print('PASS: account hero feature and rank coverage:',len(features),len(ranked))

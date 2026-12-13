@@ -103,8 +103,8 @@
       "sets": "辅助/生存套，确认触发条件",
       "artifact": "辅助、护盾、回怒或减伤类，核对职业"
     },
-    "artifact": "专属等级待确认；历史库存奥迪托雷袖剑+25，不直接认定当前专属等级",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "artifact": "奥迪托雷袖剑（Auditore Blade）+25；用户确认满级",
+    "priority": "专属已满级；优先优化装备与单体输出，不重复强化",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -844,7 +844,7 @@
     ]
   },
   {
-    "name": "艾瑞丝",
+    "name": "艾瑞斯",
     "english_name": "Aeris",
     "identity_status": "候选映射",
     "profile_status": "职业模板待个体核验",
@@ -859,7 +859,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "priority": "六星60级A1；优先测试地面魔法及对空能力（英文映射待核）",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -990,8 +990,8 @@
       "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
       "artifact": "同职业减伤、护盾、生命或防御类"
     },
-    "artifact": "同职业减伤、护盾、生命或防御类",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "artifact": "Lionheart Pommel（中文名待核）+13；用户确认等级",
+    "priority": "六星60级；测试承伤与团队保护，觉醒及技能待核",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"

@@ -1,0 +1,238 @@
+{
+  "as_of": "2026-12-13",
+  "method": {
+    "core": "前5名英雄评分之和÷5×60%；不足5名按缺位0分",
+    "depth": "六星档案数（含待确认旧值）÷8×20，上限20",
+    "coverage": "已记录职业数÷6×10，上限10",
+    "lord": "本阵营最高分领主评分÷100×10；未记录领主计0",
+    "scope": "仅现有档案且有评分；双阵营各自计入，不等于两个独立英雄。未知资料不加分，待核实不评分；不代表官方或实战强度。",
+    "total": "核心60+六星储备20+职业覆盖10+领主10；各项保留一位小数后求和"
+  },
+  "factions": [
+    {
+      "faction": "守望者小队",
+      "score": 92.3,
+      "rank": 1,
+      "core": 55.2,
+      "depth": 20,
+      "coverage": 8.3,
+      "lord": 8.8,
+      "records": 13,
+      "ranked_members": 13,
+      "six_star_records": 10,
+      "roles": [
+        "战术大师",
+        "战士",
+        "射手",
+        "守护者",
+        "医师"
+      ],
+      "top_five": [
+        "艾吉奥",
+        "孙悟空",
+        "伊德丽尔",
+        "梅利尔",
+        "哪吒"
+      ],
+      "best_lord": "菈雅"
+    },
+    {
+      "faction": "北境王座",
+      "score": 88.6,
+      "rank": 2,
+      "core": 51.5,
+      "depth": 20,
+      "coverage": 8.3,
+      "lord": 8.8,
+      "records": 14,
+      "ranked_members": 14,
+      "six_star_records": 8,
+      "roles": [
+        "守护者",
+        "射手",
+        "法师",
+        "战术大师",
+        "战士"
+      ],
+      "top_five": [
+        "奥格拉",
+        "亚琪拉",
+        "埃索尔德",
+        "伊希尔卓拉",
+        "关羽"
+      ],
+      "best_lord": "埃索尔德"
+    },
+    {
+      "faction": "噩梦议会",
+      "score": 84.8,
+      "rank": 3,
+      "core": 52.9,
+      "depth": 17.5,
+      "coverage": 8.3,
+      "lord": 6.1,
+      "records": 11,
+      "ranked_members": 10,
+      "six_star_records": 7,
+      "roles": [
+        "战士",
+        "射手",
+        "战术大师",
+        "守护者",
+        "法师"
+      ],
+      "top_five": [
+        "孙悟空",
+        "沃尔卡",
+        "范海辛",
+        "巴耶克",
+        "阿斯莱特"
+      ],
+      "best_lord": "托罗多"
+    },
+    {
+      "faction": "秘法会",
+      "score": 71.2,
+      "rank": 4,
+      "core": 49.4,
+      "depth": 10,
+      "coverage": 5,
+      "lord": 6.8,
+      "records": 10,
+      "ranked_members": 10,
+      "six_star_records": 4,
+      "roles": [
+        "战士",
+        "法师",
+        "战术大师"
+      ],
+      "top_five": [
+        "哪吒",
+        "劳雷尔",
+        "瓦雷亚",
+        "卡美特",
+        "艾"
+      ],
+      "best_lord": "维诺玛"
+    },
+    {
+      "faction": "贯星之箭",
+      "score": 70.3,
+      "rank": 5,
+      "core": 53.6,
+      "depth": 15,
+      "coverage": 1.7,
+      "lord": 0,
+      "records": 6,
+      "ranked_members": 6,
+      "six_star_records": 6,
+      "roles": [
+        "射手"
+      ],
+      "top_five": [
+        "伊德丽尔",
+        "范海辛",
+        "亚琪拉",
+        "巴耶克",
+        "伊薇·弗莱"
+      ],
+      "best_lord": null
+    },
+    {
+      "faction": "诅咒神教",
+      "score": 64.8,
+      "rank": 6,
+      "core": 48.1,
+      "depth": 10,
+      "coverage": 6.7,
+      "lord": 0,
+      "records": 11,
+      "ranked_members": 11,
+      "six_star_records": 4,
+      "roles": [
+        "医师",
+        "法师",
+        "战士",
+        "守护者"
+      ],
+      "top_five": [
+        "哈洛",
+        "维尔娜",
+        "别西卜",
+        "贪婪",
+        "勒西尔（乐希尔）"
+      ],
+      "best_lord": null
+    },
+    {
+      "faction": "炼狱爆破",
+      "score": 59.2,
+      "rank": 7,
+      "core": 43.4,
+      "depth": 7.5,
+      "coverage": 8.3,
+      "lord": 0,
+      "records": 7,
+      "ranked_members": 7,
+      "six_star_records": 3,
+      "roles": [
+        "医师",
+        "法师",
+        "战士",
+        "射手",
+        "守护者"
+      ],
+      "top_five": [
+        "德洛丽丝",
+        "杰努斯",
+        "诺克图恩",
+        "葛雷琴",
+        "马尔里克"
+      ],
+      "best_lord": null
+    },
+    {
+      "faction": "至高仲裁者",
+      "score": 51.3,
+      "rank": 8,
+      "core": 31.9,
+      "depth": 7.5,
+      "coverage": 3.3,
+      "lord": 8.6,
+      "records": 3,
+      "ranked_members": 3,
+      "six_star_records": 3,
+      "roles": [
+        "战术大师",
+        "战士"
+      ],
+      "top_five": [
+        "艾吉奥",
+        "奥伦",
+        "瓦雷亚"
+      ],
+      "best_lord": "奥伦"
+    },
+    {
+      "faction": "混沌征服者",
+      "score": 22.9,
+      "rank": 9,
+      "core": 18.7,
+      "depth": 2.5,
+      "coverage": 1.7,
+      "lord": 0,
+      "records": 3,
+      "ranked_members": 3,
+      "six_star_records": 1,
+      "roles": [
+        "战士"
+      ],
+      "top_five": [
+        "葛雷琴",
+        "克博洛斯",
+        "阿特洛克斯"
+      ],
+      "best_lord": null
+    }
+  ]
+}

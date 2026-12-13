@@ -117,3 +117,13 @@ for h,f in zip(heroes,features):
     assert h['exclusive_artifact']=='—' or f['exclusive_name']
     assert f['special_skill']=='' or f['sources']
 print('PASS: account hero feature and rank coverage:',len(features),len(ranked))
+
+# Faction scores and compact account presentation.
+faction_doc=json.loads((root/'data/faction-scores.json').read_text(encoding='utf-8'))
+fs=faction_doc['factions']
+assert {x['faction'] for x in fs}=={x[0] for x in s['faction_rows'] if x[0]!='待核实'}
+assert [x['rank'] for x in fs]==list(range(1,len(fs)+1))
+assert all(abs(x['score']-sum(x[k] for k in ('core','depth','coverage','lord')))<0.11 for x in fs)
+assert all(0<=x['score']<=100 for x in fs)
+assert all(set(f['display'])=={'skill','exclusive','awakening'} for f in features)
+print('PASS: faction score and compact feature coverage:',len(fs))

@@ -41,6 +41,7 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 | [机制 JSON](data/mechanism-gaps.json) / [目标 JSON](data/recruitment-targets.json) | 独立候选数据 |
 | [英雄专项 JSON](data/hero-profiles.json) | 60条对应档案 |
 | [特色机制与账号排名](data/hero-features.json) | 特殊技能、专属、觉醒及评分依据 |
+| [阵营评分](data/faction-scores.json) | 核心、储备、职业与领主评分 |
 | [专项统计](data/profile-summary.json) | 核验覆盖 |
 | [账号 JSON](data/account.json) | 账号及副本结构化快照 |
 | [英雄 CSV](data/heroes.csv) / [JSON](data/heroes.json) | 可编程数据 |

@@ -25,7 +25,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
         "https://minislop.studio/en/watcher-of-realms/artifacts/golden-cudgel"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "分身协战、破防后无视部分防御",
+        "exclusive": "分身回怒、增伤",
+        "awakening": "A1 附近友军增益；A3 分身眩晕/增伤"
+      }
     },
     {
       "name": "哪吒",
@@ -42,7 +47,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
         "https://minislop.studio/en/watcher-of-realms/artifacts/fire-tipped-spear"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "换武器、击杀延长大招",
+        "exclusive": "换武器叠攻击",
+        "awakening": "A1 乾坤圈减速"
+      }
     },
     {
       "name": "奥伦",
@@ -58,7 +68,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/oren"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "阵营神性审判、竞技场减费",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "瓦雷亚",
@@ -74,7 +89,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/valara"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "击退、降魔抗、侵蚀真伤（候选）",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "艾吉奥",
@@ -91,7 +111,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore",
         "https://minislop.studio/en/watcher-of-realms/artifacts/auditore-blade"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "刺杀、信条叠层",
+        "exclusive": "满级单伤+30%、普攻15%刺杀",
+        "awakening": "A1 连续刺杀；A3 开大触发致命本能"
+      }
     },
     {
       "name": "关羽",
@@ -107,7 +132,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/guan-yu"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "位移、刀势击杀回怒",
+        "exclusive": "",
+        "awakening": "A1 附近增伤、自盾"
+      }
     },
     {
       "name": "沃尔卡",
@@ -123,7 +153,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/volka"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "友军普攻回血、敌方降伤",
+        "exclusive": "",
+        "awakening": "A1 再部署-25%；A3 开大回血翻倍"
+      }
     },
     {
       "name": "塔林",
@@ -139,7 +174,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/talin"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "地面/高台双形态、高台驱散、荆棘盾",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "菈雅",
@@ -155,7 +195,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/laya"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "阵营受治疗增伤、范围友军开大触发治疗",
+        "exclusive": "",
+        "awakening": "A1 增伤延时；A3 自身回怒"
+      }
     },
     {
       "name": "阿斯莱特",
@@ -171,7 +216,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/astrael"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "邻近友军普攻回血、受盾时翻倍",
+        "exclusive": "",
+        "awakening": "A1 深咬强化、叠暴伤"
+      }
     },
     {
       "name": "萨拉查",
@@ -187,7 +237,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/salazar"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "流血必暴、大招免伤、暴击自疗",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "璐璐（露露）",
@@ -203,7 +258,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/lulu"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "位移眩晕、闪避、物理易伤",
+        "exclusive": "",
+        "awakening": "A1 第六段连击、击退眩晕"
+      }
     },
     {
       "name": "罗莎莉亚",
@@ -219,7 +279,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/rosalia"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "地块定身、群体击退、减伤",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "葛雷琴",
@@ -235,7 +300,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/gretchen"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "免负面但耗血、附近回怒",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "特维拉",
@@ -251,7 +321,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/veyrathia"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "单敌暗焰强化（候选）",
+        "exclusive": "",
+        "awakening": "A1 单敌倍率+25%（候选）"
+      }
     },
     {
       "name": "范海辛",
@@ -268,7 +343,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
         "https://worindex.com/hero.php?h=dr-van-helsing"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "弩斧联动、低血斩杀、击杀回怒",
+        "exclusive": "巨斧补4枚弩箭",
+        "awakening": "A3 大招+5秒；A5 间隔-30%"
+      }
     },
     {
       "name": "巴耶克",
@@ -285,7 +365,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/bayek",
         "https://minislop.studio/en/watcher-of-realms/artifacts/amenhoteps-bow"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "爆炸箭、对空增伤、命中回怒",
+        "exclusive": "标记死亡引爆",
+        "awakening": "A1 击杀回怒、对空补箭；A3 标记斩杀补箭"
+      }
     },
     {
       "name": "伊薇·弗莱",
@@ -302,7 +387,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/evie-frye",
         "https://minislop.studio/en/watcher-of-realms/artifacts/m1877-thunderer"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "落地爆发、穿透、对空增伤",
+        "exclusive": "再部署-15秒、独站增攻次",
+        "awakening": "A1 大招延时、攻速加快装弹"
+      }
     },
     {
       "name": "亚琪拉",
@@ -319,7 +409,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/akira",
         "https://minislop.studio/en/watcher-of-realms/artifacts/mech-core"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "冰冻导弹伤害翻倍、受盾回怒",
+        "exclusive": "冰冻目标叠攻击",
+        "awakening": "A1 幻影落地开大；A5 导弹群伤"
+      }
     },
     {
       "name": "杰努斯",
@@ -335,7 +430,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/janus-grismore"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "凤凰召唤、满额加速孵化",
+        "exclusive": "",
+        "awakening": "A2 落地3凤凰；A3 凤凰死亡回怒/生蛋"
+      }
     },
     {
       "name": "卡美特",
@@ -352,7 +452,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
         "https://minislop.studio/en/watcher-of-realms/artifacts/pharaohs-pschent"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "击杀弹射、诅咒爆发",
+        "exclusive": "大招群伤提升",
+        "awakening": "A1 弹射+1目标；A3 大招扩射程"
+      }
     },
     {
       "name": "索拉利斯",
@@ -368,7 +473,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/solaris-skyre"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "护盾转伤害、撤退联动风暴",
+        "exclusive": "",
+        "awakening": "A1 风暴回怒；A3 风暴触发护盾"
+      }
     },
     {
       "name": "维尔娜",
@@ -385,7 +495,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
         "https://minislop.studio/en/watcher-of-realms/artifacts/crown-of-souls"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "吸魂叠攻、斩杀、骨盾、特殊攻速",
+        "exclusive": "汲魂不耗灵魂",
+        "awakening": ""
+      }
     },
     {
       "name": "伊希尔卓拉",
@@ -402,7 +517,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/ysildra",
         "https://minislop.studio/en/watcher-of-realms/artifacts/staff-of-everstill"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "冰冻联动护盾、冰域",
+        "exclusive": "晶盾触发增穿透",
+        "awakening": "A1 下次天赋3冰域；A3 普攻回怒"
+      }
     },
     {
       "name": "别西卜",
@@ -418,7 +538,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "虫群聚怪、魔法易伤、阵营减伤",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "赛雷菲娜",
@@ -434,7 +559,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/serephina"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "秘焰三层齐发、诅咒（候选）",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "诺克图恩",
@@ -450,7 +580,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/nocturne"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "扩射程、优先高防、概率真伤",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "勒西尔（乐希尔）",
@@ -466,7 +601,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "范围禁疗、沙蚀减速/传递",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "维诺玛",
@@ -482,7 +622,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "阵营减费、全队首次部署回怒",
+        "exclusive": "",
+        "awakening": "A1 诅咒死亡群伤"
+      }
     },
     {
       "name": "埃德尔",
@@ -498,7 +643,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/elddr"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "周期护盾、受盾阵营增攻（候选）",
+        "exclusive": "",
+        "awakening": "A1 邻近友军雷盾（候选）"
+      }
     },
     {
       "name": "伊迪丝",
@@ -514,7 +664,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/edith"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "群体击退、多目标加速充盾",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "卡丽丝特",
@@ -530,7 +685,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/calista"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "击退叠伤、移动标记追加伤害",
+        "exclusive": "",
+        "awakening": "A3 击退眩晕"
+      }
     },
     {
       "name": "林克斯",
@@ -546,7 +706,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/lynx"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "冰冻增伤、冻域追击",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "克莉娅",
@@ -562,7 +727,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/kria"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "乌鸦召唤、减速（候选）",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "克博洛斯",
@@ -578,7 +748,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/cerberus"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "落地减费、首亡法师减费、死亡地块",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "马尔里克",
@@ -594,7 +769,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/malrik"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "火球/暴雪切换、元素连击",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "迈卡",
@@ -610,7 +790,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/myca"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "魔抗穿透、羽焰叠暴伤",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "托罗多",
@@ -626,7 +811,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/torodor"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "阵营攻速、概率连击、部署复活",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "艾瑞斯",
@@ -642,7 +832,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "地面魔法、可对空、叠攻（候选）",
+        "exclusive": "",
+        "awakening": "A1 射程+1、降伤、减费2（候选）"
+      }
     },
     {
       "name": "哈尔兹王",
@@ -658,7 +853,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "周期群盾、受盾阵营增防",
+        "exclusive": "",
+        "awakening": "A1 大招扩盾；A2 阵营盾强化"
+      }
     },
     {
       "name": "艾尔莉丝",
@@ -674,7 +874,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "单体治疗；免致死/在场回怒（候选）",
+        "exclusive": "",
+        "awakening": "A1 治疗联动护佑（候选）"
+      }
     },
     {
       "name": "古洛维茨",
@@ -688,7 +893,12 @@
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [],
-      "identity_status": "未映射"
+      "identity_status": "未映射",
+      "display": {
+        "skill": "",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "杰诺斯",
@@ -702,7 +912,12 @@
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [],
-      "identity_status": "未映射"
+      "identity_status": "未映射",
+      "display": {
+        "skill": "",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "亚洛特",
@@ -718,7 +933,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/knight-arlott"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "聚怪眩晕、增阻挡、免致死（候选）",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "雷古拉斯",
@@ -735,7 +955,12 @@
         "https://minislop.studio/en/watcher-of-realms/heroes/regulus",
         "https://minislop.studio/en/watcher-of-realms/artifacts/lionheart-pommel"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "低血免伤、受击群晕",
+        "exclusive": "阻挡+1、范围生命上限提升",
+        "awakening": "A1 范围增防；A3 守护者减伤；A5 免伤回满血"
+      }
     },
     {
       "name": "哈苏（Hatssut）",
@@ -749,7 +974,12 @@
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [],
-      "identity_status": "历史明确英文名"
+      "identity_status": "历史明确英文名",
+      "display": {
+        "skill": "",
+        "exclusive": "",
+        "awakening": ""
+      }
     },
     {
       "name": "伊德丽尔",
@@ -765,7 +995,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/idril"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "大招扩覆盖、友军开大强化攻击",
+        "exclusive": "",
+        "awakening": "A3 友军回怒；A5 击杀延时3秒"
+      }
     },
     {
       "name": "德洛丽丝",
@@ -781,7 +1016,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "攻击激励、放大爆发",
+        "exclusive": "",
+        "awakening": "A1 激励增强；A5 大招结束80%回怒"
+      }
     },
     {
       "name": "哈洛",
@@ -797,7 +1037,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "范围持续回怒",
+        "exclusive": "",
+        "awakening": "A1 治疗自回怒；A5 开大叠回怒效率"
+      }
     },
     {
       "name": "奥格拉",
@@ -813,7 +1058,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/olague"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "周期自盾",
+        "exclusive": "",
+        "awakening": "A5 相邻友军物理减伤"
+      }
     },
     {
       "name": "埃索尔德",
@@ -829,7 +1079,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/isolde"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "阵营周期护盾",
+        "exclusive": "",
+        "awakening": "A1 按阻挡叠自盾"
+      }
     },
     {
       "name": "梅利尔",
@@ -845,7 +1100,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/meriel"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "防御倍率治疗、地面保护",
+        "exclusive": "",
+        "awakening": "A5 治疗3名相邻友军"
+      }
     },
     {
       "name": "巴拉隆",
@@ -861,7 +1121,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/baron"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "濒死保命、护盾（候选）",
+        "exclusive": "",
+        "awakening": "A5 保命结束回血50%"
+      }
     },
     {
       "name": "贪婪",
@@ -877,7 +1142,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/greed"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "双特效交替、灵魂层数联动",
+        "exclusive": "",
+        "awakening": "A1 特效交替；A5 大招双特效"
+      }
     },
     {
       "name": "劳雷尔",
@@ -893,7 +1163,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/laurel"
       ],
-      "identity_status": "高置信候选"
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "晋升后撤退/阵亡范围回怒",
+        "exclusive": "",
+        "awakening": "A3 部署减费；A5 大招多1回怒目标"
+      }
     },
     {
       "name": "马尔丽",
@@ -909,7 +1184,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/marri"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "减速、冰冻（候选）",
+        "exclusive": "",
+        "awakening": "A4 再部署-10秒；A5 控制+1秒"
+      }
     },
     {
       "name": "艾",
@@ -925,7 +1205,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/ai"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "冰晶炸弹强化、群冻（候选）",
+        "exclusive": "",
+        "awakening": "A3 炸弹增目标；A5 冻结延时"
+      }
     },
     {
       "name": "奥西伦",
@@ -941,7 +1226,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/osiren"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "持续地面伤害、低血增伤（候选）",
+        "exclusive": "",
+        "awakening": "A3 击杀回怒；A5 击杀概率追击"
+      }
     },
     {
       "name": "法伊琳",
@@ -957,7 +1247,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/faelin"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "毒素群体扩散（候选）",
+        "exclusive": "",
+        "awakening": "A3 群体减速；A5 毒层+1"
+      }
     },
     {
       "name": "阿特洛克斯",
@@ -973,7 +1268,12 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/atrox"
       ],
-      "identity_status": "候选映射"
+      "identity_status": "候选映射",
+      "display": {
+        "skill": "死亡地块、可伤空中（候选）",
+        "exclusive": "",
+        "awakening": "A1 再部署-5秒；A3 减费；A5 死亡地块增伤"
+      }
     }
   ]
 }

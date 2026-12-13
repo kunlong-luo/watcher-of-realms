@@ -526,7 +526,7 @@
       "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
-    "artifact": "已记录专属+16；不盲目替换",
+    "artifact": "无暇 +16（用户确认中文名）；不盲目替换",
     "priority": "技能未满；与其他范围法师实测对比",
     "sources": [
       "https://worindex.com/",

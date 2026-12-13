@@ -83,3 +83,9 @@
 | Eirlys | [1](https://fastidious.gg/heroes/eirlys) / [2](https://minislop.studio/en/watcher-of-realms/heroes/eirlys) | 高台医师，治疗、减伤、回怒与保命 |
 
 召唤参考：[社区规则](https://watcher-of-realms.fandom.com/wiki/Banner)、[官方公告渠道](https://www.youtube.com/channel/UCwjjdREI10MFG0_2iosWCKw)。不承诺当前池或旧保底数字仍有效。
+
+## 2026-12-13 补充核验
+
+- [中文英雄数值榜](https://www.eganmuyi.com/stats/) 与 [骨气之旅](https://www.taptap.cn/moment/857341489183723045)、[Clavicus 介绍](https://hellhades.com/watcher-of-realms/article/clavicus-hero-showcase-from-rare-to-legendary/)：骷洛维兹、噩梦议会战士。
+- [维尔娜中文专属](https://www.taptap.cn/moment/603323712460033335)：恶灵王冠。
+- [范海辛英文专属](https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing)：Consecrated Edge；中文疑似圣血裁决，未证实。

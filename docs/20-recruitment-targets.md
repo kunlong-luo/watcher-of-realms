@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | S | Draelyn | 德蕾琳（译名待核实） | 守护者 | 生命倍率治疗、溢出治疗转护盾、范围减伤与保命机制 | 技能范围、触发条件和冷却限制；不能视为永久全局治疗 | 神器23仍因输出阵亡失败时优先；先确认名录没有漏录 |
 | S | Khadgrim | 卡德格里姆（译名待核实） | 守护者 | 自身护盾、自我恢复/复活、相邻友军护盾与减伤 | 相邻护盾不等于全场；自我恢复不等于治疗孙悟空 | 主要失败原因是坦度或相邻队友被爆发击杀时 |
-| S | Elowyn | 艾洛温（译名待核实） | 医师 | 群体治疗、友方净化、场上友军回怒辅助 | 通常需要高台部署；不能默认解决神器23无高台限制 | 常规副本或BOSS确实缺净化/回怒覆盖时；先核对艾尔莉丝身份 |
+| S | Elowyn | 艾洛温（译名待核实） | 医师 | 群体治疗、友方净化、场上友军回怒辅助 | 通常需要高台部署；不能默认解决神器23无高台限制 | 常规副本或BOSS确实缺净化/回怒时；先核对艾尔丽丝其他技能 |
 | S | Iovar | 伊奥瓦尔（译名待核实） | 射手·贯星领主 | 阵营射程增益、单体爆发及射手协同 | 领主收益依赖阵营和队伍；不假定对所有成员相同 | 现有射手60级后仍因路线或射程卡关，且未拥有贯星领主 |
 | A | Constance | 康斯坦丝（译名待核实） | 守护者 | 地面治疗与范围攻击激励 | 不是顶级主坦；激励范围及同类增益叠加需核实 | 输出存活但伤害不足，或无高台需要地面增攻时 |
 | A | Aracha | 阿拉查（译名待核实） | 战士·贯星领主 | 贯星射程及阵营增益，自身远程战斗 | 与Iovar有功能重叠；不等同射手型主输出 | 未有贯星领主且当前卡池适用时作为替代目标 |
@@ -22,24 +22,24 @@
 
 | 目标 | 缺口编号 | 现有替代（先试） | 来源 |
 | --- | --- | --- | --- |
-| Draelyn | G01 | 梅利尔、阿斯莱特、埃索尔德、塔林、奥格拉 | [1](https://fastidious.gg/heroes/draelyn)、[2](https://wardsage.com/en/heroes/draelyn) |
-| Khadgrim | G01、G06 | 梅利尔、阿斯莱特、埃索尔德、塔林、奥格拉、哈尔兹王、埃德尔、奥伦、关羽、瓦雷亚 | [1](https://fastidious.gg/heroes/khadgrim)、[2](https://wardsage.com/en/heroes/khadgrim) |
-| Constance | G01、G05 | 梅利尔、阿斯莱特、埃索尔德、塔林、奥格拉、孙悟空、奥伦、哪吒、艾吉奥、德洛丽丝 | [1](https://fastidious.gg/heroes/constance)、[2](https://wardsage.com/en/heroes/constance) |
-| Elowyn | G02 | 哈洛、菈雅、劳雷尔、德洛丽丝、艾尔莉丝 | [1](https://fastidious.gg/heroes/elowyn)、[2](https://wardsage.com/en/heroes/elowyn) |
-| Iovar | G03 | 塔林、伊德丽尔、亚琪拉、巴耶克、范海辛、伊薇·弗莱 | [1](https://fastidious.gg/heroes/iovar)、[2](https://watcher-of-realms.fandom.com/wiki/Iovar) |
-| Aracha | G03 | 塔林、伊德丽尔、亚琪拉、巴耶克、范海辛、伊薇·弗莱 | [1](https://fastidious.gg/heroes/aracha)、[2](https://watcher-of-realms.fandom.com/wiki/Aracha) |
-| Ingrid | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃索尔德、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
-| Praetus | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃索尔德、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
-| Rivenhald | G01、G06 | 梅利尔、阿斯莱特、埃索尔德、塔林、奥格拉、哈尔兹王、埃德尔、奥伦、关羽、瓦雷亚 | [1](https://fastidious.gg/heroes/rivenhald)、[2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) |
+| Draelyn | G01 | 阿斯莱特、塔林、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/draelyn)、[2](https://wardsage.com/en/heroes/draelyn) |
+| Khadgrim | G01、G06 | 阿斯莱特、塔林、哈尔兹王、埃德尔、奥伦、关羽、瓦雷亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/khadgrim)、[2](https://wardsage.com/en/heroes/khadgrim) |
+| Constance | G01、G05 | 阿斯莱特、塔林、孙悟空、奥伦、哪吒、艾吉奥、梅利尔、埃索尔德、奥格拉、德洛丽丝 | [1](https://fastidious.gg/heroes/constance)、[2](https://wardsage.com/en/heroes/constance) |
+| Elowyn | G02 | 菈雅、艾尔丽丝、哈洛、劳雷尔、德洛丽丝 | [1](https://fastidious.gg/heroes/elowyn)、[2](https://wardsage.com/en/heroes/elowyn) |
+| Iovar | G03 | 塔林、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/iovar)、[2](https://watcher-of-realms.fandom.com/wiki/Iovar) |
+| Aracha | G03 | 塔林、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/aracha)、[2](https://watcher-of-realms.fandom.com/wiki/Aracha) |
+| Ingrid | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
+| Praetus | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
+| Rivenhald | G01、G06 | 阿斯莱特、塔林、哈尔兹王、埃德尔、奥伦、关羽、瓦雷亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/rivenhald)、[2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) |
 | Demi | G04 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://watcher-of-realms.fandom.com/wiki/Demi)、[2](https://worindex.com/) |
 | Nastya | G04 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://wardsage.com/en/heroes/nastya)、[2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) |
 | Lucius | G07 | 范海辛、伊薇·弗莱、哈洛 | [1](https://wardsage.com/en/heroes/lucius)、[2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) |
-| Silas | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔林、伊德丽尔、巴耶克、伊薇·弗莱 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
+| Silas | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔林、巴耶克、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
 
 ## 可能已经拥有：先核实名字
 
 | 档案中文 | 候选英文 | 状态 | 处理 |
 | --- | --- | --- | --- |
-| 艾尔莉丝 | Eirlys | 可能已拥有，待中文名/称号核对 | 先核对游戏内身份，不加入缺失英雄名单，不修改职业统计；不能默认在神器23地面部署 |
+| 艾尔丽丝 | Eirlys | 中文英雄已确认；英文对应待核 | 核对英文名/称号及技能；不能默认在神器23地面部署 |
 
 目标不自动写入英雄主名录、队伍或培养任务。只有用户确认拥有后才执行增量更新。

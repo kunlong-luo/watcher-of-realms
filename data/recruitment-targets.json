@@ -88,7 +88,7 @@
       "role": "射手·贯星领主",
       "mechanism": "阵营射程增益、单体爆发及射手协同",
       "limitation": "领主收益依赖阵营和队伍；不假定对所有成员相同",
-      "when": "射手练度补齐后仍因路线或射程卡关，且未拥有贯星领主",
+      "when": "现有射手60级后仍因路线或射程卡关，且未拥有贯星领主",
       "sources": [
         "https://fastidious.gg/heroes/iovar",
         "https://watcher-of-realms.fandom.com/wiki/Iovar"

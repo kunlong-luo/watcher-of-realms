@@ -13,9 +13,8 @@
   },
   "level": {
     "50": 6,
-    "60": 16,
-    "—": 27,
-    "未满60": 2,
+    "60": 29,
+    "—": 16,
     "50*": 9
   },
   "awakening": {
@@ -176,9 +175,9 @@
       "approximate": 0
     },
     "level": {
-      "current": 24,
+      "current": 35,
       "historical": 9,
-      "unknown": 27,
+      "unknown": 16,
       "approximate": 0
     },
     "awakening": {

@@ -371,7 +371,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "档案专属+10；先保留并测试",
-    "priority": "先升60级",
+    "priority": "60级满技能；优化装备与专属实测",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -415,7 +415,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "档案专属+19；先保留并测试",
-    "priority": "先升60级",
+    "priority": "60级满技能；优化装备与专属实测",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"

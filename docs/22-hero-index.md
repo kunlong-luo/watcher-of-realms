@@ -6,25 +6,25 @@
 
 | 中文名 | 英文名 | 身份状态 | 职业 | 星级 | 等级 | 觉醒 | 技能 | 专属 | 候选玩法 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6* | — | A2* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | — | A1* | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
+| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6* | 60 | A2* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
+| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | 60 | A1* | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 瓦雷亚 | Valara | 候选映射 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
-| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | — | A2* | 满级 | — | AMR23、GD2、GB-DAILY、ARENA-ST |
+| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2* | 满级 | — | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔林 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
 | 菈雅 | Laya | 高置信候选 | 医师 | — | — | — | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
-| 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | — | — | — | — | AMR23、GR2、GD2、ARENA-ST |
-| 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | — | — | — | — | GD2、GB-DAILY、ARENA-ST |
-| 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | — | — | — | — | — |
+| 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | AMR23、GR2、GD2、ARENA-ST |
+| 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | 60 | — | — | — | GD2、GB-DAILY、ARENA-ST |
+| 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | — |
 | 罗莎莉亚 | Rosalia | 高置信候选 | 战士 | 6 | 60 | — | — | — | — |
 | 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | — | — | — | — |
 | 特维拉 | Veyrathia | 候选映射 | 战士 | 6 | 60 | A1* | — | — | — |
 | 范海辛 | Van Helsing | 候选映射 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
-| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 未满60 | A1* | 满级 | +10 | GR3、GD3、ARENA-AA |
+| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1* | 满级 | +10 | GR3、GD3、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、ARENA-AA |
-| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 未满60 | A0* | 满级 | +19 | GR3、GD3、ARENA-AA |
+| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 满级 | +19 | GR3、GD3、ARENA-AA |
 | 杰努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 卡美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | — | 未满 | — | GR1 |
@@ -52,11 +52,11 @@
 | 亚洛特 | Knight Arlott | 候选映射 | 守护者 | — | — | — | — | — | — |
 | 雷古拉斯 | Regulus | 高置信候选 | 守护者 | — | — | — | — | — | — |
 | 哈苏（Hatssut） | Hatssut | 历史明确英文名 | 射手 | — | — | — | — | — | GR3 |
-| 伊德丽尔 | Idril | 高置信候选 | 射手 | 6 | — | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
-| 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | — | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
-| 哈洛 | Hollow | 高置信候选 | 医师 | 6 | — | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
-| 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | — | A5 | 满级 | — | GR2、GD2、GD3、FACTION |
-| 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | — | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
+| 伊德丽尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
+| 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
+| 哈洛 | Hollow | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
+| 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | GR2、GD2、GD3、FACTION |
+| 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | 60 | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 梅利尔 | Meriel | 候选映射 | 守护者 | 5 | — | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 巴拉隆 | Baron | 候选映射 | 守护者 | 5 | — | A5 | 满级 | — | — |
 | 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 基本满 | — | GR1 |

@@ -6,6 +6,8 @@
 
 ## 快速入口
 
+**[★ 我的账号手册：一份文档看全部重点](ACCOUNT.md)** — 日常查看账号、培养、阵容、装备、抽卡和全部英雄速查。
+
 **[账号总览](docs/00-overview.md) · [英雄中英文检索](docs/22-hero-index.md) · [新会话恢复](docs/23-session-handoff.md) · [维护与验收](docs/24-maintenance-and-acceptance.md)**
 
 V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺口。日常优先读取总览和相关 JSON，不必重新提供全量英雄。

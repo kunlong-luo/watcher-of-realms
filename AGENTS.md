@@ -27,3 +27,5 @@
 20. V2.0 起以 docs/00-overview.md 与 docs/22-hero-index.md 为快速入口。账号进度以 account.json 为准，英雄培养以 heroes.json 为准，攻略与外部候选继续独立。
 21. 生成文件不得手动修改；编辑源 JSON 后运行 python scripts/rebuild.py、python scripts/rebuild.py --check、python scripts/validate.py。未生成的专项文章需同步；无法执行时披露限制。
 22. 新会话参考 docs/23-session-handoff.md；维护验收与已知缺口见 docs/24-maintenance-and-acceptance.md。不要为凑版本新增重复内容或猜测数据。
+
+23. 根目录 ACCOUNT.md 为用户日常阅读的重点手册（非权威源、非现有自动生成文件）；账号、英雄、培养、阵容、装备或抽卡建议变动时同步相应章节，并核对链接与统计。保留历史/未知标记，避免重复维护原始资料。

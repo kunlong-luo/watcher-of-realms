@@ -1,6 +1,6 @@
 # 潮汐守望者 · 个人账号档案
 
-69级｜iOS 国际服｜基准 V1.4（2026-12-12）
+69级｜iOS 国际服｜基准 V1.5（2026-12-12）
 
 本仓库用于跨会话维护个人游戏资料。当前基准含60条英雄记录（46传说、14史诗）、26名明确六星、另3名历史六星、21名明确满技能、7条当前专属神器记录及1条历史记录。记录数不是游戏完整图鉴数量，其中包含历史拥有及疑似重复，不能视为60名已核实的当前独立英雄。
 
@@ -20,6 +20,11 @@
 | [实战复盘](docs/10-battle-log.md) | 区分候选与实际测试 |
 | [来源与证据](docs/11-sources.md) | 机制核对、证据分级 |
 | [增量维护](docs/12-update-workflow.md) | 只记录变化字段 |
+| [英雄专项档案](docs/13-hero-profiles.md) | 英文名、机制、培养和神器 |
+| [装备配置](docs/14-gear-builds.md) | 装备与属性模板 |
+| [专项待核验](docs/15-profile-backlog.md) | 英文映射与机制缺口 |
+| [英雄专项 JSON](data/hero-profiles.json) | 60条对应档案 |
+| [专项统计](data/profile-summary.json) | 核验覆盖 |
 | [账号 JSON](data/account.json) | 账号及副本结构化快照 |
 | [英雄 CSV](data/heroes.csv) / [JSON](data/heroes.json) | 可编程数据 |
 | [自动统计](data/summary.json) | 汇总 |

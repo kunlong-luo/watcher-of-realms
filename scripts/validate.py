@@ -43,3 +43,18 @@ account=json.loads((root/'data/account.json').read_text(encoding='utf-8'))
 assert isinstance(account['level'], int) and account['level']>0
 assert '账号等级 | '+str(account['level'])+'级' in (root/'docs/01-account.md').read_text(encoding='utf-8')
 print('PASS: CSV / JSON / summary / coverage / account consistency; records:',len(heroes))
+
+profiles=json.loads((root/'data/hero-profiles.json').read_text(encoding='utf-8'))
+ps=json.loads((root/'data/profile-summary.json').read_text(encoding='utf-8'))
+assert [p['name'] for p in profiles] == [h['name'] for h in heroes]
+assert ps['records'] == len(profiles)
+assert dict(Counter(p['identity_status'] for p in profiles)) == ps['identity']
+assert dict(Counter(p['profile_status'] for p in profiles)) == ps['profile']
+for h,p in zip(heroes, profiles):
+    assert p['role_snapshot'] == h['role']
+    assert p['identity_status'] in ('未映射','候选映射','高置信候选','历史明确英文名')
+    assert (p['english_name'] is None) == (p['identity_status']=='未映射')
+    assert p['profile_status'] in ('有专项资料','部分机制待核验','职业模板待个体核验')
+    assert set(p['gear']) == {'main','sub','sets','artifact'}
+    assert p['sources'] and p['priority']
+print('PASS: profile coverage, status counts and role references')

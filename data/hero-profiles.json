@@ -1,0 +1,1337 @@
+[
+  {
+    "name": "孙悟空",
+    "english_name": "Sun Wukong",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "分身、单体持续输出；不能默认对空",
+    "modes": "神器材料、BOSS",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "Golden Cudgel（专属）；历史如意金箍棒+16疑似对应，需确认",
+    "priority": "维持主力，先解决23关生存",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/sun-wukong"
+    ]
+  },
+  {
+    "name": "哪吒",
+    "english_name": "Ne Zha",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "档案专属+10（历史）；先保留并测试",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "奥伦",
+    "english_name": "Oren",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "瓦雷亚",
+    "english_name": "Valara",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战术大师",
+    "build_type": "辅助",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "艾吉奥",
+    "english_name": "Ezio Auditore",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战术大师",
+    "build_type": "辅助",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "关羽",
+    "english_name": "Guan Yu",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战术大师",
+    "build_type": "辅助",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "沃尔卡",
+    "english_name": "Volka",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "地面战士；可考虑撤退流，具体觉醒及缩短复活条件需核实",
+    "modes": "神器23、地面阵容",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "Cruel Fate 专属（持有未知），或伤害类",
+    "priority": "技能已满；历史A4待核对",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/volka"
+    ]
+  },
+  {
+    "name": "塔林",
+    "english_name": "Talin",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "地面/高台切换；地面形态可承担阻挡与输出",
+    "modes": "神器23、装备III、地下城III候选",
+    "gear": {
+      "main": "攻击%为起点，地面形态兼顾生命%",
+      "sub": "攻速、暴击率、暴伤、生命%；按坦度与伤害权衡",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "Blackbark Pauldrons 专属；持有未知；地面额外留生命%",
+    "priority": "已满技能，神器23需生存测试",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/talin"
+    ]
+  },
+  {
+    "name": "菈雅",
+    "english_name": "Laya",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "医师",
+    "build_type": "辅助",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "阿斯莱特",
+    "english_name": "Astrael",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "战术大师",
+    "build_type": "辅助",
+    "mechanism": "护盾与辅助定位沿用旧档案；具体倍率、覆盖范围未完整核验",
+    "modes": "神器23地面保护候选",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "永不陷落的勇气历史+13；太阳王的冠冕曾讨论，先核对适配",
+    "priority": "已六星；技能状态未知，先核实",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/astrael"
+    ]
+  },
+  {
+    "name": "萨拉查",
+    "english_name": "Salazar",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "璐璐（露露）",
+    "english_name": "Lulu",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战术大师",
+    "build_type": "辅助",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "按技能倍率配置；未知时生命%保命",
+      "sub": "怒气、攻速（技能有效时）、生命%或相应倍率属性",
+      "sets": "辅助/生存套，确认触发条件",
+      "artifact": "辅助、护盾、回怒或减伤类，核对职业"
+    },
+    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "罗莎莉亚",
+    "english_name": "Rosalia",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "葛雷琴",
+    "english_name": "Gretchen",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "特维拉",
+    "english_name": "Veyrathia",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "范海辛",
+    "english_name": "Van Helsing",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "档案专属+13；先保留并测试",
+    "priority": "优化现有装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "巴耶克",
+    "english_name": "Bayek",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "档案专属+10；先保留并测试",
+    "priority": "先升60级",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "伊薇·弗莱",
+    "english_name": "Evie Frye",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "档案专属+13；先保留并测试",
+    "priority": "优化现有装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "亚琪拉",
+    "english_name": "Akira",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "档案专属+19；先保留并测试",
+    "priority": "先升60级",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "杰努斯",
+    "english_name": "Janus Grismore",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "优化现有装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "卡美特",
+    "english_name": "Khamet",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "多目标魔法攻击、周期性首击爆发",
+    "modes": "装备I、地下城I候选",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "已记录专属+10；Pharaoh's Pschent，备选 Tear of Twilight",
+    "priority": "技能未满，优先补",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/khamet"
+    ]
+  },
+  {
+    "name": "索拉利斯",
+    "english_name": "Solaris Skyre",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "与主力法师对比后投资",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "维尔娜",
+    "english_name": "Vierna",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "固定间隔",
+    "mechanism": "持续伤害、低血量斩杀；普通攻击不受攻速收益",
+    "modes": "装备I、地下城I候选",
+    "gear": {
+      "main": "攻击%与暴伤组合",
+      "sub": "暴击率、暴伤、攻击%、怒气；不以攻速为主要筛选指标",
+      "sets": "攻击/技能爆发套，按实际大招周期比较",
+      "artifact": "专属或魔法伤害类；不以普攻加速为主要依据"
+    },
+    "artifact": "已记录专属+13；先测输出和大招循环",
+    "priority": "技能未满，优先补",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/vierna"
+    ]
+  },
+  {
+    "name": "伊希尔卓拉",
+    "english_name": "Ysildra",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "冰冻与地面冰域联动，具体倍率仍需游戏内面板",
+    "modes": "装备I、地下城I候选",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "已记录专属+16；不盲目替换",
+    "priority": "技能未满；与其他范围法师实测对比",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/ysildra"
+    ]
+  },
+  {
+    "name": "别西卜",
+    "english_name": "Beelzebub",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "与主力法师对比后投资",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "赛雷菲娜",
+    "english_name": "Serephina",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "诺克图恩",
+    "english_name": "Nocturne",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "勒西尔（乐希尔）",
+    "english_name": "Laseer",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "禁疗",
+    "mechanism": "范围伤害、减速和禁疗",
+    "modes": "装备I遇回血机制时优先试",
+    "gear": {
+      "main": "攻击%或生存主属性，按禁疗覆盖需求",
+      "sub": "怒气、攻速（有效时）、生命%、攻击及双暴",
+      "sets": "按实际覆盖率选辅助或输出套",
+      "artifact": "魔法输出或循环类；确保能覆盖关键治疗窗口"
+    },
+    "artifact": "同职业循环或魔法输出神器",
+    "priority": "先验证禁疗覆盖，再决定六星",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/laseer"
+    ]
+  },
+  {
+    "name": "维诺玛",
+    "english_name": "Venoma",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "埃德尔",
+    "english_name": "Elddr",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "伊迪丝",
+    "english_name": "Edith",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "卡丽丝特",
+    "english_name": "Calista",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "林克斯",
+    "english_name": "Lynx",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "克莉娅",
+    "english_name": "Kria",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "克博洛斯",
+    "english_name": "Cerberus",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "马尔里克",
+    "english_name": "Malrik",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "迈卡",
+    "english_name": "Myca",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "托罗多",
+    "english_name": "Torodor",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "艾瑞丝",
+    "english_name": "Aeris",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "哈尔兹王",
+    "english_name": "King Harz",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "艾尔莉丝",
+    "english_name": "Eirlys",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "待核实",
+    "build_type": "待核实",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "待核实技能倍率",
+      "sub": "待核实",
+      "sets": "暂不分配稀缺套装",
+      "artifact": "待核实职业与机制"
+    },
+    "artifact": "待核实职业与机制",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "古洛维茨",
+    "english_name": null,
+    "identity_status": "未映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "待核实",
+    "build_type": "待核实",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "待核实技能倍率",
+      "sub": "待核实",
+      "sets": "暂不分配稀缺套装",
+      "artifact": "待核实职业与机制"
+    },
+    "artifact": "待核实职业与机制",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "杰诺斯",
+    "english_name": null,
+    "identity_status": "未映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "待核实",
+    "build_type": "待核实",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "待核实技能倍率",
+      "sub": "待核实",
+      "sets": "暂不分配稀缺套装",
+      "artifact": "待核实职业与机制"
+    },
+    "artifact": "待核实职业与机制",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "亚洛特",
+    "english_name": "Knight Arlott",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "雷古拉斯",
+    "english_name": "Regulus",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "哈苏（Hatssut）",
+    "english_name": "Hatssut",
+    "identity_status": "历史明确英文名",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "伊德丽尔",
+    "english_name": "Idril",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "射手",
+    "build_type": "DPS",
+    "mechanism": "远程射手；大招扩展攻击覆盖，适合分路处理",
+    "modes": "装备III、地下城III候选",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "Idril's Gaze（历史+19），核对当前库存",
+    "priority": "六星A5满技能，先优化装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/idril"
+    ]
+  },
+  {
+    "name": "德洛丽丝",
+    "english_name": "Dolores",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "医师",
+    "build_type": "增攻",
+    "mechanism": "攻击倍率治疗与激励；普攻治疗频率不受攻速影响",
+    "modes": "BOSS、装备I–III可部署时",
+    "gear": {
+      "main": "攻击%为主",
+      "sub": "攻击%、固定攻击、怒气、生命%；不为双暴牺牲攻击",
+      "sets": "Warlord / Invigoration 等",
+      "artifact": "攻击或回怒辅助类"
+    },
+    "artifact": "Golden Scarab（黄金圣甲虫，历史库存+25）；确认实装",
+    "priority": "已满技能A5，优先装备攻击与循环",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/dolores"
+    ]
+  },
+  {
+    "name": "哈洛",
+    "english_name": "Hollow",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "医师",
+    "build_type": "回怒治疗",
+    "mechanism": "攻击型治疗、大招范围回怒",
+    "modes": "BOSS、装备副本",
+    "gear": {
+      "main": "攻击%与攻速（攻击型治疗适用）",
+      "sub": "攻速、怒气、攻击%、治疗效果及必要生命%",
+      "sets": "Invigoration 或适用辅助套；优先技能循环和存活",
+      "artifact": "回怒或治疗类，确认职业限制"
+    },
+    "artifact": "治疗或回怒神器；优先存活和回怒",
+    "priority": "已满技能A5，优化装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/hollow"
+    ]
+  },
+  {
+    "name": "奥格拉",
+    "english_name": "Olague",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "主坦与生存护盾方向；以实际承伤为准",
+    "modes": "装备II、地下城II",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "生命/护盾类神器，职业匹配",
+    "priority": "六星A5满技能；优化生存",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/olague"
+    ]
+  },
+  {
+    "name": "埃索尔德",
+    "english_name": "Isolde",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "北境领主、地面承伤与辅助",
+    "modes": "装备II、神器23候选",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "减伤护盾类；核对现有库存",
+    "priority": "六星A2满技能；先调装备",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/isolde"
+    ]
+  },
+  {
+    "name": "梅利尔",
+    "english_name": "Meriel",
+    "identity_status": "候选映射",
+    "profile_status": "有专项资料",
+    "role_snapshot": "守护者",
+    "build_type": "防御治疗",
+    "mechanism": "防御倍率治疗；A5附近友军恢复，不等于全局主治疗",
+    "modes": "神器23地面辅助、阵营试炼",
+    "gear": {
+      "main": "防御% + 生命% + 生命%为可测试起点",
+      "sub": "防御%、生命%、攻速、怒气",
+      "sets": "Immortal Warrior / Guardian；生命不足先保命",
+      "artifact": "Bastion Ring 或适用防御、护盾类"
+    },
+    "artifact": "Bastion Ring（堡垒戒指历史+16，核对是否在库）或其他防护件",
+    "priority": "五星A5满技能；仅生存不足时升六星",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/meriel"
+    ]
+  },
+  {
+    "name": "巴拉隆",
+    "english_name": "Baron",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "生命%和防御%按伤害类型及技能倍率混搭",
+      "sub": "生命%、防御%、怒气；视关卡补抗性及减伤",
+      "sets": "Life Force、Immortal Warrior / Guardian；优先生存",
+      "artifact": "同职业减伤、护盾、生命或防御类"
+    },
+    "artifact": "同职业减伤、护盾、生命或防御类",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "贪婪",
+    "english_name": "Greed",
+    "identity_status": "高置信候选",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "劳雷尔",
+    "english_name": "Laurel",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "撤退",
+    "mechanism": "晋升后的撤退/阵亡回怒与范围辅助；非全场效果",
+    "modes": "BOSS、装备副本有高台时",
+    "gear": {
+      "main": "生命%保命；不追求输出",
+      "sub": "怒气、生命%、防御%；按部署策略优化",
+      "sets": "Invigoration 或实用生存散件，核对触发条件",
+      "artifact": "低成本可用件；先完成所需晋升"
+    },
+    "artifact": "不抢输出神器；优先部署回怒功能",
+    "priority": "先核对晋升，保留五星",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes",
+      "https://fastidious.gg/heroes/laurel"
+    ]
+  },
+  {
+    "name": "马尔丽",
+    "english_name": "Marri",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "艾",
+    "english_name": "Ai",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "奥西伦",
+    "english_name": "Osiren",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "法伊琳",
+    "english_name": "Faelin",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  },
+  {
+    "name": "阿特洛克斯",
+    "english_name": "Atrox",
+    "identity_status": "候选映射",
+    "profile_status": "职业模板待个体核验",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "modes": "待按技能与副本机制核实",
+    "gear": {
+      "main": "攻击%为起点；按面板选择暴伤主属性",
+      "sub": "暴击率（接近100%且不溢出）、暴伤、攻击%、攻速；生存不足补生命%",
+      "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
+      "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
+    },
+    "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
+    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "sources": [
+      "https://worindex.com/",
+      "https://fastidious.gg/heroes"
+    ]
+  }
+]

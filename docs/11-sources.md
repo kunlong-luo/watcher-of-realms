@@ -20,3 +20,26 @@
 5. 推荐和推断（与事实分栏，不能写入用户确认字段）。
 
 原始长会话尚未完整恢复。未实际核对的英雄分类继续沿用旧档案并保留待核实标签。
+
+## V1.5 英雄及装备参考
+
+| 来源 | 用途 |
+| --- | --- |
+| [Sun Wukong](https://fastidious.gg/heroes/sun-wukong) | 孙悟空：专项机制或装备参考；有专项资料 |
+| [Volka](https://fastidious.gg/heroes/volka) | 沃尔卡：专项机制或装备参考；有专项资料 |
+| [Talin](https://fastidious.gg/heroes/talin) | 塔林：专项机制或装备参考；有专项资料 |
+| [Astrael](https://fastidious.gg/heroes/astrael) | 阿斯莱特：专项机制或装备参考；部分机制待核验 |
+| [Khamet](https://fastidious.gg/heroes/khamet) | 卡美特：专项机制或装备参考；有专项资料 |
+| [Vierna](https://fastidious.gg/heroes/vierna) | 维尔娜：专项机制或装备参考；有专项资料 |
+| [Ysildra](https://fastidious.gg/heroes/ysildra) | 伊希尔卓拉：专项机制或装备参考；有专项资料 |
+| [Laseer](https://fastidious.gg/heroes/laseer) | 勒西尔（乐希尔）：专项机制或装备参考；有专项资料 |
+| [Idril](https://fastidious.gg/heroes/idril) | 伊德丽尔：专项机制或装备参考；有专项资料 |
+| [Dolores](https://fastidious.gg/heroes/dolores) | 德洛丽丝：专项机制或装备参考；有专项资料 |
+| [Hollow](https://fastidious.gg/heroes/hollow) | 哈洛：专项机制或装备参考；有专项资料 |
+| [Olague](https://fastidious.gg/heroes/olague) | 奥格拉：专项机制或装备参考；有专项资料 |
+| [Isolde](https://fastidious.gg/heroes/isolde) | 埃索尔德：专项机制或装备参考；有专项资料 |
+| [Meriel](https://fastidious.gg/heroes/meriel) | 梅利尔：专项机制或装备参考；有专项资料 |
+| [Laurel](https://fastidious.gg/heroes/laurel) | 劳雷尔：专项机制或装备参考；有专项资料 |
+| [WOR INDEX](https://worindex.com/) | 英文英雄名单、职业及阵营交叉核对；不证明中文映射 |
+| [Fastidious 英雄索引](https://fastidious.gg/heroes) | 补充英文检索入口 |
+| [AyumiLove 装备套装](https://ayumilove.net/WOR-GEAR-SETS-GUIDE/) | 装备属性和套装参考 |

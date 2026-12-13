@@ -103,7 +103,7 @@
       "sets": "辅助/生存套，确认触发条件",
       "artifact": "辅助、护盾、回怒或减伤类，核对职业"
     },
-    "artifact": "辅助、护盾、回怒或减伤类，核对职业",
+    "artifact": "专属等级待确认；历史库存奥迪托雷袖剑+25，不直接认定当前专属等级",
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
@@ -194,7 +194,7 @@
       "artifact": "辅助、护盾、回怒或减伤类，核对职业"
     },
     "artifact": "辅助、护盾、回怒或减伤类，核对职业",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "priority": "六星60级A0满技能；优化治疗与领主配合",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -888,7 +888,7 @@
     ]
   },
   {
-    "name": "艾尔丽丝",
+    "name": "艾尔莉丝",
     "english_name": "Eirlys",
     "identity_status": "候选映射",
     "profile_status": "部分机制待核验",

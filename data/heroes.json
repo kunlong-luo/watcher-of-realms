@@ -70,7 +70,7 @@
     "role": "战术大师",
     "factions": "守望者小队、至高仲裁者",
     "lord_of": "—",
-    "notes": "星级、觉醒历史",
+    "notes": "星级、觉醒历史；用户提及专属强化，语音22/25级不明确；历史库存奥迪托雷袖剑+25，待确认实际专属等级",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -122,15 +122,15 @@
   {
     "name": "菈雅",
     "rarity": "传说",
-    "stars": "—",
-    "level": "—",
-    "awakening": "—",
+    "stars": "6",
+    "level": "60",
+    "awakening": "A0",
     "skills": "满级",
     "exclusive_artifact": "—",
     "role": "医师",
     "factions": "守望者小队",
     "lord_of": "守望者小队",
-    "notes": "领主",
+    "notes": "领主；2026-12-13 用户确认六星60级A0满技能",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -600,7 +600,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "艾尔丽丝",
+    "name": "艾尔莉丝",
     "rarity": "传说",
     "stars": "6",
     "level": "60",
@@ -610,7 +610,7 @@
     "role": "医师",
     "factions": "守望者小队",
     "lord_of": "—",
-    "notes": "旧档名艾尔莉丝；单体治疗、法杖；2026-12-13用户确认练度与阵营；英文名待核对",
+    "notes": "旧档异写艾尔丽丝；单体治疗、法杖；2026-12-13用户确认练度与阵营；中文名参考公开图鉴，英文对应待核",
     "classification_evidence": "2026-12-13 用户确认职业、阵营；稀有度沿用旧档案",
     "ownership_evidence": "现有档案记录"
   },

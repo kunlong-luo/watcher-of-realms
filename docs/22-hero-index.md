@@ -14,7 +14,7 @@
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔林 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
-| 菈雅 | Laya | 高置信候选 | 医师 | — | — | — | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
+| 菈雅 | Laya | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | AMR23、GR2、GD2、ARENA-ST |
 | 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | 60 | — | — | — | GD2、GB-DAILY、ARENA-ST |
 | 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | — |
@@ -46,7 +46,7 @@
 | 托罗多 | Torodor | 高置信候选 | 守护者 | — | 50* | — | — | — | GB-DAILY、FACTION、ARENA-ST |
 | 艾瑞丝 | Aeris | 候选映射 | 战士 | — | 50* | A1* | — | — | — |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | — | — | — | — | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
-| 艾尔丽丝 | Eirlys | 候选映射 | 医师 | 6 | 60 | A0 | 满级 | — | — |
+| 艾尔莉丝 | Eirlys | 候选映射 | 医师 | 6 | 60 | A0 | 满级 | — | — |
 | 古洛维茨 | — | 未映射 | 待核实 | — | — | — | — | — | — |
 | 杰诺斯 | — | 未映射 | 待核实 | — | — | — | — | — | — |
 | 亚洛特 | Knight Arlott | 候选映射 | 守护者 | — | — | — | — | — | — |

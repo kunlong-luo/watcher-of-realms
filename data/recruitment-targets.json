@@ -70,7 +70,7 @@
       "role": "医师",
       "mechanism": "群体治疗、友方净化、场上友军回怒辅助",
       "limitation": "通常需要高台部署；不能默认解决神器23无高台限制",
-      "when": "常规副本或BOSS确实缺净化/回怒时；先核对艾尔丽丝其他技能",
+      "when": "常规副本或BOSS确实缺净化/回怒时；先核对艾尔莉丝其他技能",
       "sources": [
         "https://fastidious.gg/heroes/elowyn",
         "https://wardsage.com/en/heroes/elowyn"
@@ -245,7 +245,7 @@
   ],
   "identity_review": [
     {
-      "name": "艾尔丽丝",
+      "name": "艾尔莉丝",
       "possible_english": "Eirlys",
       "status": "用户确认中文英雄与练度；Eirlys英文对应仍待核",
       "mechanism": "用户确认单体治疗、法杖；公开Eirlys的其他技能不能直接归入本账号",

@@ -949,7 +949,7 @@
       "rank": 31,
       "tier": "A",
       "special_skill": "低血量触发免伤，每次部署一次；受击次数触发阻挡敌人群晕",
-      "exclusive_name": "Lionheart Pommel（中文名待核）",
+      "exclusive_name": "狮心剑首",
       "exclusive_effect": "部署阻挡+1；大招增加自身及范围友军生命上限",
       "key_awakening": "A1 大招范围增防；A3 在场守护者减伤；A5 低血免伤触发时回满血",
       "sources": [
@@ -961,7 +961,8 @@
         "skill": "低血免伤、受击群晕",
         "exclusive": "阻挡+1、范围生命上限提升",
         "awakening": "A1 范围增防；A3 守护者减伤；A5 免伤回满血"
-      }
+      },
+      "exclusive_name_evidence": "2026-12-13 用户确认中文名狮心剑首；保留原记录+13"
     },
     {
       "name": "哈苏（Hatssut）",

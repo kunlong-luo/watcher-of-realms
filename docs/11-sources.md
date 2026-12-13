@@ -60,3 +60,26 @@
 | 每日公会BOSS | [Drake's Chasm](https://watcher-of-realms.fandom.com/wiki/Drake%27s_Chasm) | 每日伤害与奖励 |
 | 阵营试炼 | [Game Modes](https://minislop.studio/en/watcher-of-realms/modes) | 模式参考 |
 | 竞技场 | [Arena](https://watcher-of-realms.fandom.com/wiki/Arena) / [单体](https://watcher-of-realms.fandom.com/wiki/Single-Target_DPS_Arena) / [群体](https://watcher-of-realms.fandom.com/wiki/AoE_DPS_Arena) | 三种竞技场及费用策略 |
+
+## V1.7 机制与候选来源
+
+以下来源本次检索可见技能/定位摘要支持候选分析，不用于认定用户拥有或缺失。技能数值可能随版本、等级而异，避免照搬倍率。
+
+| 英雄 | 资料 | 用途 |
+| --- | --- | --- |
+| Draelyn | [1](https://fastidious.gg/heroes/draelyn) / [2](https://wardsage.com/en/heroes/draelyn) | 生命倍率治疗、溢出治疗转护盾、范围减伤与保命机制 |
+| Khadgrim | [1](https://fastidious.gg/heroes/khadgrim) / [2](https://wardsage.com/en/heroes/khadgrim) | 自身护盾、自我恢复/复活、相邻友军护盾与减伤 |
+| Constance | [1](https://fastidious.gg/heroes/constance) / [2](https://wardsage.com/en/heroes/constance) | 地面治疗与范围攻击激励 |
+| Elowyn | [1](https://fastidious.gg/heroes/elowyn) / [2](https://wardsage.com/en/heroes/elowyn) | 群体治疗、友方净化、场上友军回怒辅助 |
+| Iovar | [1](https://fastidious.gg/heroes/iovar) / [2](https://watcher-of-realms.fandom.com/wiki/Iovar) | 阵营射程增益、单体爆发及射手协同 |
+| Aracha | [1](https://fastidious.gg/heroes/aracha) / [2](https://watcher-of-realms.fandom.com/wiki/Aracha) | 贯星射程及阵营增益，自身远程战斗 |
+| Ingrid | [1](https://fastidious.gg/heroes/ingrid) / [2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) | 单体/群体模式切换、远距离输出、守望领主与仲裁阵营身份 |
+| Praetus | [1](https://fastidious.gg/heroes/praetus) / [2](https://watcher-of-realms.fandom.com/wiki/Praetus) | 仲裁领主及真伤机制 |
+| Rivenhald | [1](https://fastidious.gg/heroes/rivenhald) / [2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) | 护盾协同、治疗与北境领主机制 |
+| Demi | [1](https://watcher-of-realms.fandom.com/wiki/Demi) / [2](https://worindex.com/) | 范围攻击、减速、禁疗与阵营领主 |
+| Nastya | [1](https://wardsage.com/en/heroes/nastya) / [2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) | 魔法输出、毒机制、秘法领主 |
+| Lucius | [1](https://wardsage.com/en/heroes/lucius) / [2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) | 敌方增益驱散与对空输出 |
+| Silas | [1](https://fastidious.gg/heroes/silas) / [2](https://wardsage.com/en/heroes/silas) | 单体物理输出、无视防御机制；与维尔娜羁绊 |
+| Eirlys | [1](https://fastidious.gg/heroes/eirlys) / [2](https://minislop.studio/en/watcher-of-realms/heroes/eirlys) | 高台医师，治疗、减伤、回怒与保命 |
+
+召唤参考：[社区规则](https://watcher-of-realms.fandom.com/wiki/Banner)、[官方公告渠道](https://www.youtube.com/channel/UCwjjdREI10MFG0_2iosWCKw)。不承诺当前池或旧保底数字仍有效。

@@ -78,3 +78,25 @@ for t in tasks:
     assert all(n in by_name for n in t['heroes']), t['id']
     assert t['condition'] and t['accept'] and t['resource']
 print('PASS: lineup references, lord candidates, evidence and training tasks:',len(plans),len(tasks))
+
+gaps=json.loads((root/'data/mechanism-gaps.json').read_text(encoding='utf-8'))
+recruit=json.loads((root/'data/recruitment-targets.json').read_text(encoding='utf-8'))
+gap_ids={g['id'] for g in gaps}
+plan_ids={p['id'] for p in plans}
+known_en={p['english_name'].casefold() for p in profiles if p['english_name']}
+assert len(gap_ids)==len(gaps)
+for g in gaps:
+    assert all(n in by_name for n in g['owned'])
+    assert set(g['modes'])<=plan_ids and g['test']
+targets=recruit['targets']
+assert len({t['id'] for t in targets})==len(targets)
+assert len({t['english_name'].casefold() for t in targets})==len(targets)
+assert dict(Counter(t['priority'] for t in targets))==recruit['priority_counts']
+for t in targets:
+    assert t['ownership_status']=='未记录拥有，待游戏内确认'
+    assert t['priority'] in ('S','A','B') and set(t['gap_ids'])<=gap_ids
+    assert t['english_name'].casefold() not in known_en
+    assert t['sources'] and t['when'] and t['limitation']
+for r in recruit['identity_review']:
+    assert r['name'] in by_name and r['possible_english'].casefold() not in {t['english_name'].casefold() for t in targets}
+print('PASS: mechanism gaps, external target separation and identity review:',len(gaps),len(targets))

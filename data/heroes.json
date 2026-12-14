@@ -930,7 +930,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "蜗牛（疑似涡流）",
+    "name": "涡流",
     "rarity": "史诗",
     "stars": "5",
     "level": "50",
@@ -940,8 +940,8 @@
     "role": "医师",
     "factions": "北境王座",
     "lord_of": "—",
-    "notes": "用户确认北境五星一觉；疑似涡流，职业及稀有度按候选暂记，身份待确认",
-    "classification_evidence": "用户确认北境；涡流仅候选",
+    "notes": "用户确认涡流，五星50级、A1；技能未记录",
+    "classification_evidence": "用户确认身份；北境王座紫卡医师",
     "ownership_evidence": "现有档案记录"
   }
 ]

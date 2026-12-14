@@ -17,8 +17,8 @@
       "depth": 20,
       "coverage": 8.3,
       "lord": 8.8,
-      "records": 13,
-      "ranked_members": 13,
+      "records": 14,
+      "ranked_members": 14,
       "six_star_records": 10,
       "roles": [
         "战术大师",
@@ -38,18 +38,19 @@
     },
     {
       "faction": "北境王座",
-      "score": 88.6,
+      "score": 91.9,
       "rank": 2,
-      "core": 51.5,
+      "core": 53.1,
       "depth": 20,
-      "coverage": 8.3,
+      "coverage": 10,
       "lord": 8.8,
-      "records": 14,
-      "ranked_members": 14,
-      "six_star_records": 9,
+      "records": 20,
+      "ranked_members": 19,
+      "six_star_records": 10,
       "roles": [
         "守护者",
         "射手",
+        "医师",
         "法师",
         "战术大师",
         "战士"
@@ -58,8 +59,8 @@
         "奥格拉",
         "亚琪拉",
         "埃索尔德",
-        "伊希尔卓拉",
-        "关羽"
+        "艾尔莉丝",
+        "米丹"
       ],
       "best_lord": "埃索尔德"
     },
@@ -92,9 +93,9 @@
     },
     {
       "faction": "秘法会",
-      "score": 71.2,
+      "score": 71.5,
       "rank": 4,
-      "core": 49.4,
+      "core": 49.7,
       "depth": 10,
       "coverage": 5,
       "lord": 6.8,
@@ -166,9 +167,9 @@
     },
     {
       "faction": "炼狱爆破",
-      "score": 62.6,
+      "score": 62.8,
       "rank": 7,
-      "core": 44.3,
+      "core": 44.5,
       "depth": 10,
       "coverage": 8.3,
       "lord": 0,

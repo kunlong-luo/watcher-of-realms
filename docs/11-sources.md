@@ -97,3 +97,5 @@
 - [暴食](https://minislop.studio/en/watcher-of-realms/heroes/gluttony)、[暴怒](https://minislop.studio/en/watcher-of-realms/heroes/wrath)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)：核实职业、阵营、领主及本轮已解锁觉醒效果。
 
 - [伊欧娜 Eona](https://minislop.studio/en/watcher-of-realms/heroes/eona)、[阿比祖 Abyzou](https://minislop.studio/en/watcher-of-realms/heroes/abyzou)：核实阵营、职业、领主及技能机制。阿比祖觉醒未获用户确认，展示 A0 不代表实测未觉醒。
+
+- [派洛斯 Pyros](https://minislop.studio/en/watcher-of-realms/heroes/pyros)、[中文阵营攻略](https://www.taptap.cn/moment/601034517691502414)：炼狱爆破紫卡法师领主，集火及穿透机制。

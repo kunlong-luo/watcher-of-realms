@@ -6,11 +6,11 @@
 
 | 中文名 | 英文名 | 身份状态 | 职业 | 星级 | 等级 | 觉醒 | 技能 | 专属 | 候选玩法 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6* | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | 60 | A1 | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
+| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
+| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 瓦雷亚 | Valara | 候选映射 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
-| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
+| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔琳 | Talin | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
@@ -35,13 +35,13 @@
 | 诺克图恩 | Nocturne | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | +10 | GB-DAILY |
 | 勒席尔 | Laseer | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1 |
 | 维诺玛 | Venoma | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1、FACTION、ARENA-AOE |
-| 埃尔德 | Elddr | 候选映射 | 战士 | 5* | 50 | A0 | 未满 | — | FACTION |
-| 伊迪丝 | Edith | 高置信候选 | 守护者 | 5* | 50 | A0 | 未满 | — | — |
-| 卡丽丝特 | Calista | 高置信候选 | 战士 | 5* | 50 | A0 | 未满 | — | — |
-| 琳克斯 | Lynx | 高置信候选 | 射手 | 5* | 50 | A0 | 未满 | — | — |
-| 克莉娅 | Kria | 候选映射 | 法师 | 5* | 50 | A0 | 未满 | — | — |
-| 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5* | 50 | A0 | 未满 | — | — |
-| 马尔里克 | Malrik | 高置信候选 | 法师 | 5* | 50 | A0 | 未满 | — | — |
+| 埃尔德 | Elddr | 候选映射 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 伊迪丝 | Edith | 高置信候选 | 守护者 | 5 | 50 | A0 | 未满 | — | — |
+| 卡丽丝特 | Calista | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
+| 琳克斯 | Lynx | 高置信候选 | 射手 | 5 | 50 | A0 | 未满 | — | — |
+| 克莉娅 | Kria | 候选映射 | 法师 | 5 | 50 | A0 | 未满 | — | — |
+| 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
+| 马尔里克 | Malrik | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | A1 | 未满 | — | GB-DAILY、FACTION、ARENA-ST |
 | 艾瑞斯 | Aeris | 候选映射 | 战士 | 6 | 60 | A1 | 未满 | — | — |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |

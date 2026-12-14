@@ -4,6 +4,32 @@
 
 不再以收集全部英雄面板为前置条件。发行方版本公告用于确认更新范围，具体波次、技能与套装参考非官方数据库；实测结果另记。
 
+## 版本与关卡核查
+
+2026-12-14 核查：国际服 iOS [发行方版本公告](https://apps.apple.com/cz/app/watcher-of-realms/id1585948508) 为 **1.6.56.853.1（12月7日）**；[关卡数据库](https://minislop.studio/en/watcher-of-realms/stages) 为 **1.6.54.853.1（12月13日导出）**，非官方。两者版本不一致，尚不能证明最新正式服关卡机制完全相同。公告提及多名英雄调整，未列出四个关卡的逐关改动。
+
+| 关卡 | 敌人 | 飞行 | 波次 | 初始费用 | 编队/部署 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [装备副本Ⅰ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22) | 63 | 26 | 5 | 30 | 10/8 |
+| [装备副本Ⅱ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) | 43 | 0 | 5 | 35 | 10/8 |
+| [装备副本Ⅲ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) | 31 | 31 | 5 | 15 | 10/8 |
+| [神器材料副本第23关](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) | 115 | 108 | 7 | 25 | 10/8 |
+
+先行服新关卡与宝石等消息不计为正式服已开放；毕业装备、具体地图、技能倍率和成功案例需逐项复核。当前攻略为 L2 初步研究，不保证通关。
+
+## 攻略质量等级
+
+| 等级 | 验收标准 |
+| :--- | :--- |
+| L1 | 依据账号英雄池给出完整编队 |
+| L2 | 核查关卡机制、版本、部署与敌人类型；版本差异单列 |
+| L3 | 核算领主覆盖、技能倍率、装备套装、神器及输出和生存 |
+| L4 | 完成地图站位、朝向、部署费用与技能/撤退流程 |
+| L5 | 对照当前正式服同关卡成功案例及相近练度；验证方案可行性 |
+| L6 | 用户实际通关且同配置连续3次稳定复测 |
+
+优先完成 L3–L5，资料不足时明确保留首测状态；仅实际通关和稳定复测可标为 L6。
+
 ## 突破路线
 
 | 优先级 | 玩法 | 当前 | 目标 |
@@ -31,13 +57,13 @@
 
 **替换：** 巴耶克暂替补（暴击率53%）；优先调整漏怪路线的覆盖，必要时换伊莱莎试领主或换回巴耶克。
 
-**验收：** 漏怪先调整射程与站位；禁疗导致死亡先处理施加者。；同配置首通后复测3次再转为常刷，逐关挑战23、24。
+**验收：** 漏怪先调整射程与站位；禁疗导致死亡先处理施加者；同配置首通后复测3次再转为常刷，逐关挑战23、24。
 
 [资料1](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) · [资料2](https://minislop.studio/en/watcher-of-realms/heroes/valara)
 
 ## 装备副本Ⅰ第22关
 
-后期密集敌群与回血压力；禁疗覆盖、范围魔法输出和爆发窗口优先。
+公开数据库记录63名敌人（26名飞行）、5波；首领范围回血。兼顾禁疗、范围魔法输出及对空覆盖。
 
 | 领主 | 其余成员 |
 | --- | --- |
@@ -46,10 +72,11 @@
 1. 勒席尔先以现有五星测试禁疗覆盖；无需为领主席位盲目升星。
 2. 婕努斯满技能作为基线；喀美特优先试提高攻击、适当让出暴伤，维尔娜依固定攻击间隔机制配装。
 3. 德洛丽丝激励与范围输出终结技对齐，劳雷尔在所需晋升效果已解锁时用于撤退回怒。
+4. 第2、4、5波有飞行敌人；核对法师的实际对空与射程，必要时范海辛替换劳雷尔。
 
-**替换：** 禁疗覆盖不足优先调整勒席尔；若输出不足比较别西卜替换伊希尔卓拉；如阿比祖领主增益覆盖不足比较菈雅。
+**替换：** 禁疗覆盖不足优先调整勒席尔；若输出不足比较别西卜替换伊希尔卓拉；如阿比祖领主增益覆盖不足比较菈雅；漏飞行怪时先核对对空覆盖，必要时范海辛替换劳雷尔。
 
-**验收：** 记录回血前后血量和防线崩溃原因；每次只调整一处。；首通后同配置复测3次，逐关推进23、24。
+**验收：** 记录回血前后血量和防线崩溃原因；每次只调整一处；首通后同配置复测3次，逐关推进23、24。
 
 [资料1](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22) · [资料2](https://watcher-of-realms.fandom.com/wiki/Gear_Raid_I) · [资料3](https://minislop.studio/en/watcher-of-realms/heroes/laseer)
 
@@ -67,7 +94,7 @@
 
 **替换：** 保护不足比较阿斯莱特或梅利尔替换一个输出/辅助；爆发不足可用德洛丽丝替换低收益辅助。
 
-**验收：** 区分坦克承伤、群体爆发、回场不及时与超时。；首通后复测3次，逐关推进23、24。
+**验收：** 区分坦克承伤、群体爆发、回场不及时与超时；首通后复测3次，逐关推进23、24。
 
 [资料1](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) · [资料2](https://watcher-of-realms.fandom.com/wiki/Gear_Raid_II)
 
@@ -86,7 +113,7 @@
 
 **替换：** 漏怪优先保留哪吒、瓦蕾亚并调整射程；生存不足以埃索尔德替换一名非关键输出；关羽用于地面清怪或承伤补位，不默认可对空。
 
-**验收：** 漏怪优先解决对空；首个阵亡是输出则检查护盾和治疗覆盖；全部存活但超时才提高伤害。；首通后同配置复测3次；未改善继续刷第22关。
+**验收：** 漏怪优先解决对空；首个阵亡是输出则检查护盾和治疗覆盖；全部存活但超时才提高伤害；首通后同配置复测3次；未改善继续刷第22关。
 
 [资料1](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) · [资料2](https://www.youtube.com/watch?v=zjTVtPu-WO8) · [资料3](https://minislop.studio/en/watcher-of-realms/heroes/ne-zha) · [资料4](https://minislop.studio/en/watcher-of-realms/heroes/valara) · [资料5](https://minislop.studio/en/watcher-of-realms/heroes/astrael) · [资料6](https://minislop.studio/en/watcher-of-realms/heroes/meriel)
 

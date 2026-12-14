@@ -135,3 +135,16 @@
 - [神器材料副本第23关](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23)、[装备副本Ⅲ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) 等：非官方关卡数据库；技能页显示数据版本1.6.54.853.1、2026-12-13导出，具体页面数据以各自标注为准。
 - [阿斯莱特](https://minislop.studio/en/watcher-of-realms/heroes/astrael)、[梅利尔](https://minislop.studio/en/watcher-of-realms/heroes/meriel)、[哪吒](https://minislop.studio/en/watcher-of-realms/heroes/ne-zha)、[瓦蕾亚](https://minislop.studio/en/watcher-of-realms/heroes/valara)：技能机制依据；不代表账号实际通关。
 - [装备套装](https://minislop.studio/en/watcher-of-realms/gear)、[套装攻略](https://ayumilove.net/WOR-GEAR-SETS-GUIDE/)：套装参考，配装目标是账号阶段性建议。
+
+## 2026-12-14 最新版本差异复核
+
+2026-12-14 核查：国际服 iOS [发行方版本公告](https://apps.apple.com/cz/app/watcher-of-realms/id1585948508) 为 **1.6.56.853.1（12月7日）**；[关卡数据库](https://minislop.studio/en/watcher-of-realms/stages) 为 **1.6.54.853.1（12月13日导出）**，非官方。两者版本不一致，尚不能证明最新正式服关卡机制完全相同。公告提及多名英雄调整，未列出四个关卡的逐关改动。
+
+| 关卡 | 敌人 | 飞行 | 波次 | 初始费用 | 编队/部署 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [装备副本Ⅰ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22) | 63 | 26 | 5 | 30 | 10/8 |
+| [装备副本Ⅱ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) | 43 | 0 | 5 | 35 | 10/8 |
+| [装备副本Ⅲ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) | 31 | 31 | 5 | 15 | 10/8 |
+| [神器材料副本第23关](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) | 115 | 108 | 7 | 25 | 10/8 |
+
+先行服新关卡与宝石等消息不计为正式服已开放；毕业装备、具体地图、技能倍率和成功案例需逐项复核。当前攻略为 L2 初步研究，不保证通关。

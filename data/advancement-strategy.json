@@ -244,11 +244,12 @@
   "sources": [
     {
       "kind": "发行方App Store版本说明",
-      "url": "https://apps.apple.com/st/app/watcher-of-realms/id1585948508"
+      "url": "https://apps.apple.com/cz/app/watcher-of-realms/id1585948508",
+      "version": "1.6.56.853.1"
     },
     {
       "kind": "非官方关卡及技能数据库",
-      "version": "1.6.54.853.1（英雄页标注2026-12-13导出）",
+      "version": "1.6.54.853.1（2026-12-13导出）",
       "url": "https://minislop.studio/en/watcher-of-realms/stages"
     },
     {
@@ -256,5 +257,110 @@
       "url": "https://ayumilove.net/WOR-GEAR-SETS-GUIDE/"
     }
   ],
-  "limitations": "配装目标非官方门槛；无具体套装、晋升和神器佩戴时不推断。首测方案不保证最优或通关。公开机制与游戏内冲突时以游戏内为准。"
+  "limitations": "配装目标非官方门槛；无具体套装、晋升和神器佩戴时不推断。首测方案不保证最优或通关。公开机制与游戏内冲突时以游戏内为准。 最新客户端与数据库版本不一致，尚无逐关正式服适配证明。",
+  "version_review": {
+    "checked_at": "2026-12-14",
+    "platform": "iOS 国际服",
+    "latest_public_client_version": "1.6.56.853.1",
+    "client_release_date": "2026-12-07",
+    "client_source": "https://apps.apple.com/cz/app/watcher-of-realms/id1585948508",
+    "database_game_version": "1.6.54.853.1",
+    "database_export_date": "2026-12-13",
+    "database_official": false,
+    "compatibility": "尚未证实",
+    "notes": "官方公告确认多名英雄调整，但未逐关披露机制是否改变；版本差异不等于关卡一定改变。未证实的先行服内容不得当作正式服已开放。"
+  },
+  "stage_references": [
+    {
+      "id": "GR1",
+      "name": "装备副本Ⅰ第22关",
+      "stage_parameters": {
+        "enemies": 63,
+        "flying": 26,
+        "waves": 5,
+        "starting_cost": 30,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "recommended_power_min": 675000,
+        "recommended_power_max": 900000
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22"
+    },
+    {
+      "id": "GR2",
+      "name": "装备副本Ⅱ第22关",
+      "stage_parameters": {
+        "enemies": 43,
+        "flying": 0,
+        "waves": 5,
+        "starting_cost": 35,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "recommended_power_min": 675000,
+        "recommended_power_max": 900000
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22"
+    },
+    {
+      "id": "GR3",
+      "name": "装备副本Ⅲ第22关",
+      "stage_parameters": {
+        "enemies": 31,
+        "flying": 31,
+        "waves": 5,
+        "starting_cost": 15,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "recommended_power_min": 675000,
+        "recommended_power_max": 900000
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22"
+    },
+    {
+      "id": "AMR23",
+      "name": "神器材料副本第23关",
+      "stage_parameters": {
+        "enemies": 115,
+        "flying": 108,
+        "waves": 7,
+        "starting_cost": 25,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "recommended_power_min": 637500,
+        "recommended_power_max": 900000
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23"
+    }
+  ],
+  "quality_standard": {
+    "levels": [
+      {
+        "level": "L1",
+        "criteria": "依据账号英雄池给出完整编队"
+      },
+      {
+        "level": "L2",
+        "criteria": "核查关卡机制、版本、部署与敌人类型；版本差异单列"
+      },
+      {
+        "level": "L3",
+        "criteria": "核算领主覆盖、技能倍率、装备套装、神器及输出和生存"
+      },
+      {
+        "level": "L4",
+        "criteria": "完成地图站位、朝向、部署费用与技能/撤退流程"
+      },
+      {
+        "level": "L5",
+        "criteria": "对照当前正式服同关卡成功案例及相近练度；验证方案可行性"
+      },
+      {
+        "level": "L6",
+        "criteria": "用户实际通关且同配置连续3次稳定复测"
+      }
+    ],
+    "current": "L2初步完成；最新正式服适配未证实",
+    "target_before_test": "L5（资料允许时）；不足则明确标为首测建议",
+    "verified_requires": "L6实际通关复测，不承诺100%通关"
+  }
 }

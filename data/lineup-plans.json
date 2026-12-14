@@ -76,16 +76,25 @@
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
     "stage_parameters": {
-      "recommended_power_min": 637500,
-      "recommended_power_max": 900000,
+      "enemies": 115,
+      "flying": 108,
+      "waves": 7,
+      "starting_cost": 25,
       "squad_size": 10,
       "deploy_limit": 8,
-      "starting_cost": 25,
-      "waves": 7,
-      "enemies": 115,
-      "flying": 108
+      "recommended_power_min": 637500,
+      "recommended_power_max": 900000
     },
-    "research_as_of": "2026-12-14"
+    "research_as_of": "2026-12-14",
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-13",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23"
+    },
+    "guide_quality": "L2初步完成，版本适配及实战待验证"
   },
   {
     "id": "GR1",
@@ -116,17 +125,20 @@
       "索拉利斯",
       "马尔丽",
       "贪婪",
-      "菈雅"
+      "菈雅",
+      "范海辛"
     ],
-    "mechanic": "后期密集敌群与回血压力；禁疗覆盖、范围魔法输出和爆发窗口优先。",
+    "mechanic": "公开数据库记录63名敌人（26名飞行）、5波；首领范围回血。兼顾禁疗、范围魔法输出及对空覆盖。",
     "setup": [
       "勒席尔先以现有五星测试禁疗覆盖；无需为领主席位盲目升星。",
       "婕努斯满技能作为基线；喀美特优先试提高攻击、适当让出暴伤，维尔娜依固定攻击间隔机制配装。",
-      "德洛丽丝激励与范围输出终结技对齐，劳雷尔在所需晋升效果已解锁时用于撤退回怒。"
+      "德洛丽丝激励与范围输出终结技对齐，劳雷尔在所需晋升效果已解锁时用于撤退回怒。",
+      "第2、4、5波有飞行敌人（数据库波次）；先确认法师实际对空与射程，必要时范海辛替换劳雷尔，保留禁疗及范围输出。"
     ],
     "test": [
       "记录回血前后血量和防线崩溃原因；每次只调整一处。",
-      "首通后同配置复测3次，逐关推进23、24。"
+      "首通后同配置复测3次，逐关推进23、24。",
+      "单独验证飞行路线是否失守，不把范围输出自动等同于有效对空。"
     ],
     "gate": "逐关通过22、23、24，不跳级；连续3次稳定通关才升级常刷关卡。",
     "sources": [
@@ -152,12 +164,31 @@
         "哈洛",
         "劳雷尔"
       ],
-      "swap": "禁疗覆盖不足优先调整勒席尔；若输出不足比较别西卜替换伊希尔卓拉；如阿比祖领主增益覆盖不足比较菈雅。",
-      "focus": "后期密集敌群与回血压力；禁疗覆盖、范围魔法输出和爆发窗口优先。",
+      "swap": "禁疗覆盖不足优先调整勒席尔；若输出不足比较别西卜替换伊希尔卓拉；如阿比祖领主增益覆盖不足比较菈雅。 若飞行敌人漏怪，优先检查法师对空覆盖；必要时范海辛替换劳雷尔。",
+      "focus": "公开数据库记录63名敌人（26名飞行）、5波；首领范围回血。兼顾禁疗、范围魔法输出及对空覆盖。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
-    "research_as_of": "2026-12-14"
+    "research_as_of": "2026-12-14",
+    "stage_parameters": {
+      "enemies": 63,
+      "flying": 26,
+      "waves": 5,
+      "starting_cost": 30,
+      "squad_size": 10,
+      "deploy_limit": 8,
+      "recommended_power_min": 675000,
+      "recommended_power_max": 900000
+    },
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-13",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22"
+    },
+    "guide_quality": "L2初步完成，版本适配及实战待验证"
   },
   {
     "id": "GR2",
@@ -230,7 +261,26 @@
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
-    "research_as_of": "2026-12-14"
+    "research_as_of": "2026-12-14",
+    "stage_parameters": {
+      "enemies": 43,
+      "flying": 0,
+      "waves": 5,
+      "starting_cost": 35,
+      "squad_size": 10,
+      "deploy_limit": 8,
+      "recommended_power_min": 675000,
+      "recommended_power_max": 900000
+    },
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-13",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22"
+    },
+    "guide_quality": "L2初步完成，版本适配及实战待验证"
   },
   {
     "id": "GR3",
@@ -302,7 +352,26 @@
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
-    "research_as_of": "2026-12-14"
+    "research_as_of": "2026-12-14",
+    "stage_parameters": {
+      "enemies": 31,
+      "flying": 31,
+      "waves": 5,
+      "starting_cost": 15,
+      "squad_size": 10,
+      "deploy_limit": 8,
+      "recommended_power_min": 675000,
+      "recommended_power_max": 900000
+    },
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-13",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22"
+    },
+    "guide_quality": "L2初步完成，版本适配及实战待验证"
   },
   {
     "id": "GD1",

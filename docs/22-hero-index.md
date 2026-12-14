@@ -21,7 +21,7 @@
 | 罗莎莉娅 | Rosalia | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
 | 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
 | 特薇拉 | Twyla | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | — |
-| 范海辛 | Dr. Van Helsing | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、GB-DAILY、FACTION、ARENA-AA |
+| 范海辛 | Dr. Van Helsing | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR1、GR3、GD3、GB-DAILY、FACTION、ARENA-AA |
 | 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1 | 未满 | +10 | GR3、GD3、FACTION、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、FACTION、ARENA-AA |
 | 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、FACTION、ARENA-AA |

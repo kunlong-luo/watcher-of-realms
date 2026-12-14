@@ -1637,5 +1637,28 @@
       "https://minislop.studio/en/watcher-of-realms/factions/grey-blades",
       "https://www.taptap.cn/moment/877315316445611204?group_id=724766"
     ]
+  },
+  {
+    "name": "弗拉多夫",
+    "english_name": "Vladov",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "战士",
+    "build_type": "领主/流血输出",
+    "mechanism": "混沌阵营低血增伤与穿透；耗血转攻击、击杀回血、群体流血。领主增益针对混沌，非噩梦。",
+    "modes": "混沌试炼、流血协同候选；按实测",
+    "gear": {
+      "main": "攻击%或暴伤；兼顾生命%与生存",
+      "sub": "双暴、有效攻速、攻击%、生命%",
+      "sets": "复用适配输出套装",
+      "artifact": "同职业适配伤害或生存神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "四星，等级未确认；优先测试混沌领主增益，不盲目投入资源",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/vladov",
+      "https://www.taptap.cn/moment/605824797078720115",
+      "https://fastidious.gg/heroes/vladov"
+    ]
   }
 ]

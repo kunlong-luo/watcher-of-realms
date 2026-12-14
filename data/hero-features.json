@@ -663,7 +663,7 @@
       "importance": 37.2,
       "training": 15,
       "score": 52.2,
-      "rank": 72,
+      "rank": 73,
       "tier": "B",
       "special_skill": "大招群体击退；击中多个敌人加快护盾充能",
       "exclusive_name": null,
@@ -684,7 +684,7 @@
       "importance": 37.2,
       "training": 15,
       "score": 52.2,
-      "rank": 73,
+      "rank": 74,
       "tier": "B",
       "special_skill": "击退叠加伤害，标记敌人移动时追加伤害",
       "exclusive_name": null,
@@ -726,7 +726,7 @@
       "importance": 37.2,
       "training": 15,
       "score": 52.2,
-      "rank": 74,
+      "rank": 75,
       "tier": "B",
       "special_skill": "候选 Kria：乌鸦召唤物强化，攻击附减速",
       "exclusive_name": null,
@@ -747,7 +747,7 @@
       "importance": 38.4,
       "training": 15,
       "score": 53.4,
-      "rank": 71,
+      "rank": 72,
       "tier": "B",
       "special_skill": "首次部署减费，首次阵亡为法师减费；死亡留下持续伤害地块",
       "exclusive_name": null,
@@ -1599,6 +1599,29 @@
         "skill": "追击增伤、双目标输出",
         "exclusive": "",
         "awakening": ""
+      }
+    },
+    {
+      "name": "弗拉多夫",
+      "importance": 49.2,
+      "training": 5.3,
+      "score": 54.5,
+      "rank": 71,
+      "tier": "B",
+      "special_skill": "混沌领主按阵营成员损失生命提高伤害及穿透；大招耗血转攻击，击杀回血；群体流血",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "A1 普攻概率附流血；A3 低血持续回血（每次部署一次）",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/vladov",
+        "https://www.taptap.cn/moment/605824797078720115",
+        "https://fastidious.gg/heroes/vladov"
+      ],
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "混沌低血增伤/穿透、群体流血",
+        "exclusive": "",
+        "awakening": "A1 普攻概率流血；A3 低血回血"
       }
     }
   ]

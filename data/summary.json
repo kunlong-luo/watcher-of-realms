@@ -1,10 +1,11 @@
 {
-  "records": 74,
+  "records": 75,
   "rarity": {
     "传说": 43,
-    "史诗": 31
+    "史诗": 32
   },
   "stars": {
+    "4": 1,
     "5": 29,
     "6": 34,
     "6*": 3,
@@ -14,12 +15,13 @@
   "level": {
     "1": 1,
     "50": 36,
-    "60": 37
+    "60": 37,
+    "—": 1
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 31,
+    "—": 32,
     "A4*": 1,
     "A0": 5,
     "A0*": 1,
@@ -32,16 +34,16 @@
   },
   "skills": {
     "满级": 35,
-    "—": 18,
+    "—": 19,
     "未满": 19,
     "基本满": 2
   },
   "role_rows": [
     [
       "战士",
-      17,
+      18,
       13,
-      4,
+      5,
       8,
       9
     ],
@@ -101,9 +103,9 @@
     ],
     [
       "噩梦议会",
-      13,
+      14,
       "托罗多、暴怒",
-      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、骷洛维兹、巴拉隆、贪婪、暴食、暴怒"
+      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、骷洛维兹、巴拉隆、贪婪、暴食、暴怒、弗拉多夫"
     ],
     [
       "诅咒神教",
@@ -131,9 +133,9 @@
     ],
     [
       "混沌征服者",
-      4,
-      "未确认",
-      "葛雷琴、刻耳柏洛斯、阿特洛克斯、瓦格斯"
+      5,
+      "弗拉多夫",
+      "葛雷琴、刻耳柏洛斯、阿特洛克斯、瓦格斯、弗拉多夫"
     ],
     [
       "至高仲裁者",
@@ -150,14 +152,14 @@
   ],
   "exclusive_current": 11,
   "exclusive_historical": 1,
-  "lord_records": 13,
+  "lord_records": 14,
   "ownership_review": {
     "historical": [],
     "possible_duplicate": []
   },
   "coverage": {
     "stars": {
-      "current": 63,
+      "current": 64,
       "historical": 10,
       "unknown": 1,
       "approximate": 0
@@ -165,19 +167,19 @@
     "level": {
       "current": 74,
       "historical": 0,
-      "unknown": 0,
+      "unknown": 1,
       "approximate": 0
     },
     "awakening": {
       "current": 35,
       "historical": 8,
-      "unknown": 31,
+      "unknown": 32,
       "approximate": 0
     },
     "skills": {
       "current": 54,
       "historical": 0,
-      "unknown": 18,
+      "unknown": 19,
       "approximate": 2
     }
   }

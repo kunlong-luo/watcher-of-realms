@@ -73,8 +73,8 @@
       "depth": 20,
       "coverage": 8.3,
       "lord": 7.5,
-      "records": 13,
-      "ranked_members": 13,
+      "records": 14,
+      "ranked_members": 14,
       "six_star_records": 9,
       "roles": [
         "战士",
@@ -218,14 +218,14 @@
     },
     {
       "faction": "混沌征服者",
-      "score": 36.8,
+      "score": 48.8,
       "rank": 9,
-      "core": 31,
+      "core": 37.5,
       "depth": 2.5,
       "coverage": 3.3,
-      "lord": 0,
-      "records": 4,
-      "ranked_members": 4,
+      "lord": 5.5,
+      "records": 5,
+      "ranked_members": 5,
       "six_star_records": 1,
       "roles": [
         "战士",
@@ -235,9 +235,10 @@
         "葛雷琴",
         "阿特洛克斯",
         "瓦格斯",
+        "弗拉多夫",
         "刻耳柏洛斯"
       ],
-      "best_lord": null
+      "best_lord": "弗拉多夫"
     },
     {
       "faction": "暮影之刃",

@@ -80,5 +80,6 @@
 | 露娜瑞亚 | Luneria | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
 | 伊莱莎 | Eliza | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
 | 加洛威 | Galloway | 高置信候选 | 射手 | 5 | 50 | — | — | — | — |
+| 弗拉多夫 | Vladov | 高置信候选 | 战士 | 4 | — | — | — | — | — |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

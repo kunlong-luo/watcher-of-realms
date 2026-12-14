@@ -28,11 +28,11 @@
 | Elowyn | G02 | 菈雅、艾尔莉丝、哈洛、劳雷尔、德洛丽丝 | [1](https://fastidious.gg/heroes/elowyn)、[2](https://wardsage.com/en/heroes/elowyn) |
 | Iovar | G03 | 塔林、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/iovar)、[2](https://watcher-of-realms.fandom.com/wiki/Iovar) |
 | Aracha | G03 | 塔林、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/aracha)、[2](https://watcher-of-realms.fandom.com/wiki/Aracha) |
-| Ingrid | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
-| Praetus | G04、G06 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
+| Ingrid | G04、G06 | 卡美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
+| Praetus | G04、G06 | 卡美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛、哈尔兹王、埃德尔、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
 | Rivenhald | G01、G06 | 阿斯莱特、塔林、哈尔兹王、埃德尔、奥伦、关羽、瓦雷亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/rivenhald)、[2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) |
-| Demi | G04 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://watcher-of-realms.fandom.com/wiki/Demi)、[2](https://worindex.com/) |
-| Nastya | G04 | 卡美特、维尔娜、杰努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://wardsage.com/en/heroes/nastya)、[2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) |
+| Demi | G04 | 卡美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://watcher-of-realms.fandom.com/wiki/Demi)、[2](https://worindex.com/) |
+| Nastya | G04 | 卡美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒西尔（乐希尔）、维诺玛 | [1](https://wardsage.com/en/heroes/nastya)、[2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) |
 | Lucius | G07 | 范海辛、伊薇·弗莱、哈洛 | [1](https://wardsage.com/en/heroes/lucius)、[2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) |
 | Silas | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔林、巴耶克、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
 

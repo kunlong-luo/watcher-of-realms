@@ -90,3 +90,6 @@
 - [维尔娜中文专属](https://www.taptap.cn/moment/603323712460033335)：恶灵王冠。
 - [范海辛英文专属](https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing)：Consecrated Edge；用户确认中文为圣血裁决。
 - [官方卡池公告](https://www.taptap.cn/moment/842469734782864186?group_id=724766)、[婕努斯技能攻略](https://www.taptap.cn/moment/805819839754010786)：烬羽凰焰·婕努斯；英文 Janus Grismore，炼狱爆破法师，凤凰召唤与涅槃。用户确认两条旧名为同一英雄。
+
+- [北境阵营图鉴](https://minislop.studio/en/watcher-of-realms/factions/north-throne)：艾尔莉丝、莱特洛克双阵营及米丹、摩尔、埃斯特丽德归属；[米丹](https://minislop.studio/en/watcher-of-realms/heroes/midan)、[摩尔](https://minislop.studio/en/watcher-of-realms/heroes/maul) 机制参考。
+- [诺克图恩专属](https://minislop.studio/en/watcher-of-realms/artifacts/mindflayer-quartz)：英文名及特性确认；中文名未确认。[涡流](https://minislop.studio/en/watcher-of-realms/heroes/vortex) 仅为蜗牛昵称的候选，不视为身份确认。

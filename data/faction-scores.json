@@ -238,6 +238,25 @@
         "刻耳柏洛斯"
       ],
       "best_lord": null
+    },
+    {
+      "faction": "暮影之刃",
+      "score": 16.9,
+      "rank": 10,
+      "core": 8.3,
+      "depth": 0,
+      "coverage": 1.7,
+      "lord": 6.9,
+      "records": 1,
+      "ranked_members": 1,
+      "six_star_records": 0,
+      "roles": [
+        "射手"
+      ],
+      "top_five": [
+        "加洛威"
+      ],
+      "best_lord": "加洛威"
     }
   ]
 }

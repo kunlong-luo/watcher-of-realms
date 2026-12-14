@@ -1,11 +1,11 @@
 {
-  "records": 73,
+  "records": 74,
   "rarity": {
     "传说": 43,
-    "史诗": 30
+    "史诗": 31
   },
   "stars": {
-    "5": 28,
+    "5": 29,
     "6": 34,
     "6*": 3,
     "5*": 7,
@@ -13,13 +13,13 @@
   },
   "level": {
     "1": 1,
-    "50": 35,
+    "50": 36,
     "60": 37
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 30,
+    "—": 31,
     "A4*": 1,
     "A0": 5,
     "A0*": 1,
@@ -32,7 +32,7 @@
   },
   "skills": {
     "满级": 35,
-    "—": 17,
+    "—": 18,
     "未满": 19,
     "基本满": 2
   },
@@ -55,9 +55,9 @@
     ],
     [
       "射手",
-      13,
+      14,
       6,
-      7,
+      8,
       6,
       7
     ],
@@ -140,24 +140,30 @@
       3,
       "奥伦",
       "奥伦、瓦雷亚、艾吉奥"
+    ],
+    [
+      "暮影之刃",
+      1,
+      "加洛威",
+      "加洛威"
     ]
   ],
   "exclusive_current": 11,
   "exclusive_historical": 1,
-  "lord_records": 12,
+  "lord_records": 13,
   "ownership_review": {
     "historical": [],
     "possible_duplicate": []
   },
   "coverage": {
     "stars": {
-      "current": 62,
+      "current": 63,
       "historical": 10,
       "unknown": 1,
       "approximate": 0
     },
     "level": {
-      "current": 73,
+      "current": 74,
       "historical": 0,
       "unknown": 0,
       "approximate": 0
@@ -165,13 +171,13 @@
     "awakening": {
       "current": 35,
       "historical": 8,
-      "unknown": 30,
+      "unknown": 31,
       "approximate": 0
     },
     "skills": {
       "current": 54,
       "historical": 0,
-      "unknown": 17,
+      "unknown": 18,
       "approximate": 2
     }
   }

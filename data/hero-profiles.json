@@ -1614,5 +1614,28 @@
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/eliza"
     ]
+  },
+  {
+    "name": "加洛威",
+    "english_name": "Galloway",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "领主/追击输出",
+    "mechanism": "追击增伤、双目标输出、协同攻击",
+    "modes": "暮影之刃阵营及适配对空关卡；堕天双生候选，待实测",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有输出套装",
+      "artifact": "同职业适配输出神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "目前仅有一名暮影之刃英雄，先保留五星并实测，不急于投入稀缺材料",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/galloway",
+      "https://minislop.studio/en/watcher-of-realms/factions/grey-blades",
+      "https://www.taptap.cn/moment/877315316445611204?group_id=724766"
+    ]
   }
 ]

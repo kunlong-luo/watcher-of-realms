@@ -1093,5 +1093,20 @@
     "notes": "用户确认五星、A2；技能未满（未明确满级按本轮规则记未满）；等级按既有约定",
     "classification_evidence": "2026-12-13 公开图鉴核实职业、阵营及领主身份",
     "ownership_evidence": "现有档案记录"
+  },
+  {
+    "name": "加洛威",
+    "rarity": "史诗",
+    "stars": "5",
+    "level": "50",
+    "awakening": "—",
+    "skills": "—",
+    "exclusive_artifact": "—",
+    "role": "射手",
+    "factions": "暮影之刃",
+    "lord_of": "暮影之刃",
+    "notes": "用户确认暮影之刃仅持有加洛威，五星射手；按既有规则50级；觉醒及技能未记录。",
+    "classification_evidence": "公开图鉴及中文公告核实暮影之刃紫卡射手领主",
+    "ownership_evidence": "现有档案记录"
   }
 ]

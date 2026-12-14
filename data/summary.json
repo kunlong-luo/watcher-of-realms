@@ -28,8 +28,7 @@
   },
   "skills": {
     "满级": 37,
-    "—": 20,
-    "未满": 19
+    "未满": 39
   },
   "role_rows": [
     [
@@ -170,9 +169,9 @@
       "approximate": 0
     },
     "skills": {
-      "current": 56,
+      "current": 76,
       "historical": 0,
-      "unknown": 20,
+      "unknown": 0,
       "approximate": 0
     }
   }

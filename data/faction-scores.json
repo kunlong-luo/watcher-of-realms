@@ -67,12 +67,12 @@
     },
     {
       "faction": "噩梦议会",
-      "score": 88.6,
+      "score": 88.9,
       "rank": 3,
-      "core": 52.8,
+      "core": 53,
       "depth": 20,
       "coverage": 8.3,
-      "lord": 7.5,
+      "lord": 7.6,
       "records": 14,
       "ranked_members": 14,
       "six_star_records": 9,
@@ -88,9 +88,9 @@
         "沃尔卡",
         "范海辛",
         "骷洛维兹",
-        "巴耶克"
+        "阿斯莱特"
       ],
-      "best_lord": "暴怒"
+      "best_lord": "托罗多"
     },
     {
       "faction": "贯星之箭",
@@ -196,9 +196,9 @@
     },
     {
       "faction": "至高仲裁者",
-      "score": 59.6,
+      "score": 60.1,
       "rank": 8,
-      "core": 40.2,
+      "core": 40.7,
       "depth": 7.5,
       "coverage": 3.3,
       "lord": 8.6,
@@ -219,12 +219,12 @@
     },
     {
       "faction": "混沌征服者",
-      "score": 50.3,
+      "score": 51.6,
       "rank": 9,
-      "core": 38.4,
+      "core": 39.3,
       "depth": 2.5,
       "coverage": 3.3,
-      "lord": 6.1,
+      "lord": 6.5,
       "records": 5,
       "ranked_members": 5,
       "six_star_records": 1,
@@ -235,20 +235,20 @@
       "top_five": [
         "葛雷琴",
         "阿特洛克斯",
-        "瓦格斯",
         "弗拉多夫",
+        "瓦格斯",
         "刻耳柏洛斯"
       ],
       "best_lord": "弗拉多夫"
     },
     {
       "faction": "暮影之刃",
-      "score": 16.9,
+      "score": 17.8,
       "rank": 10,
-      "core": 8.3,
+      "core": 8.8,
       "depth": 0,
       "coverage": 1.7,
-      "lord": 6.9,
+      "lord": 7.3,
       "records": 1,
       "ranked_members": 1,
       "six_star_records": 0,

@@ -88,4 +88,5 @@
 
 - [中文英雄数值榜](https://www.eganmuyi.com/stats/) 与 [骨气之旅](https://www.taptap.cn/moment/857341489183723045)、[Clavicus 介绍](https://hellhades.com/watcher-of-realms/article/clavicus-hero-showcase-from-rare-to-legendary/)：骷洛维兹、噩梦议会战士。
 - [维尔娜中文专属](https://www.taptap.cn/moment/603323712460033335)：恶灵王冠。
-- [范海辛英文专属](https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing)：Consecrated Edge；中文疑似圣血裁决，未证实。
+- [范海辛英文专属](https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing)：Consecrated Edge；用户确认中文为圣血裁决。
+- [官方卡池公告](https://www.taptap.cn/moment/842469734782864186?group_id=724766)、[婕努斯技能攻略](https://www.taptap.cn/moment/805819839754010786)：烬羽凰焰·婕努斯；英文 Janus Grismore，炼狱爆破法师，凤凰召唤与涅槃。用户确认两条旧名为同一英雄。

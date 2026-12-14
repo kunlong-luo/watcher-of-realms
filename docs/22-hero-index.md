@@ -25,7 +25,7 @@
 | 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1* | 满级 | +10 | GR3、GD3、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、ARENA-AA |
 | 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 满级 | +19 | GR3、GD3、ARENA-AA |
-| 杰努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
+| 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 卡美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | — | 未满 | — | GR1 |
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +13 | GR1、GD1、FACTION、ARENA-AOE |
@@ -42,14 +42,13 @@
 | 克莉娅 | Kria | 候选映射 | 法师 | 5* | 50 | — | — | — | — |
 | 克博洛斯 | Cerberus | 高置信候选 | 战士 | 5* | 50 | — | — | — | — |
 | 马尔里克 | Malrik | 高置信候选 | 法师 | 5* | 50 | — | — | — | — |
-| 迈卡 | Myca | 高置信候选 | 射手 | — | 50* | — | — | — | — |
+| 迈卡 | Myca | 高置信候选 | 射手 | 5 | 50 | — | — | — | — |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | — | — | — | GB-DAILY、FACTION、ARENA-ST |
 | 艾瑞斯 | Aeris | 候选映射 | 战士 | 6 | 60 | A1 | — | — | — |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | — | — | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
 | 艾尔莉丝 | Eirlys | 候选映射 | 医师 | 6 | 60 | A0 | 满级 | — | — |
-| 骷洛维兹 | Clavicus | 高置信候选 | 战士 | — | — | — | — | — | — |
-| 杰诺斯 | — | 未映射 | 待核实 | — | — | — | — | — | — |
-| 亚洛特 | Knight Arlott | 候选映射 | 守护者 | — | — | — | — | — | — |
+| 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | — | — | — | — |
+| 亚洛特 | Knight Arlott | 候选映射 | 守护者 | 6 | 60 | — | 未满 | — | — |
 | 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | — | — | +13 | — |
 | 伊德丽尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
 | 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
@@ -64,6 +63,6 @@
 | 艾 | Ai | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
 | 奥西伦 | Osiren | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
 | 法伊琳 | Faelin | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
-| 阿特洛克斯 | Atrox | 候选映射 | 战士 | — | — | A5* | — | — | — |
+| 阿特洛克斯 | Atrox | 候选映射 | 战士 | 5 | 50 | A5* | 满级 | — | — |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

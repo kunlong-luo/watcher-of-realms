@@ -1123,5 +1123,20 @@
     "notes": "用户确认四星混沌领主；等级、觉醒和技能未记录。公开图鉴为双阵营，领主技能针对混沌阵营。",
     "classification_evidence": "用户确认持有与混沌领主；英文图鉴和中文官方活动公告核实品质、职业及双阵营",
     "ownership_evidence": "现有档案记录"
+  },
+  {
+    "name": "艾丽西亚",
+    "rarity": "史诗",
+    "stars": "5",
+    "level": "50",
+    "awakening": "—",
+    "skills": "—",
+    "exclusive_artifact": "—",
+    "role": "战士",
+    "factions": "至高仲裁者",
+    "lord_of": "至高仲裁者",
+    "notes": "用户确认天空女王艾丽西亚五星领主；按既有规则50级，技能及觉醒未记录。",
+    "classification_evidence": "用户确认持有和领主；公开图鉴核实紫卡战士、至高仲裁者",
+    "ownership_evidence": "现有档案记录"
   }
 ]

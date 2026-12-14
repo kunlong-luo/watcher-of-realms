@@ -1660,5 +1660,27 @@
       "https://www.taptap.cn/moment/605824797078720115",
       "https://fastidious.gg/heroes/vladov"
     ]
+  },
+  {
+    "name": "艾丽西亚",
+    "english_name": "Elysia",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "战士",
+    "build_type": "领主/地面魔法输出",
+    "mechanism": "可对空；神力裁决、雷球弹射、附加真伤及永久增攻",
+    "modes": "至高仲裁试炼、神器材料副本及允许地面部署的对空关卡候选，待实测",
+    "gear": {
+      "main": "攻击%或暴伤，生存不足补生命%",
+      "sub": "攻击%、双暴、有效攻速、怒气及生存",
+      "sets": "复用适配输出套装",
+      "artifact": "同职业输出或循环神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "五星50级；先比较奥伦领主与自身地面输出，不盲目投入材料",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/elysia",
+      "https://watcher-of-realms.fandom.com/wiki/Elysia"
+    ]
   }
 ]

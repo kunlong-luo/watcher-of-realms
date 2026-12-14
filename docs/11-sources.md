@@ -105,3 +105,5 @@
 - [加洛威 Galloway](https://minislop.studio/en/watcher-of-realms/heroes/galloway)、[暮影之刃图鉴](https://minislop.studio/en/watcher-of-realms/factions/grey-blades)、[中文攻略](https://www.taptap.cn/moment/877315316445611204?group_id=724766)：紫卡射手领主，追击机制。用户确认仅持有加洛威。
 
 - [弗拉多夫 Vladov](https://minislop.studio/en/watcher-of-realms/heroes/vladov)、[官方碎片召唤公告](https://www.taptap.cn/moment/605824797078720115)：史诗战士，混沌与噩梦双阵营；领主技能仅针对混沌。
+
+- [艾丽西亚 Elysia](https://minislop.studio/en/watcher-of-realms/heroes/elysia)：紫卡战士、至高仲裁者领主；地面、对空、真伤和神力机制。

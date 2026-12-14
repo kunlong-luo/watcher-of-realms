@@ -1,25 +1,27 @@
 {
   "records": 67,
   "rarity": {
-    "传说": 44,
-    "史诗": 23
+    "传说": 43,
+    "史诗": 24
   },
   "stars": {
-    "5": 23,
+    "5": 22,
     "6": 34,
     "6*": 3,
-    "5*": 7
+    "5*": 7,
+    "—": 1
   },
   "level": {
-    "50": 30,
+    "1": 1,
+    "50": 29,
     "60": 37
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 31,
+    "—": 30,
     "A4*": 1,
-    "A0": 4,
+    "A0": 5,
     "A0*": 1,
     "A1": 5,
     "A5": 12,
@@ -29,9 +31,9 @@
     "A3": 2
   },
   "skills": {
-    "满级": 32,
-    "—": 19,
-    "未满": 13,
+    "满级": 33,
+    "—": 17,
+    "未满": 14,
     "基本满": 3
   },
   "role_rows": [
@@ -41,20 +43,20 @@
       13,
       4,
       8,
-      8
+      9
     ],
     [
       "法师",
-      20,
+      21,
       12,
-      8,
+      9,
       6,
       4
     ],
     [
       "射手",
-      9,
-      7,
+      8,
+      6,
       2,
       6,
       7
@@ -112,8 +114,8 @@
     [
       "炼狱爆破",
       7,
-      "未确认",
-      "葛雷琴、婕努斯、诺克图恩、马尔里克、迈卡、亚洛特、德洛丽丝"
+      "派洛斯",
+      "葛雷琴、婕努斯、诺克图恩、马尔里克、亚洛特、德洛丽丝、派洛斯"
     ],
     [
       "贯星之箭",
@@ -142,16 +144,16 @@
   ],
   "exclusive_current": 11,
   "exclusive_historical": 1,
-  "lord_records": 9,
+  "lord_records": 10,
   "ownership_review": {
     "historical": [],
     "possible_duplicate": []
   },
   "coverage": {
     "stars": {
-      "current": 57,
+      "current": 56,
       "historical": 10,
-      "unknown": 0,
+      "unknown": 1,
       "approximate": 0
     },
     "level": {
@@ -161,15 +163,15 @@
       "approximate": 0
     },
     "awakening": {
-      "current": 28,
+      "current": 29,
       "historical": 8,
-      "unknown": 31,
+      "unknown": 30,
       "approximate": 0
     },
     "skills": {
-      "current": 45,
+      "current": 47,
       "historical": 0,
-      "unknown": 19,
+      "unknown": 17,
       "approximate": 3
     }
   }

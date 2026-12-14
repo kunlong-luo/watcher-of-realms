@@ -19,17 +19,12 @@
     "60": 37
   },
   "awakening": {
-    "A2*": 2,
-    "A1*": 3,
+    "A2": 7,
+    "A1": 8,
     "—": 33,
-    "A4*": 1,
-    "A0": 5,
-    "A0*": 1,
-    "A1": 5,
-    "A5": 14,
-    "A2": 5,
-    "A4": 3,
-    "A5*": 1,
+    "A4": 4,
+    "A0": 6,
+    "A5": 15,
     "A3": 3
   },
   "skills": {
@@ -170,8 +165,8 @@
       "approximate": 0
     },
     "awakening": {
-      "current": 35,
-      "historical": 8,
+      "current": 43,
+      "historical": 0,
       "unknown": 33,
       "approximate": 0
     },

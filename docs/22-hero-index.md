@@ -6,13 +6,13 @@
 
 | 中文名 | 英文名 | 身份状态 | 职业 | 星级 | 等级 | 觉醒 | 技能 | 专属 | 候选玩法 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6* | 60 | A2* | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | 60 | A1* | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
+| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6* | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
+| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6* | 60 | A1 | 满级 | +10（历史） | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 瓦雷亚 | Valara | 候选映射 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
-| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2* | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
+| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
-| 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
+| 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔琳 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
 | 菈雅 | Laya | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | AMR23、GR2、GD2、ARENA-ST |
@@ -20,11 +20,11 @@
 | 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | — |
 | 罗莎莉亚 | Rosalia | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | — |
 | 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | — |
-| 特维拉 | Veyrathia | 候选映射 | 战士 | 6 | 60 | A1* | — | — | — |
+| 特维拉 | Veyrathia | 候选映射 | 战士 | 6 | 60 | A1 | — | — | — |
 | 范海辛 | Van Helsing | 候选映射 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
-| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1* | 未满 | +10 | GR3、GD3、ARENA-AA |
+| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1 | 未满 | +10 | GR3、GD3、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、ARENA-AA |
-| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 未满 | +19 | GR3、GD3、ARENA-AA |
+| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、ARENA-AA |
 | 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | — | 未满 | — | GR1 |
@@ -62,7 +62,7 @@
 | 艾 | Ai | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
 | 奥西伦 | Osiren | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
 | 法伊霖 | Faelin | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
-| 阿特洛克斯 | Atrox | 候选映射 | 战士 | 5 | 50 | A5* | 满级 | — | — |
+| 阿特洛克斯 | Atrox | 候选映射 | 战士 | 5 | 50 | A5 | 满级 | — | — |
 | 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
 | 埃斯特丽德 | Estrid | 高置信候选 | 战士 | 5 | 50 | A1 | — | — | — |

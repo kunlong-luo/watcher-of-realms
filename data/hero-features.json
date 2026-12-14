@@ -1625,7 +1625,7 @@
       }
     },
     {
-      "name": "天空女王",
+      "name": "爱莉希雅",
       "importance": 54,
       "training": 15,
       "score": 69,
@@ -1637,9 +1637,11 @@
       "key_awakening": "A1 雷球回弹自身后下次伤害翻倍并叠光蚀；A3 雷球回弹自身时回血并驱散；A5 弹射次数+6",
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/elysia",
-        "https://watcher-of-realms.fandom.com/wiki/Elysia"
+        "https://watcher-of-realms.fandom.com/wiki/Elysia",
+        "https://apps.apple.com/cn/app/id6484164228",
+        "https://cp.chinac.com/guide/32885.html"
       ],
-      "identity_status": "称号已确认；中文姓名待核",
+      "identity_status": "高置信候选",
       "display": {
         "skill": "地面对空、雷球弹射、真伤、永久增攻",
         "exclusive": "",

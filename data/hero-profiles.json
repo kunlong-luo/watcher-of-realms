@@ -1662,9 +1662,9 @@
     ]
   },
   {
-    "name": "天空女王",
+    "name": "爱莉希雅",
     "english_name": "Elysia",
-    "identity_status": "称号已确认；中文姓名待核",
+    "identity_status": "高置信候选",
     "profile_status": "部分机制待核验",
     "role_snapshot": "战士",
     "build_type": "领主/地面魔法输出",
@@ -1680,7 +1680,9 @@
     "priority": "五星50级；先比较奥伦领主与自身地面输出，不盲目投入材料",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/elysia",
-      "https://watcher-of-realms.fandom.com/wiki/Elysia"
+      "https://watcher-of-realms.fandom.com/wiki/Elysia",
+      "https://apps.apple.com/cn/app/id6484164228",
+      "https://cp.chinac.com/guide/32885.html"
     ]
   }
 ]

@@ -1,26 +1,23 @@
 {
-  "records": 59,
+  "records": 58,
   "rarity": {
-    "传说": 45,
+    "传说": 44,
     "史诗": 14
   },
   "stars": {
-    "5": 12,
-    "6": 32,
+    "5": 14,
+    "6": 34,
     "6*": 3,
-    "5*": 7,
-    "—": 5
+    "5*": 7
   },
   "level": {
-    "50": 19,
-    "60": 35,
-    "50*": 1,
-    "—": 4
+    "50": 21,
+    "60": 37
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 32,
+    "—": 31,
     "A4*": 1,
     "A0": 4,
     "A0*": 1,
@@ -31,9 +28,9 @@
     "A5*": 1
   },
   "skills": {
-    "满级": 22,
-    "—": 22,
-    "未满": 9,
+    "满级": 23,
+    "—": 19,
+    "未满": 10,
     "基本满": 6
   },
   "role_rows": [
@@ -42,8 +39,8 @@
       14,
       13,
       1,
-      7,
-      4
+      8,
+      5
     ],
     [
       "法师",
@@ -66,7 +63,7 @@
       9,
       5,
       4,
-      5,
+      6,
       4
     ],
     [
@@ -84,14 +81,6 @@
       0,
       4,
       3
-    ],
-    [
-      "待核实",
-      1,
-      1,
-      0,
-      0,
-      0
     ]
   ],
   "faction_rows": [
@@ -123,7 +112,7 @@
       "炼狱爆破",
       7,
       "未确认",
-      "葛雷琴、杰努斯、诺克图恩、马尔里克、迈卡、亚洛特、德洛丽丝"
+      "葛雷琴、婕努斯、诺克图恩、马尔里克、迈卡、亚洛特、德洛丽丝"
     ],
     [
       "贯星之箭",
@@ -148,12 +137,6 @@
       3,
       "奥伦",
       "奥伦、瓦雷亚、艾吉奥"
-    ],
-    [
-      "待核实",
-      1,
-      "—",
-      "杰诺斯"
     ]
   ],
   "exclusive_current": 10,
@@ -161,33 +144,31 @@
   "lord_records": 7,
   "ownership_review": {
     "historical": [],
-    "possible_duplicate": [
-      "杰诺斯"
-    ]
+    "possible_duplicate": []
   },
   "coverage": {
     "stars": {
-      "current": 44,
+      "current": 48,
       "historical": 10,
-      "unknown": 5,
+      "unknown": 0,
       "approximate": 0
     },
     "level": {
-      "current": 54,
-      "historical": 1,
-      "unknown": 4,
+      "current": 58,
+      "historical": 0,
+      "unknown": 0,
       "approximate": 0
     },
     "awakening": {
       "current": 19,
       "historical": 8,
-      "unknown": 32,
+      "unknown": 31,
       "approximate": 0
     },
     "skills": {
-      "current": 31,
+      "current": 33,
       "historical": 0,
-      "unknown": 22,
+      "unknown": 19,
       "approximate": 6
     }
   }

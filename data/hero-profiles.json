@@ -348,7 +348,7 @@
       "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
-    "artifact": "档案专属+13；先保留并测试",
+    "artifact": "圣血裁决 +13（用户确认中文名）；保留并测试",
     "priority": "优化现有装备",
     "sources": [
       "https://worindex.com/",
@@ -422,13 +422,13 @@
     ]
   },
   {
-    "name": "杰努斯",
+    "name": "婕努斯",
     "english_name": "Janus Grismore",
     "identity_status": "高置信候选",
-    "profile_status": "职业模板待个体核验",
+    "profile_status": "部分机制待核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
-    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "mechanism": "凤凰蛋孵化火凤、召唤联动及涅槃复活；实际倍率待面板核对",
     "modes": "待按技能与副本机制核实",
     "gear": {
       "main": "攻击%为起点；按面板选择暴伤主属性",
@@ -440,7 +440,9 @@
     "priority": "优化现有装备",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://www.taptap.cn/moment/842469734782864186?group_id=724766",
+      "https://www.taptap.cn/moment/805819839754010786"
     ]
   },
   {
@@ -916,7 +918,7 @@
     "profile_status": "部分机制待核验",
     "role_snapshot": "战士",
     "build_type": "地面群攻",
-    "mechanism": "传说品质两次不灭、群攻与控制；账号练度待核",
+    "mechanism": "传说品质两次不灭、群攻与控制；六星60级",
     "modes": "神器材料副本、群攻候选",
     "gear": {
       "main": "攻击%或暴伤",
@@ -925,33 +927,11 @@
       "artifact": "按机制及库存核对"
     },
     "artifact": "未记录专属",
-    "priority": "先确认品质星级，测试神器23生存及群攻价值",
+    "priority": "已六星60级，测试神器23生存及群攻价值；品质沿用原记录",
     "sources": [
       "https://www.eganmuyi.com/stats/",
       "https://www.taptap.cn/moment/857341489183723045",
       "https://hellhades.com/watcher-of-realms/article/clavicus-hero-showcase-from-rare-to-legendary/"
-    ]
-  },
-  {
-    "name": "杰诺斯",
-    "english_name": null,
-    "identity_status": "未映射",
-    "profile_status": "职业模板待个体核验",
-    "role_snapshot": "待核实",
-    "build_type": "待核实",
-    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
-    "modes": "待按技能与副本机制核实",
-    "gear": {
-      "main": "待核实技能倍率",
-      "sub": "待核实",
-      "sets": "暂不分配稀缺套装",
-      "artifact": "待核实职业与机制"
-    },
-    "artifact": "待核实职业与机制",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
-    "sources": [
-      "https://worindex.com/",
-      "https://fastidious.gg/heroes"
     ]
   },
   {
@@ -970,7 +950,7 @@
       "artifact": "同职业减伤、护盾、生命或防御类"
     },
     "artifact": "同职业减伤、护盾、生命或防御类",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "priority": "已六星60级、技能未满；实测后再投入技能资源",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -1307,7 +1287,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "priority": "已五星50级、满技能；按实测判断升六星价值",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"

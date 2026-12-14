@@ -73,7 +73,7 @@
       "lord": 7.1,
       "records": 11,
       "ranked_members": 11,
-      "six_star_records": 8,
+      "six_star_records": 9,
       "roles": [
         "战士",
         "射手",
@@ -140,15 +140,15 @@
     },
     {
       "faction": "诅咒神教",
-      "score": 64.8,
+      "score": 67.3,
       "rank": 6,
       "core": 48.1,
-      "depth": 10,
+      "depth": 12.5,
       "coverage": 6.7,
       "lord": 0,
       "records": 11,
       "ranked_members": 11,
-      "six_star_records": 4,
+      "six_star_records": 5,
       "roles": [
         "医师",
         "法师",
@@ -166,28 +166,28 @@
     },
     {
       "faction": "炼狱爆破",
-      "score": 59.2,
+      "score": 62.6,
       "rank": 7,
-      "core": 43.4,
-      "depth": 7.5,
+      "core": 44.3,
+      "depth": 10,
       "coverage": 8.3,
       "lord": 0,
       "records": 7,
       "ranked_members": 7,
-      "six_star_records": 3,
+      "six_star_records": 4,
       "roles": [
         "医师",
         "法师",
+        "守护者",
         "战士",
-        "射手",
-        "守护者"
+        "射手"
       ],
       "top_five": [
         "德洛丽丝",
-        "杰努斯",
+        "婕努斯",
         "诺克图恩",
-        "葛雷琴",
-        "马尔里克"
+        "亚洛特",
+        "葛雷琴"
       ],
       "best_lord": null
     },
@@ -215,9 +215,9 @@
     },
     {
       "faction": "混沌征服者",
-      "score": 22.9,
+      "score": 26.1,
       "rank": 9,
-      "core": 18.7,
+      "core": 21.9,
       "depth": 2.5,
       "coverage": 1.7,
       "lord": 0,
@@ -228,9 +228,9 @@
         "战士"
       ],
       "top_five": [
+        "阿特洛克斯",
         "葛雷琴",
-        "克博洛斯",
-        "阿特洛克斯"
+        "克博洛斯"
       ],
       "best_lord": null
     }

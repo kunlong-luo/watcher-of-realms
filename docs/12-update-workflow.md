@@ -14,7 +14,7 @@
 1. 读取 data/heroes.json 和相关玩法文档，核对别名。
 2. 只更新用户明确变动的字段；保留原历史备注。
 3. 同步 CSV、summary.json、英雄名录、职业阵营及覆盖审计。
-4. 如果副本进度变化，更新账号快照；如果实际阵容变化，更新实战日志。
+4. 进度变化更新账号快照；推荐阵容更新 lineup-plans.json 的 recommended 字段及手册；实战结果单独写入实战日志。
 5. 运行 python scripts/validate.py，再追加 CHANGELOG 并提交。
 6. 验证远程 main；报告变更、未确认项及提交链接。
 

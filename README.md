@@ -6,7 +6,7 @@
 
 ## 快速入口
 
-**[★ 我的账号手册：一份文档看全部重点](ACCOUNT.md)** — 日常查看账号、培养、阵容、装备、抽卡和全部英雄速查。
+**[★ 我的账号手册：账号与攻略速查](ACCOUNT.md)** — 日常查看账号、培养、阵容、装备、抽卡和全部英雄速查。
 
 **[账号总览](docs/00-overview.md) · [英雄中英文检索](docs/22-hero-index.md) · [新会话恢复](docs/23-session-handoff.md) · [维护与验收](docs/24-maintenance-and-acceptance.md)**
 
@@ -20,7 +20,7 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 | [英雄名录](docs/02-heroes.md) | 星级、等级、觉醒、技能、专属 |
 | [职业与阵营](docs/03-roles-factions.md) | 职业、阵营、领主 |
 | [神器库存](docs/04-artifacts.md) | 专属与历史库存 |
-| [阵容](docs/05-lineups.md) | 副本推荐候选 |
+| [阵容](docs/05-lineups.md) | 11套首测编队、10个阵营候选 |
 | [培养计划](docs/06-development.md) | 资源投入优先级 |
 | [装备管理](docs/07-equipment.md) | 筛选与装备记录 |
 | [待核验](docs/08-verification.md) | 数据缺口与限制 |
@@ -30,11 +30,11 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 | [增量维护](docs/12-update-workflow.md) | 只记录变化字段 |
 | [英雄专项档案](docs/13-hero-profiles.md) | 英文名、机制、培养和神器 |
 | [装备配置](docs/14-gear-builds.md) | 装备与属性模板 |
-| [专项待核验](docs/15-profile-backlog.md) | 英文映射与机制缺口 |
+| [专项待核验](docs/15-profile-backlog.md) | 机制核验与资料来源 |
 | [副本专项攻略](docs/16-raid-progression.md) | 神器、普通装备、地下城 |
 | [其他玩法专项](docs/17-guild-faction-arena.md) | 公会、阵营试炼、竞技场 |
 | [培养推进任务](docs/18-training-roadmap.md) | 6项按条件执行任务 |
-| [阵容 JSON](data/lineup-plans.json) / [任务 JSON](data/training-plan.json) | 结构化候选及验收 |
+| [阵容 JSON](data/lineup-plans.json) / [任务 JSON](data/training-plan.json) | 结构化推荐、候选及验收 |
 | [机制短板](docs/19-roster-gaps.md) | 8项账号能力缺口与现有替代 |
 | [抽卡目标](docs/20-recruitment-targets.md) | 13名条件式关注候选 |
 | [召唤与觉醒决策](docs/21-summon-awakening-policy.md) | 材料投入及保底核验原则 |

@@ -2,52 +2,52 @@
 
 # 英雄中英文检索索引
 
-按主名录顺序列出；* 为历史，— 为未知。英文候选及职业/阵营均可能需游戏内核实。计划编号表示候选池引用，不代表已上阵或通关。
+按主名录顺序列出；* 为历史，— 为未知。英文候选及职业/阵营均可能需游戏内核实。计划编号表示候选池或首测名单引用，不代表已上阵或通关。
 
 | 中文名 | 英文名 | 身份状态 | 职业 | 星级 | 等级 | 觉醒 | 技能 | 专属 | 候选玩法 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10 | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
+| 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
-| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
-| 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
+| 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、FACTION、ARENA-ST |
+| 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
+| 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、GD2、FACTION、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
 | 塔琳 | Talin | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
 | 菈雅 | Laya | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
-| 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GD2、ARENA-ST |
+| 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GD2、FACTION、ARENA-ST |
 | 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | 60 | A0 | 未满 | — | GD2、GB-DAILY、ARENA-ST |
 | 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | — |
-| 罗莎莉娅 | Rosalia | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
-| 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
+| 罗莎莉娅 | Rosalia | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
+| 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
 | 特薇拉 | Twyla | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | — |
-| 范海辛 | Dr. Van Helsing | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
-| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1 | 未满 | +10 | GR3、GD3、ARENA-AA |
-| 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、ARENA-AA |
-| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、ARENA-AA |
+| 范海辛 | Dr. Van Helsing | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、GB-DAILY、FACTION、ARENA-AA |
+| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1 | 未满 | +10 | GR3、GD3、FACTION、ARENA-AA |
+| 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、FACTION、ARENA-AA |
+| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、FACTION、ARENA-AA |
 | 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1 |
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +13 | GR1、GD1、FACTION、ARENA-AOE |
-| 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、ARENA-AOE |
-| 别西卜 | Beelzebub | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1、GD1 |
+| 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、FACTION、ARENA-AOE |
+| 别西卜 | Beelzebub | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1、GD1、FACTION |
 | 塞雷菲娜 | Serephina | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
-| 诺克图恩 | Nocturne | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | +10 | GB-DAILY |
-| 勒席尔 | Laseer | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1 |
+| 诺克图恩 | Nocturne | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | +10 | GB-DAILY、FACTION |
+| 勒席尔 | Laseer | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1、FACTION |
 | 维诺玛 | Venoma | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 埃尔德 | Elddr | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
 | 伊迪丝 | Edith | 高置信候选 | 守护者 | 5 | 50 | A0 | 未满 | — | — |
 | 卡莉斯特 | Calista | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
 | 琳克斯 | Lynx | 高置信候选 | 射手 | 5 | 50 | A0 | 未满 | — | — |
 | 克莉娅 | Kria | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
-| 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
-| 马尔里克 | Malrik | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
+| 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 马尔里克 | Malrik | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | FACTION |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | A1 | 未满 | — | GB-DAILY、FACTION、ARENA-ST |
-| 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | — |
+| 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | FACTION |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
-| 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | — |
-| 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
-| 亚洛特 | Knight Arlott | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | — |
+| 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | GR2、FACTION |
+| 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
+| 亚洛特 | Knight Arlott | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | FACTION |
 | 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | +13 | — |
 | 弋德莉尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
 | 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
@@ -56,14 +56,14 @@
 | 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | 60 | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 梅利尔 | Meriel | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 巴拉隆 | Baron | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | — |
-| 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1 |
-| 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY |
+| 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1、FACTION |
+| 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION |
 | 马尔丽 | Marri | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GD1、ARENA-AOE |
-| 艾 | Ai | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
+| 艾 | Ai | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 奥西伦 | Osiren | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
 | 法伊霖 | Faelin | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
-| 阿特洛克斯 | Atrox | 高置信候选 | 战士 | 5 | 50 | A5 | 满级 | — | — |
-| 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
+| 阿特洛克斯 | Atrox | 高置信候选 | 战士 | 5 | 50 | A5 | 满级 | — | FACTION |
+| 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
 | 埃斯特丽德 | Estrid | 高置信候选 | 战士 | 5 | 50 | A1 | 未满 | — | — |
 | 摩尔 | Maul | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | — |
@@ -71,16 +71,16 @@
 | 暴食 | Gluttony | 高置信候选 | 战士 | 5 | 50 | A3 | 满级 | — | — |
 | 暴怒 | Wrath | 高置信候选 | 战士 | 5 | 50 | A2 | 未满 | — | — |
 | 伊欧娜 | Eona | 高置信候选 | 法师 | 5 | 50 | A2 | 未满 | — | — |
-| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
-| 派洛斯 | Pyros | 高置信候选 | 法师 | 1 | 1 | A0 | 未满 | — | — |
-| 莉莉 | Lili | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
+| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 派洛斯 | Pyros | 高置信候选 | 法师 | 1 | 1 | A0 | 未满 | — | FACTION |
+| 莉莉 | Lili | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 迪奥温 | Theowin | 高置信候选 | 射手 | 5 | 50 | A5 | 满级 | — | — |
 | 布蕾妮 | Brienne | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | — |
-| 瓦格斯 | Vargus | 高置信候选 | 射手 | 5 | 50 | A4 | 未满 | — | — |
-| 露娜瑞亚 | Luneria | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
+| 瓦格斯 | Vargus | 高置信候选 | 射手 | 5 | 50 | A4 | 未满 | — | FACTION |
+| 露娜瑞亚 | Luneria | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、FACTION、ARENA-AA |
 | 伊莱莎 | Eliza | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
-| 加洛威 | Galloway | 高置信候选 | 射手 | 5 | 50 | A0 | 未满 | — | — |
-| 弗拉多夫 | Vladov | 高置信候选 | 战士 | 4 | 40 | A0 | 未满 | — | — |
-| 爱莉希雅 | Elysia | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
+| 加洛威 | Galloway | 高置信候选 | 射手 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 弗拉多夫 | Vladov | 高置信候选 | 战士 | 4 | 40 | A0 | 未满 | — | FACTION |
+| 爱莉希雅 | Elysia | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

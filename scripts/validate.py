@@ -131,3 +131,35 @@ print('PASS: faction score and compact feature coverage:',len(fs))
 assert sum(x["stars"] for x in account["faction_trials"]) == next(x["cleared"] for x in account["progress"] if x["mode"] == "阵营试炼")
 assert len({x["name"] for x in account["faction_trials"]}) == len(account["faction_trials"])
 print("PASS: faction trial subtotal")
+
+# Recommended lineups and account handbook layout.
+for plan in plans:
+    rec = plan.get("recommended")
+    if not rec:
+        continue
+    squads = rec.get("teams", [rec])
+    for squad in squads:
+        members = squad["members"]
+        assert len(members) == len(set(members)), plan["id"]
+        assert all(n in by_name for n in members), plan["id"]
+        assert all(n in members and by_name[n]["lord_of"] != "—" for n in squad["lords"]), plan["id"]
+        if "faction" in squad:
+            assert all(squad["faction"] in by_name[n]["factions"].split("、") for n in members)
+            assert all(by_name[n]["lord_of"] == squad["faction"] for n in squad["lords"])
+        if plan["id"].startswith("ARENA-"):
+            assert len(members) <= 5
+print("PASS: recommended roster and faction eligibility references")
+
+import re
+handbook = (root / "ACCOUNT.md").read_text(encoding="utf-8")
+roster = handbook.split("## 7 阵营英雄名录", 1)[1].split("## 8 待补数据", 1)[0]
+rows = [line for line in roster.splitlines() if line.startswith("| **")]
+assert len(rows) == sum(r[1] for r in s["faction_rows"])
+for line in rows:
+    cells = line.split(" | ")
+    assert len(cells) == 7
+    assert re.fullmatch(r"(金|紫)<br>[^&](?:&#8288;[^&])+", cells[1]), line
+for line in roster.splitlines():
+    if line.startswith("| 英"):
+        assert "职&#8288;业" in line
+print("PASS: handbook roster and no-wrap role labels")

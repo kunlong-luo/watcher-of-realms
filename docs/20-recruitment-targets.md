@@ -36,7 +36,7 @@
 | 卢修斯（Lucius，中文译名待核） | G07 | 范海辛、伊薇·弗莱、哈洛 | [1](https://wardsage.com/en/heroes/lucius)、[2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) |
 | 塞拉斯（Silas，中文译名待核） | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔琳、巴耶克、伊薇·弗莱、弋德莉尔 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
 
-## 可能已经拥有：先核实名字
+## 已有替代英雄
 
 | 档案中文 | 候选英文 | 状态 | 处理 |
 | --- | --- | --- | --- |

@@ -57,3 +57,5 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 更新源 JSON 后运行 `python scripts/rebuild.py` 自动生成8份派生视图，再运行 `python scripts/rebuild.py --check` 和 `python scripts/validate.py`。本地搜索：`python scripts/search_heroes.py Wukong`（也可输入中文、职业或阵营）。原始 Word 快照暂保留于本地资料包，仓库内以结构化数据为准。
 
 名称维护：当前76条英雄记录采用公开资料高置信英文映射；后续主动核对中英文名称，不要求用户确认公开图鉴。
+
+[账号实战提升攻略](docs/26-advancement-strategy.md)：当前突破路线、四个重点关卡、配装目标及执行顺序。

@@ -9,7 +9,7 @@
 | 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、FACTION、ARENA-ST |
+| 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR3、GB-DAILY、FACTION、ARENA-ST |
 | 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、GD2、FACTION、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
@@ -71,7 +71,7 @@
 | 暴食 | Gluttony | 高置信候选 | 战士 | 5 | 50 | A3 | 满级 | — | — |
 | 暴怒 | Wrath | 高置信候选 | 战士 | 5 | 50 | A2 | 未满 | — | — |
 | 伊欧娜 | Eona | 高置信候选 | 法师 | 5 | 50 | A2 | 未满 | — | — |
-| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、FACTION |
 | 派洛斯 | Pyros | 高置信候选 | 法师 | 1 | 1 | A0 | 未满 | — | FACTION |
 | 莉莉 | Lili | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 迪奥温 | Theowin | 高置信候选 | 射手 | 5 | 50 | A5 | 满级 | — | — |

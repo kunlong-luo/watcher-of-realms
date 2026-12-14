@@ -1,0 +1,260 @@
+{
+  "as_of": "2026-12-14",
+  "status": "推荐待实测",
+  "account_baseline": {
+    "heroes": 76,
+    "equipment_panels": 17,
+    "gear_raids_cleared": [
+      21,
+      21,
+      21
+    ],
+    "artifact_raid_cleared": 22
+  },
+  "roadmap": [
+    {
+      "priority": "P0",
+      "mode": "装备副本Ⅲ",
+      "current": "第21关",
+      "target": "第22–24关"
+    },
+    {
+      "priority": "P0",
+      "mode": "装备副本Ⅰ",
+      "current": "第21关",
+      "target": "第22–24关"
+    },
+    {
+      "priority": "P0",
+      "mode": "装备副本Ⅱ",
+      "current": "第21关",
+      "target": "第22–24关"
+    },
+    {
+      "priority": "P1",
+      "mode": "神器材料副本",
+      "current": "第22关",
+      "target": "第23关"
+    },
+    {
+      "priority": "P1",
+      "mode": "装备地下城Ⅰ–Ⅲ",
+      "current": "第6关",
+      "target": "第7–8关"
+    },
+    {
+      "priority": "P1",
+      "mode": "巨龙遗迹",
+      "current": "噩梦Ⅳ",
+      "target": "深渊"
+    },
+    {
+      "priority": "P2",
+      "mode": "泰坦废墟",
+      "current": "末日Ⅰ",
+      "target": "提升奖励"
+    },
+    {
+      "priority": "P2",
+      "mode": "堕天双生",
+      "current": "未通关",
+      "target": "首次通关"
+    }
+  ],
+  "plans": [
+    "GR3",
+    "GR1",
+    "GR2",
+    "AMR23"
+  ],
+  "gear_targets": [
+    {
+      "name": "孙悟空",
+      "attack_reference": 20000,
+      "crit_rate_reference_pct": [
+        100,
+        100
+      ],
+      "crit_damage_reference_pct": 350,
+      "artifact_record": "如意金箍棒 +16",
+      "focus": "保留生存；减少潜在暴击溢出"
+    },
+    {
+      "name": "哪吒",
+      "attack_reference": 20000,
+      "crit_rate_reference_pct": [
+        100,
+        100
+      ],
+      "crit_damage_reference_pct": 300,
+      "artifact_record": "火尖枪 +10",
+      "focus": "对空输出，兼顾怒气和存活"
+    },
+    {
+      "name": "艾吉奥",
+      "attack_reference": 18000,
+      "crit_rate_reference_pct": [
+        100,
+        100
+      ],
+      "crit_damage_reference_pct": 300,
+      "artifact_record": "奥迪托雷袖剑 +25",
+      "focus": "保留均衡面板"
+    },
+    {
+      "name": "喀美特",
+      "attack_reference": 16000,
+      "crit_rate_reference_pct": [
+        95,
+        100
+      ],
+      "crit_damage_reference_pct": 280,
+      "artifact_record": "法老王之冠 +10",
+      "focus": "优先攻击，适当让出暴伤"
+    },
+    {
+      "name": "婕努斯",
+      "attack_reference": 20000,
+      "crit_rate_reference_pct": [
+        95,
+        100
+      ],
+      "crit_damage_reference_pct": 300,
+      "artifact_record": "—",
+      "focus": "范围爆发"
+    },
+    {
+      "name": "范海辛",
+      "attack_reference": 17000,
+      "crit_rate_reference_pct": [
+        95,
+        100
+      ],
+      "crit_damage_reference_pct": 280,
+      "artifact_record": "圣血裁决 +13",
+      "focus": "攻击与暴伤"
+    },
+    {
+      "name": "伊薇·弗莱",
+      "attack_reference": 15000,
+      "crit_rate_reference_pct": [
+        95,
+        100
+      ],
+      "crit_damage_reference_pct": 300,
+      "artifact_record": "M1877雷神 +13",
+      "focus": "优先攻击"
+    },
+    {
+      "name": "巴耶克",
+      "attack_reference": 16000,
+      "crit_rate_reference_pct": [
+        95,
+        100
+      ],
+      "crit_damage_reference_pct": 250,
+      "artifact_record": "阿蒙霍特普之弓 +10",
+      "focus": "优先补暴击率"
+    }
+  ],
+  "support_builds": [
+    {
+      "name": "阿斯莱特",
+      "stats": "攻击%、怒气、生命%；优先护盾与回怒，终结技后自身及1名相邻低血量友军获得护盾",
+      "artifact": "护盾/生存，核对职业限制"
+    },
+    {
+      "name": "梅利尔",
+      "stats": "生命%、防御%、怒气，兼顾攻击倍率治疗；A3防御转攻击，A5按目标最大生命恢复",
+      "artifact": "治疗/生存"
+    },
+    {
+      "name": "哈尔兹王",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "承伤/减伤"
+    },
+    {
+      "name": "沃尔卡",
+      "stats": "生命、有效攻速、怒气；以存活与再部署为主",
+      "artifact": "生存/辅助"
+    },
+    {
+      "name": "瓦蕾亚",
+      "stats": "攻击%、双暴、有效攻速及怒气",
+      "artifact": "群体输出"
+    },
+    {
+      "name": "塔琳",
+      "stats": "生命、有效攻速、怒气及双暴",
+      "artifact": "生存/输出"
+    },
+    {
+      "name": "奥伦",
+      "stats": "攻击%、双暴、有效攻速",
+      "artifact": "输出"
+    },
+    {
+      "name": "勒席尔",
+      "stats": "怒气与生命优先保障禁疗覆盖；再考虑输出",
+      "artifact": "循环/输出"
+    },
+    {
+      "name": "德洛丽丝",
+      "stats": "攻击%、怒气、生命；激励覆盖",
+      "artifact": "攻击/回怒"
+    },
+    {
+      "name": "哈洛",
+      "stats": "治疗倍率属性、攻速、怒气、生存",
+      "artifact": "回怒/治疗"
+    },
+    {
+      "name": "艾尔莉丝",
+      "stats": "攻击%、治疗效果、怒气、生存",
+      "artifact": "治疗/回怒"
+    },
+    {
+      "name": "菈雅",
+      "stats": "治疗效果、怒气、攻击与生存",
+      "artifact": "回怒/治疗"
+    }
+  ],
+  "gear_sets": [
+    {
+      "cn": "古灵绝秘",
+      "en": "Soulbound Arcana",
+      "use": "终结技后叠加伤害，适合能多次开大的长战斗；孙悟空、哪吒、婕努斯先比较"
+    },
+    {
+      "cn": "炽魔之啸",
+      "en": "Infernal Roar",
+      "use": "普通攻击增伤；只给普攻占比高且能受益的英雄"
+    },
+    {
+      "cn": "地狱哀嚎",
+      "en": "Hell's Lament",
+      "use": "终结技触发的爆发窗口；喀美特、范海辛、伊薇·弗莱比较"
+    },
+    {
+      "cn": "至善之灵、慈光圣翼",
+      "en": "辅助套装中文候选",
+      "use": "治疗与团队增益；德洛丽丝、菈雅、艾尔莉丝、哈洛、梅利尔按触发和范围选；中英文对应尚未独立核定"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "发行方App Store版本说明",
+      "url": "https://apps.apple.com/st/app/watcher-of-realms/id1585948508"
+    },
+    {
+      "kind": "非官方关卡及技能数据库",
+      "version": "1.6.54.853.1（英雄页标注2026-12-13导出）",
+      "url": "https://minislop.studio/en/watcher-of-realms/stages"
+    },
+    {
+      "kind": "非官方装备资料",
+      "url": "https://ayumilove.net/WOR-GEAR-SETS-GUIDE/"
+    }
+  ],
+  "limitations": "配装目标非官方门槛；无具体套装、晋升和神器佩戴时不推断。首测方案不保证最优或通关。公开机制与游戏内冲突时以游戏内为准。"
+}

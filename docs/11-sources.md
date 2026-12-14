@@ -128,3 +128,10 @@
 | 其余原候选 | [英文英雄名录](https://minislop.studio/en/watcher-of-realms/heroes)、[WOR INDEX](https://worindex.com/)、[Fastidious](https://fastidious.gg/heroes)，按已记录职业、品质与阵营交叉匹配；未逐一取得双语官方公告。 |
 
 2026-12-14：用户授权主动核正中英文异名，不再要求用户确认公开图鉴。中文采用特薇拉、罗莎莉娅、弋德莉尔、瓦蕾亚、塞雷菲娜；特薇拉英文为 Twyla（血色微笑 / The Red Smile），不是另一名紫卡领主 Veyrathia；范海辛英文统一 Dr. Van Helsing。原16条候选映射依公开职业、品质、阵营及可比机制交叉核对，迁移为高置信候选。高置信不等于已登录国际服核验，真实持有与练度不变。
+
+## 2026-12-14 关卡与配装复核
+
+- [发行方版本说明](https://apps.apple.com/st/app/watcher-of-realms/id1585948508)：仅用于版本与更新范围。
+- [神器材料副本第23关](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23)、[装备副本Ⅲ第22关](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22) 等：非官方关卡数据库；技能页显示数据版本1.6.54.853.1、2026-12-13导出，具体页面数据以各自标注为准。
+- [阿斯莱特](https://minislop.studio/en/watcher-of-realms/heroes/astrael)、[梅利尔](https://minislop.studio/en/watcher-of-realms/heroes/meriel)、[哪吒](https://minislop.studio/en/watcher-of-realms/heroes/ne-zha)、[瓦蕾亚](https://minislop.studio/en/watcher-of-realms/heroes/valara)：技能机制依据；不代表账号实际通关。
+- [装备套装](https://minislop.studio/en/watcher-of-realms/gear)、[套装攻略](https://ayumilove.net/WOR-GEAR-SETS-GUIDE/)：套装参考，配装目标是账号阶段性建议。

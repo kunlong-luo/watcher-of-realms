@@ -5,7 +5,7 @@
 | 任务 | 文件 |
 | :--- | :--- |
 | 日常查看 | [账号手册](../ACCOUNT.md) |
-| 阵容推荐 | [首测阵容](05-lineups.md)、[结构化方案](../data/lineup-plans.json)、[副本攻略](16-raid-progression.md)、[公会与竞技场](17-guild-faction-arena.md) |
+| 阵容推荐 | [实战提升攻略](26-advancement-strategy.md)、[首测阵容](05-lineups.md)、[结构化方案](../data/lineup-plans.json)、[副本攻略](16-raid-progression.md)、[公会与竞技场](17-guild-faction-arena.md) |
 | 培养 | [推进任务](18-training-roadmap.md)、[英雄机制](13-hero-profiles.md) |
 | 神器、装备 | [神器库存](04-artifacts.md)、[装备模板](14-gear-builds.md)、[实际面板](25-equipment-panels.md) |
 | 抽卡 | [能力缺口](19-roster-gaps.md)、[抽卡目标](20-recruitment-targets.md) |
@@ -13,3 +13,5 @@
 | 修改与验收 | [维护流程](12-update-workflow.md)、[验收规范](24-maintenance-and-acceptance.md) |
 
 76名英雄的星级、等级、觉醒、技能已确认；名称与公开机制由维护者主动核验。直接推荐阵容，用户只需提供实际账号变化、装备数据或实战截图。未测试方案不得写为通关记录。
+
+以实际副本突破为主，不要求用户补齐所有装备面板。

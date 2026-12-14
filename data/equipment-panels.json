@@ -1,0 +1,566 @@
+{
+  "as_of": "2026-12-14",
+  "scope": "截图对应的面板快照；基础与额外加成分别记录，总值为二者相加。未显示的晋升、具体套装、佩戴神器不推断；攻速为游戏面板数值而非百分比。暴击率保留原始面板数值，包括超过100%的情况。",
+  "records": [
+    {
+      "name": "菈雅",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3707.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 87741,
+      "base": {
+        "hp": 11746,
+        "attack": 5440,
+        "defense": 1042,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 15
+      },
+      "bonus": {
+        "hp": 14613,
+        "attack": 6937,
+        "defense": 224,
+        "attack_speed": 271,
+        "crit_rate_pct": 22.5,
+        "crit_damage_pct": 19.5,
+        "healing_effect": 230,
+        "rage_regen_pct": 72,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 26359,
+        "attack": 12377,
+        "defense": 1266,
+        "attack_speed": 371,
+        "crit_rate_pct": 22.5,
+        "crit_damage_pct": 169.5,
+        "healing_effect": 230,
+        "rage_regen_pct": 72,
+        "natural_rage": 15
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "瓦蕾亚",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3708.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 85766,
+      "base": {
+        "hp": 16551,
+        "attack": 6119,
+        "defense": 1640,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 15460,
+        "attack": 16543,
+        "defense": 278,
+        "attack_speed": 140,
+        "crit_rate_pct": 85.5,
+        "crit_damage_pct": 121,
+        "healing_effect": 29,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 32011,
+        "attack": 22662,
+        "defense": 1918,
+        "attack_speed": 240,
+        "crit_rate_pct": 85.5,
+        "crit_damage_pct": 271,
+        "healing_effect": 29,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "婕努斯",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3709.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 84209,
+      "base": {
+        "hp": 11148,
+        "attack": 5132,
+        "defense": 768,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 7375,
+        "attack": 13743,
+        "defense": 641,
+        "attack_speed": 95,
+        "crit_rate_pct": 90.5,
+        "crit_damage_pct": 129.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 27,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 18523,
+        "attack": 18875,
+        "defense": 1409,
+        "attack_speed": 195,
+        "crit_rate_pct": 90.5,
+        "crit_damage_pct": 279.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 27,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "伊薇·弗莱",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3710.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 83965,
+      "base": {
+        "hp": 10720,
+        "attack": 3657,
+        "defense": 854,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 11055,
+        "attack": 7618,
+        "defense": 179,
+        "attack_speed": 289,
+        "crit_rate_pct": 93.7,
+        "crit_damage_pct": 164,
+        "healing_effect": 0,
+        "rage_regen_pct": 23.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 21775,
+        "attack": 11275,
+        "defense": 1033,
+        "attack_speed": 389,
+        "crit_rate_pct": 93.7,
+        "crit_damage_pct": 314,
+        "healing_effect": 0,
+        "rage_regen_pct": 23.5,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "关羽",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3711.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 82369,
+      "base": {
+        "hp": 26794,
+        "attack": 5607,
+        "defense": 2716,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 13
+      },
+      "bonus": {
+        "hp": 18068,
+        "attack": 7021,
+        "defense": 380,
+        "attack_speed": 320,
+        "crit_rate_pct": 102.7,
+        "crit_damage_pct": 238.6,
+        "healing_effect": 0,
+        "rage_regen_pct": 13,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 44862,
+        "attack": 12628,
+        "defense": 3096,
+        "attack_speed": 420,
+        "crit_rate_pct": 102.7,
+        "crit_damage_pct": 388.6,
+        "healing_effect": 0,
+        "rage_regen_pct": 13,
+        "natural_rage": 13
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "范海辛",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3712.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 81883,
+      "base": {
+        "hp": 11164,
+        "attack": 3999,
+        "defense": 614,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 5785,
+        "attack": 10251,
+        "defense": 577,
+        "attack_speed": 276,
+        "crit_rate_pct": 96,
+        "crit_damage_pct": 80,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 16949,
+        "attack": 14250,
+        "defense": 1191,
+        "attack_speed": 376,
+        "crit_rate_pct": 96,
+        "crit_damage_pct": 230,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "别西卜",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3713.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 75984,
+      "base": {
+        "hp": 9284,
+        "attack": 2307,
+        "defense": 597,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 10797,
+        "attack": 7851,
+        "defense": 309,
+        "attack_speed": 57,
+        "crit_rate_pct": 50,
+        "crit_damage_pct": 87,
+        "healing_effect": 21,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 20081,
+        "attack": 10158,
+        "defense": 906,
+        "attack_speed": 157,
+        "crit_rate_pct": 50,
+        "crit_damage_pct": 237,
+        "healing_effect": 21,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "巴耶克",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3714.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 73982,
+      "base": {
+        "hp": 11164,
+        "attack": 4104,
+        "defense": 597,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 8870,
+        "attack": 12458,
+        "defense": 974,
+        "attack_speed": 253,
+        "crit_rate_pct": 53,
+        "crit_damage_pct": 52,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 20034,
+        "attack": 16562,
+        "defense": 1571,
+        "attack_speed": 353,
+        "crit_rate_pct": 53,
+        "crit_damage_pct": 202,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "艾尔莉丝",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3715.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 73882,
+      "base": {
+        "hp": 11011,
+        "attack": 5547,
+        "defense": 871,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 15
+      },
+      "bonus": {
+        "hp": 11810,
+        "attack": 15115,
+        "defense": 598,
+        "attack_speed": 132,
+        "crit_rate_pct": 21.5,
+        "crit_damage_pct": 27.5,
+        "healing_effect": 123,
+        "rage_regen_pct": 60.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 22821,
+        "attack": 20662,
+        "defense": 1469,
+        "attack_speed": 232,
+        "crit_rate_pct": 21.5,
+        "crit_damage_pct": 177.5,
+        "healing_effect": 123,
+        "rage_regen_pct": 60.5,
+        "natural_rage": 15
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "喀美特",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3716.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 71939,
+      "base": {
+        "hp": 10874,
+        "attack": 4633,
+        "defense": 751,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 8157,
+        "attack": 7190,
+        "defense": 509,
+        "attack_speed": 214,
+        "crit_rate_pct": 95.5,
+        "crit_damage_pct": 225,
+        "healing_effect": 0,
+        "rage_regen_pct": 14,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 19031,
+        "attack": 11823,
+        "defense": 1260,
+        "attack_speed": 314,
+        "crit_rate_pct": 95.5,
+        "crit_damage_pct": 375,
+        "healing_effect": 0,
+        "rage_regen_pct": 14,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    }
+  ]
+}

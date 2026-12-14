@@ -7,7 +7,7 @@
 | 日常查看 | [账号手册](../ACCOUNT.md) |
 | 阵容推荐 | [首测阵容](05-lineups.md)、[结构化方案](../data/lineup-plans.json)、[副本攻略](16-raid-progression.md)、[公会与竞技场](17-guild-faction-arena.md) |
 | 培养 | [推进任务](18-training-roadmap.md)、[英雄机制](13-hero-profiles.md) |
-| 神器、装备 | [神器库存](04-artifacts.md)、[装备模板](14-gear-builds.md) |
+| 神器、装备 | [神器库存](04-artifacts.md)、[装备模板](14-gear-builds.md)、[实际面板](25-equipment-panels.md) |
 | 抽卡 | [能力缺口](19-roster-gaps.md)、[抽卡目标](20-recruitment-targets.md) |
 | 实战复盘 | [实战记录](10-battle-log.md)、[待补数据](08-verification.md) |
 | 修改与验收 | [维护流程](12-update-workflow.md)、[验收规范](24-maintenance-and-acceptance.md) |

@@ -163,3 +163,14 @@ for line in roster.splitlines():
     if line.startswith("| 英"):
         assert "职&#8288;业" in line
 print("PASS: handbook roster and no-wrap role labels")
+
+# Equipment panel snapshots: observed values and derived totals.
+panel_doc = json.loads((root / "data/equipment-panels.json").read_text(encoding="utf-8"))
+panels = panel_doc["records"]
+assert len({x["name"] for x in panels}) == len(panels)
+for x in panels:
+    assert x["name"] in by_name and x["battle_power"] > 0
+    assert set(x["base"]) == set(x["bonus"]) == set(x["total"])
+    assert all(abs(x["base"][k] + x["bonus"][k] - x["total"][k]) < 0.001 for k in x["total"])
+    assert len(x["gear"]["enhancement_levels"]) == 5
+print("PASS: equipment snapshot references and sums:", len(panels))

@@ -45,7 +45,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "瓦雷亚",
+    "name": "瓦蕾亚",
     "rarity": "传说",
     "stars": "6",
     "level": "60",
@@ -55,7 +55,7 @@
     "role": "战术大师",
     "factions": "秘法会、至高仲裁者",
     "lord_of": "—",
-    "notes": "A0已确认",
+    "notes": "A0已确认；中文名或身份经公开资料交叉核对",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -180,7 +180,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "罗莎莉亚",
+    "name": "罗莎莉娅",
     "rarity": "传说",
     "stars": "6",
     "level": "60",
@@ -190,7 +190,7 @@
     "role": "战士",
     "factions": "诅咒神教",
     "lord_of": "—",
-    "notes": "用户确认满技能；A0已确认",
+    "notes": "用户确认满技能；A0已确认；中文名或身份经公开资料交叉核对",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -210,7 +210,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "特维拉",
+    "name": "特薇拉",
     "rarity": "传说",
     "stars": "6",
     "level": "60",
@@ -220,7 +220,7 @@
     "role": "战士",
     "factions": "噩梦议会",
     "lord_of": "—",
-    "notes": "觉醒已确认；技能未满（用户确认）",
+    "notes": "觉醒已确认；技能未满（用户确认）；中文名或身份经公开资料交叉核对；血色微笑（Twyla），非Veyrathia",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -375,7 +375,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "赛雷菲娜",
+    "name": "塞雷菲娜",
     "rarity": "传说",
     "stars": "5",
     "level": "50",
@@ -385,7 +385,7 @@
     "role": "法师",
     "factions": "秘法会",
     "lord_of": "—",
-    "notes": "蛇女法师",
+    "notes": "蛇女法师；中文名或身份经公开资料交叉核对",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -565,7 +565,7 @@
     "role": "战士",
     "factions": "守望者小队、秘法会",
     "lord_of": "—",
-    "notes": "旧档名艾瑞丝；2026-12-13用户确认六星60级A1；技能未满（用户确认）",
+    "notes": "旧档名艾瑞丝；2026-12-13用户确认六星60级A1；技能未满（用户确认）；中文名或身份经公开资料交叉核对",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -595,7 +595,7 @@
     "role": "医师",
     "factions": "守望者小队、北境王座",
     "lord_of": "—",
-    "notes": "旧档异写艾尔丽丝；单体治疗、法杖；2026-12-13用户确认练度与阵营；中文名参考公开图鉴，英文对应待核",
+    "notes": "旧档异写艾尔丽丝；单体治疗、法杖；2026-12-13用户确认练度与阵营；中文名参考公开图鉴，英文Eirlys已按公开职业、阵营与愈合祷言交叉匹配；中文名或身份经公开资料交叉核对",
     "classification_evidence": "用户确认北境王座；公开图鉴核实双阵营",
     "ownership_evidence": "现有档案记录"
   },
@@ -645,7 +645,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "伊德丽尔",
+    "name": "弋德莉尔",
     "rarity": "史诗",
     "stars": "6",
     "level": "60",
@@ -655,7 +655,7 @@
     "role": "射手",
     "factions": "守望者小队、贯星之箭",
     "lord_of": "—",
-    "notes": "；本轮确认满级",
+    "notes": "；本轮确认满级；中文名或身份经公开资料交叉核对",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -730,8 +730,8 @@
     "role": "守护者",
     "factions": "守望者小队",
     "lord_of": "—",
-    "notes": "Meriel 暂定译名对应，阵营据公开图鉴补录",
-    "classification_evidence": "公开图鉴匹配（译名待游戏内核对）",
+    "notes": "Meriel 公开图鉴交叉匹配，阵营据公开图鉴补录",
+    "classification_evidence": "公开图鉴职业、品质及阵营交叉匹配",
     "ownership_evidence": "现有档案记录"
   },
   {
@@ -790,8 +790,8 @@
     "role": "法师",
     "factions": "北境王座",
     "lord_of": "—",
-    "notes": "语音名称待核对；Marri 暂定译名对应，阵营据公开图鉴补录；用户确认技能满级",
-    "classification_evidence": "公开图鉴匹配（译名待游戏内核对）",
+    "notes": "Marri 公开图鉴交叉匹配，阵营据公开图鉴补录；用户确认技能满级",
+    "classification_evidence": "公开图鉴职业、品质及阵营交叉匹配",
     "ownership_evidence": "现有档案记录"
   },
   {
@@ -805,7 +805,7 @@
     "role": "法师",
     "factions": "北境王座、秘法会",
     "lord_of": "—",
-    "notes": "语音名称待核对；用户确认技能满级",
+    "notes": "用户确认技能满级",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -820,8 +820,8 @@
     "role": "法师",
     "factions": "诅咒神教",
     "lord_of": "—",
-    "notes": "Osiren 暂定译名对应，阵营据公开图鉴补录",
-    "classification_evidence": "公开图鉴匹配（译名待游戏内核对）",
+    "notes": "Osiren 公开图鉴交叉匹配，阵营据公开图鉴补录",
+    "classification_evidence": "公开图鉴职业、品质及阵营交叉匹配",
     "ownership_evidence": "现有档案记录"
   },
   {

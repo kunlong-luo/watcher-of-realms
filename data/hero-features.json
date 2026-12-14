@@ -7,7 +7,7 @@
     "training_method": "等级10、星级8、技能12（满12/未满4）、觉醒5、专属5；未知不加分，不表示未培养；当前英雄星级、等级、觉醒和技能状态均已确认",
     "tiers": "S 前15，A 16–35，B 其余；身份或持有不明不排名",
     "tie_break": "重要性、练度、主名录顺序",
-    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；现有76名英雄觉醒均经用户确认，A0表示未觉醒；现有76名英雄技能状态均已确认，非满级不展示技能特性；当前专属记录12条，未记录专属不等于无专属。"
+    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；现有76名英雄觉醒均经用户确认，A0表示未觉醒；现有76名英雄技能状态均已确认，非满级不展示技能特性；当前专属记录12条，未记录专属不等于无专属。；中英文映射按公开资料高置信匹配，不表示已登录游戏核验；后续资料更新由维护者主动查证。"
   },
   "heroes": [
     {
@@ -76,22 +76,24 @@
       }
     },
     {
-      "name": "瓦雷亚",
+      "name": "瓦蕾亚",
       "importance": 54,
       "training": 30,
       "score": 84,
       "rank": 21,
       "tier": "A",
-      "special_skill": "候选 Valara：击退、降魔抗；大招对侵蚀目标附真实伤害",
+      "special_skill": "击退、降魔抗；大招对侵蚀目标附真实伤害",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/valara"
+        "https://minislop.studio/en/watcher-of-realms/heroes/valara",
+        "https://minislop.studio/en/watcher-of-realms/heroes",
+        "https://www.taptap.cn/moment/727881077573550448"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "击退、降魔抗、侵蚀真伤（候选）",
+        "skill": "击退、降魔抗、侵蚀真伤",
         "exclusive": "",
         "awakening": ""
       }
@@ -266,7 +268,7 @@
       }
     },
     {
-      "name": "罗莎莉亚",
+      "name": "罗莎莉娅",
       "importance": 49.2,
       "training": 30,
       "score": 79.2,
@@ -277,7 +279,8 @@
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/rosalia"
+        "https://minislop.studio/en/watcher-of-realms/heroes/rosalia",
+        "https://www.taptap.cn/moment/825709428396261835"
       ],
       "identity_status": "高置信候选",
       "display": {
@@ -308,24 +311,26 @@
       }
     },
     {
-      "name": "特维拉",
+      "name": "特薇拉",
       "importance": 45.6,
       "training": 23,
       "score": 68.6,
       "rank": 58,
       "tier": "B",
-      "special_skill": "候选 Veyrathia：单敌时强化暗焰攻击",
+      "special_skill": "地面单体多段物理攻击；终结技叠加穿透，连续开大后强化输出",
       "exclusive_name": null,
       "exclusive_effect": "",
-      "key_awakening": "A1 单敌攻击倍率提高25%（对应身份待核）",
+      "key_awakening": "A1 第4次开大后额外打击每段伤害提高至30%",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/veyrathia"
+        "https://minislop.studio/en/watcher-of-realms/heroes",
+        "https://www.taptap.cn/moment/637330056246460832",
+        "https://minislop.studio/en/watcher-of-realms/heroes/twyla"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "单敌暗焰强化（候选）",
+        "skill": "多段单体、叠穿透",
         "exclusive": "",
-        "awakening": "A1 单敌倍率+25%（候选）"
+        "awakening": "A1 四次开大后强化额外打击"
       }
     },
     {
@@ -342,9 +347,10 @@
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
         "https://worindex.com/hero.php?h=dr-van-helsing",
-        "https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing"
+        "https://watcher-of-realms.fandom.com/wiki/Dr._Van_Helsing",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
         "skill": "弩斧联动、低血斩杀、击杀回怒",
         "exclusive": "巨斧补4枚弩箭",
@@ -552,22 +558,24 @@
       }
     },
     {
-      "name": "赛雷菲娜",
+      "name": "塞雷菲娜",
       "importance": 39.6,
       "training": 19,
       "score": 58.6,
       "rank": 70,
       "tier": "B",
-      "special_skill": "候选 Serephina：积蓄秘焰，大招三层齐发；强化攻击附诅咒",
+      "special_skill": "积蓄秘焰，大招三层齐发；强化攻击附诅咒",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/serephina"
+        "https://minislop.studio/en/watcher-of-realms/heroes/serephina",
+        "https://minislop.studio/en/watcher-of-realms/heroes",
+        "https://www.taptap.cn/moment/615946330321192379"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "秘焰三层齐发、诅咒（候选）",
+        "skill": "秘焰三层齐发、诅咒",
         "exclusive": "",
         "awakening": ""
       }
@@ -644,18 +652,19 @@
       "score": 64.6,
       "rank": 65,
       "tier": "B",
-      "special_skill": "候选 Elddr：领主周期护盾，受盾阵营成员增攻；受伤自盾",
+      "special_skill": "领主周期护盾，受盾阵营成员增攻；受伤自盾",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A1 雷霆状态给予邻近友军部分雷盾效果",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/elddr"
+        "https://minislop.studio/en/watcher-of-realms/heroes/elddr",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "周期护盾、受盾阵营增攻（候选）",
+        "skill": "周期护盾、受盾阵营增攻",
         "exclusive": "",
-        "awakening": "A1 邻近友军雷盾（候选）"
+        "awakening": "A1 邻近友军雷盾"
       }
     },
     {
@@ -729,16 +738,17 @@
       "score": 56.2,
       "rank": 76,
       "tier": "B",
-      "special_skill": "候选 Kria：乌鸦召唤物强化，攻击附减速",
+      "special_skill": "乌鸦召唤物强化，攻击附减速",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/kria"
+        "https://minislop.studio/en/watcher-of-realms/heroes/kria",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "乌鸦召唤、减速（候选）",
+        "skill": "乌鸦召唤、减速",
         "exclusive": "",
         "awakening": ""
       }
@@ -813,18 +823,20 @@
       "score": 73.4,
       "rank": 47,
       "tier": "B",
-      "special_skill": "候选 Aeris：地面魔法战士可对空，攻击叠增攻",
+      "special_skill": "地面魔法战士可对空，攻击叠增攻",
       "exclusive_name": null,
       "exclusive_effect": "",
-      "key_awakening": "A1 普攻射程+1、降敌伤害、费用-2（对应身份待核）",
+      "key_awakening": "A1 普攻射程+1、降敌伤害、费用-2",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+        "https://minislop.studio/en/watcher-of-realms/heroes/aeris",
+        "https://minislop.studio/en/watcher-of-realms/heroes",
+        "https://www.taptap.cn/moment/727629216895471532"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "地面魔法、可对空、叠攻（候选）",
+        "skill": "地面魔法、可对空、叠攻",
         "exclusive": "",
-        "awakening": "A1 射程+1、降伤、减费2（候选）"
+        "awakening": "A1 射程+1、降伤、减费2"
       }
     },
     {
@@ -855,18 +867,20 @@
       "score": 86.4,
       "rank": 18,
       "tier": "A",
-      "special_skill": "单体治疗（用户确认）；若对应 Eirlys：范围免一次致死、在场友军回怒，护佑目标回怒更强",
+      "special_skill": "攻击倍率单体治疗；愈合祷言、范围免一次致死、在场友军回怒",
       "exclusive_name": null,
       "exclusive_effect": "",
-      "key_awakening": "候选 A1 单体直接治疗联动护佑友军",
+      "key_awakening": "A1 单体直接治疗联动护佑友军",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
+        "https://minislop.studio/en/watcher-of-realms/heroes/eirlys",
+        "https://minislop.studio/en/watcher-of-realms/heroes",
+        "https://www.taptap.cn/moment/727629216895471532"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "单体治疗；免致死/在场回怒（候选）",
+        "skill": "单体治疗、免致死、在场回怒",
         "exclusive": "",
-        "awakening": "A1 治疗联动护佑（候选）"
+        "awakening": "A1 治疗联动护佑"
       }
     },
     {
@@ -899,16 +913,17 @@
       "score": 61.6,
       "rank": 68,
       "tier": "B",
-      "special_skill": "候选 Knight Arlott：大招聚怪、眩晕、增阻挡，窗口内首次致死保命；燃烧联动自疗",
+      "special_skill": "大招聚怪、眩晕、增阻挡，窗口内首次致死保命；燃烧联动自疗",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/knight-arlott"
+        "https://minislop.studio/en/watcher-of-realms/heroes/knight-arlott",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "聚怪眩晕、增阻挡、免致死（候选）",
+        "skill": "聚怪眩晕、增阻挡、免致死",
         "exclusive": "",
         "awakening": ""
       }
@@ -937,7 +952,7 @@
       "exclusive_name_evidence": "2026-12-13 用户确认中文名狮心剑首；保留原记录+13"
     },
     {
-      "name": "伊德丽尔",
+      "name": "弋德莉尔",
       "importance": 57.6,
       "training": 35,
       "score": 92.6,
@@ -948,7 +963,8 @@
       "exclusive_effect": "",
       "key_awakening": "A3 开大为队友回怒；A5 击杀延长大招3秒",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/idril"
+        "https://minislop.studio/en/watcher-of-realms/heroes/idril",
+        "https://www.taptap.cn/moment/598602462537976844"
       ],
       "identity_status": "高置信候选",
       "display": {
@@ -1053,9 +1069,10 @@
       "exclusive_effect": "",
       "key_awakening": "A5 在场恢复3名相邻友军生命",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/meriel"
+        "https://minislop.studio/en/watcher-of-realms/heroes/meriel",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
         "skill": "防御倍率治疗、地面保护",
         "exclusive": "",
@@ -1069,16 +1086,17 @@
       "score": 75.2,
       "rank": 44,
       "tier": "B",
-      "special_skill": "候选 Baron：濒死保命与护盾",
+      "special_skill": "濒死保命与护盾",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A5 保命状态结束恢复50%生命",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/baron"
+        "https://minislop.studio/en/watcher-of-realms/heroes/baron",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "濒死保命、护盾（候选）",
+        "skill": "濒死保命、护盾",
         "exclusive": "",
         "awakening": "A5 保命结束回血50%"
       }
@@ -1132,16 +1150,17 @@
       "score": 77.6,
       "rank": 34,
       "tier": "A",
-      "special_skill": "候选 Marri：减速与冰冻控场",
+      "special_skill": "减速与冰冻控场",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A4 再部署时间-10秒；A5 减速/冰冻延长1秒",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/marri"
+        "https://minislop.studio/en/watcher-of-realms/heroes/marri",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "减速、冰冻（候选）",
+        "skill": "减速、冰冻",
         "exclusive": "",
         "awakening": "A4 再部署-10秒；A5 控制+1秒"
       }
@@ -1153,16 +1172,17 @@
       "score": 76.4,
       "rank": 39,
       "tier": "B",
-      "special_skill": "候选 Ai：冰晶炸弹可增强、范围冻结",
+      "special_skill": "冰晶炸弹可增强、范围冻结",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A3 低增强炸弹多两个目标；A5 冻结延长",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/ai"
+        "https://minislop.studio/en/watcher-of-realms/heroes/ai",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "冰晶炸弹强化、群冻（候选）",
+        "skill": "冰晶炸弹强化、群冻",
         "exclusive": "",
         "awakening": "A3 炸弹增目标；A5 冻结延时"
       }
@@ -1174,16 +1194,17 @@
       "score": 69.2,
       "rank": 57,
       "tier": "B",
-      "special_skill": "候选 Osiren：地面持续伤害、低血目标增伤",
+      "special_skill": "地面持续伤害、低血目标增伤",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A3 击杀回怒；A5 击杀概率追加普攻",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/osiren"
+        "https://minislop.studio/en/watcher-of-realms/heroes/osiren",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "持续地面伤害、低血增伤（候选）",
+        "skill": "持续地面伤害、低血增伤",
         "exclusive": "",
         "awakening": "A3 击杀回怒；A5 击杀概率追击"
       }
@@ -1195,16 +1216,17 @@
       "score": 72.8,
       "rank": 54,
       "tier": "B",
-      "special_skill": "候选 Faelin：毒素范围扩散",
+      "special_skill": "毒素范围扩散",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A3 范围减速；A5 多叠一层毒",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/faelin"
+        "https://minislop.studio/en/watcher-of-realms/heroes/faelin",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "毒素群体扩散（候选）",
+        "skill": "毒素群体扩散",
         "exclusive": "",
         "awakening": "A3 群体减速；A5 毒层+1"
       }
@@ -1216,16 +1238,17 @@
       "score": 68,
       "rank": 60,
       "tier": "B",
-      "special_skill": "候选 Atrox：死亡留下持续伤害地块，亦可伤空中目标",
+      "special_skill": "死亡留下持续伤害地块，亦可伤空中目标",
       "exclusive_name": null,
       "exclusive_effect": "",
       "key_awakening": "A1 再部署-5秒；A3 减费；A5 死亡地块伤害提高",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/atrox"
+        "https://minislop.studio/en/watcher-of-realms/heroes/atrox",
+        "https://minislop.studio/en/watcher-of-realms/heroes"
       ],
-      "identity_status": "候选映射",
+      "identity_status": "高置信候选",
       "display": {
-        "skill": "死亡地块、可伤空中（候选）",
+        "skill": "死亡地块、可伤空中",
         "exclusive": "",
         "awakening": "A1 再部署-5秒；A3 减费；A5 死亡地块增伤"
       }

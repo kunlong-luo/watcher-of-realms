@@ -23,23 +23,23 @@
 | 目标 | 缺口编号 | 现有替代（先试） | 来源 |
 | --- | --- | --- | --- |
 | 德蕾琳（Draelyn，中文译名待核） | G01 | 阿斯莱特、塔琳、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/draelyn)、[2](https://wardsage.com/en/heroes/draelyn) |
-| 卡德格里姆（Khadgrim，中文译名待核） | G01、G06 | 阿斯莱特、塔琳、哈尔兹王、埃尔德、奥伦、关羽、瓦雷亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/khadgrim)、[2](https://wardsage.com/en/heroes/khadgrim) |
+| 卡德格里姆（Khadgrim，中文译名待核） | G01、G06 | 阿斯莱特、塔琳、哈尔兹王、埃尔德、奥伦、关羽、瓦蕾亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/khadgrim)、[2](https://wardsage.com/en/heroes/khadgrim) |
 | 康斯坦丝（Constance，中文译名待核） | G01、G05 | 阿斯莱特、塔琳、孙悟空、奥伦、哪吒、艾吉奥、梅利尔、埃索尔德、奥格拉、德洛丽丝 | [1](https://fastidious.gg/heroes/constance)、[2](https://wardsage.com/en/heroes/constance) |
 | 艾洛温（Elowyn，中文译名待核） | G02 | 菈雅、艾尔莉丝、哈洛、劳雷尔、德洛丽丝 | [1](https://fastidious.gg/heroes/elowyn)、[2](https://wardsage.com/en/heroes/elowyn) |
-| 伊奥瓦尔（Iovar，中文译名待核） | G03 | 塔琳、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/iovar)、[2](https://watcher-of-realms.fandom.com/wiki/Iovar) |
-| 阿拉查（Aracha，中文译名待核） | G03 | 塔琳、亚琪拉、巴耶克、范海辛、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/aracha)、[2](https://watcher-of-realms.fandom.com/wiki/Aracha) |
-| 英格丽德（Ingrid，中文译名待核） | G04、G06 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛、哈尔兹王、埃尔德、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
-| 普雷图斯（Praetus，中文译名待核） | G04、G06 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛、哈尔兹王、埃尔德、奥伦、关羽、阿斯莱特、瓦雷亚、埃索尔德 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
-| 里文哈尔德（Rivenhald，中文译名待核） | G01、G06 | 阿斯莱特、塔琳、哈尔兹王、埃尔德、奥伦、关羽、瓦雷亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/rivenhald)、[2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) |
+| 伊奥瓦尔（Iovar，中文译名待核） | G03 | 塔琳、亚琪拉、巴耶克、范海辛、伊薇·弗莱、弋德莉尔 | [1](https://fastidious.gg/heroes/iovar)、[2](https://watcher-of-realms.fandom.com/wiki/Iovar) |
+| 阿拉查（Aracha，中文译名待核） | G03 | 塔琳、亚琪拉、巴耶克、范海辛、伊薇·弗莱、弋德莉尔 | [1](https://fastidious.gg/heroes/aracha)、[2](https://watcher-of-realms.fandom.com/wiki/Aracha) |
+| 英格丽德（Ingrid，中文译名待核） | G04、G06 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛、哈尔兹王、埃尔德、奥伦、关羽、阿斯莱特、瓦蕾亚、埃索尔德 | [1](https://fastidious.gg/heroes/ingrid)、[2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) |
+| 普雷图斯（Praetus，中文译名待核） | G04、G06 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛、哈尔兹王、埃尔德、奥伦、关羽、阿斯莱特、瓦蕾亚、埃索尔德 | [1](https://fastidious.gg/heroes/praetus)、[2](https://watcher-of-realms.fandom.com/wiki/Praetus) |
+| 里文哈尔德（Rivenhald，中文译名待核） | G01、G06 | 阿斯莱特、塔琳、哈尔兹王、埃尔德、奥伦、关羽、瓦蕾亚、梅利尔、埃索尔德、奥格拉 | [1](https://fastidious.gg/heroes/rivenhald)、[2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) |
 | 德米（Demi，中文译名待核） | G04 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛 | [1](https://watcher-of-realms.fandom.com/wiki/Demi)、[2](https://worindex.com/) |
 | 娜斯佳（Nastya，中文译名待核） | G04 | 喀美特、维尔娜、婕努斯、伊希尔卓拉、别西卜、勒席尔、维诺玛 | [1](https://wardsage.com/en/heroes/nastya)、[2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) |
 | 卢修斯（Lucius，中文译名待核） | G07 | 范海辛、伊薇·弗莱、哈洛 | [1](https://wardsage.com/en/heroes/lucius)、[2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) |
-| 塞拉斯（Silas，中文译名待核） | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔琳、巴耶克、伊薇·弗莱、伊德丽尔 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
+| 塞拉斯（Silas，中文译名待核） | G08、G03 | 孙悟空、萨拉查、艾吉奥、亚琪拉、范海辛、维尔娜、塔琳、巴耶克、伊薇·弗莱、弋德莉尔 | [1](https://fastidious.gg/heroes/silas)、[2](https://wardsage.com/en/heroes/silas) |
 
 ## 可能已经拥有：先核实名字
 
 | 档案中文 | 候选英文 | 状态 | 处理 |
 | --- | --- | --- | --- |
-| 艾尔莉丝 | Eirlys | 中文英雄已确认；英文对应待核 | 核对英文名/称号及技能；不能默认在神器23地面部署 |
+| 艾尔莉丝 | Eirlys | 中文英雄与练度已确认；公开资料高置信匹配 | 高台医师；验证治疗及回怒覆盖，不用于神器23地面部署 |
 
 目标不自动写入英雄主名录、队伍或培养任务。只有用户确认拥有后才执行增量更新。

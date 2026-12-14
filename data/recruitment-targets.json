@@ -247,12 +247,13 @@
     {
       "name": "艾尔莉丝",
       "possible_english": "Eirlys",
-      "status": "用户确认中文英雄与练度；Eirlys英文对应仍待核",
-      "mechanism": "用户确认单体治疗、法杖；公开Eirlys的其他技能不能直接归入本账号",
-      "action": "核对英文名/称号及技能；不能默认在神器23地面部署",
+      "status": "公开资料高置信匹配Eirlys；用户确认持有及练度",
+      "mechanism": "单体治疗、愈合祷言、范围致死保护、在场回怒；高台医师",
+      "action": "验证实战覆盖与装备；不用于仅允许地面部署的神器23",
       "sources": [
         "https://fastidious.gg/heroes/eirlys",
-        "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
+        "https://minislop.studio/en/watcher-of-realms/heroes/eirlys",
+        "https://www.taptap.cn/moment/727629216895471532"
       ]
     }
   ],

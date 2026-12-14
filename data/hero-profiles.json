@@ -67,13 +67,13 @@
     ]
   },
   {
-    "name": "瓦雷亚",
+    "name": "瓦蕾亚",
     "english_name": "Valara",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "战术大师",
     "build_type": "辅助",
-    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "mechanism": "战术大师；地面及高台部署，击退、降魔抗与侵蚀目标真伤；实战条件待测",
     "modes": "待按技能与副本机制核实",
     "gear": {
       "main": "按技能倍率配置；未知时生命%保命",
@@ -85,7 +85,10 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://www.taptap.cn/moment/727881077573550448",
+      "https://minislop.studio/en/watcher-of-realms/heroes/valara"
     ]
   },
   {
@@ -268,7 +271,7 @@
     ]
   },
   {
-    "name": "罗莎莉亚",
+    "name": "罗莎莉娅",
     "english_name": "Rosalia",
     "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
@@ -286,7 +289,8 @@
     "priority": "六星60级满技能；先实测控制、减伤及输出，不再投入技能材料",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://www.taptap.cn/moment/825709428396261835"
     ]
   },
   {
@@ -312,13 +316,13 @@
     ]
   },
   {
-    "name": "特维拉",
-    "english_name": "Veyrathia",
-    "identity_status": "候选映射",
+    "name": "特薇拉",
+    "english_name": "Twyla",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "战士",
     "build_type": "DPS",
-    "mechanism": "个体技能未逐项核验；职业模板不代表真实倍率",
+    "mechanism": "地面单体多段物理输出；终结技叠加物理穿透，A1四次开大后强化额外打击",
     "modes": "待按技能与副本机制核实",
     "gear": {
       "main": "攻击%为起点；按面板选择暴伤主属性",
@@ -330,13 +334,16 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://www.taptap.cn/moment/637330056246460832",
+      "https://minislop.studio/en/watcher-of-realms/heroes/twyla"
     ]
   },
   {
     "name": "范海辛",
-    "english_name": "Van Helsing",
-    "identity_status": "候选映射",
+    "english_name": "Dr. Van Helsing",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "射手",
     "build_type": "DPS",
@@ -352,7 +359,9 @@
     "priority": "优化现有装备",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing"
     ]
   },
   {
@@ -559,9 +568,9 @@
     ]
   },
   {
-    "name": "赛雷菲娜",
+    "name": "塞雷菲娜",
     "english_name": "Serephina",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -577,7 +586,9 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://www.taptap.cn/moment/615946330321192379"
     ]
   },
   {
@@ -650,7 +661,7 @@
   {
     "name": "埃尔德",
     "english_name": "Elddr",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "战士",
     "build_type": "DPS",
@@ -666,7 +677,8 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
@@ -739,7 +751,7 @@
   {
     "name": "克莉娅",
     "english_name": "Kria",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -755,7 +767,8 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
@@ -827,7 +840,7 @@
   {
     "name": "艾瑞斯",
     "english_name": "Aeris",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "战士",
     "build_type": "DPS",
@@ -843,7 +856,9 @@
     "priority": "六星60级A1；优先测试地面魔法及对空能力（英文映射待核）",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://www.taptap.cn/moment/727629216895471532"
     ]
   },
   {
@@ -871,15 +886,15 @@
   {
     "name": "艾尔莉丝",
     "english_name": "Eirlys",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "部分机制待核验",
     "role_snapshot": "医师",
     "build_type": "辅助",
-    "mechanism": "用户确认单体治疗、法杖；英文身份、治疗倍率、部署位置及其他技能待核",
+    "mechanism": "高台医师，攻击倍率单体治疗、愈合祷言、范围内免一次致死及在场回怒；具体实战覆盖待测",
     "modes": "守望者及北境试炼、常规治疗候选",
     "gear": {
-      "main": "按实际治疗倍率；优先生存",
-      "sub": "怒气、适用速度及治疗倍率属性；以技能面板为准",
+      "main": "攻击%以提高治疗量；生存不足补生命%",
+      "sub": "攻击%、治疗效果、怒气及有效攻速",
       "sets": "辅助/生存套，按实测选择",
       "artifact": "适用医师神器；实际持有待核"
     },
@@ -888,7 +903,10 @@
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
-      "https://minislop.studio/en/watcher-of-realms/factions/north-throne"
+      "https://minislop.studio/en/watcher-of-realms/factions/north-throne",
+      "https://minislop.studio/en/watcher-of-realms/heroes",
+      "https://www.taptap.cn/moment/727629216895471532",
+      "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
     ]
   },
   {
@@ -917,7 +935,7 @@
   {
     "name": "亚洛特",
     "english_name": "Knight Arlott",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "守护者",
     "build_type": "坦克",
@@ -933,7 +951,8 @@
     "priority": "已六星60级、技能未满；实测后再投入技能资源",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
@@ -959,7 +978,7 @@
     ]
   },
   {
-    "name": "伊德丽尔",
+    "name": "弋德莉尔",
     "english_name": "Idril",
     "identity_status": "高置信候选",
     "profile_status": "有专项资料",
@@ -978,7 +997,8 @@
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
-      "https://fastidious.gg/heroes/idril"
+      "https://fastidious.gg/heroes/idril",
+      "https://www.taptap.cn/moment/598602462537976844"
     ]
   },
   {
@@ -1076,7 +1096,7 @@
   {
     "name": "梅利尔",
     "english_name": "Meriel",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "有专项资料",
     "role_snapshot": "守护者",
     "build_type": "防御治疗",
@@ -1093,13 +1113,14 @@
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
-      "https://fastidious.gg/heroes/meriel"
+      "https://fastidious.gg/heroes/meriel",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
     "name": "巴拉隆",
     "english_name": "Baron",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "守护者",
     "build_type": "坦克",
@@ -1115,7 +1136,8 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
@@ -1166,7 +1188,7 @@
   {
     "name": "马尔丽",
     "english_name": "Marri",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -1182,13 +1204,14 @@
     "priority": "已满技能；优先复用控制装备",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
     "name": "艾",
     "english_name": "Ai",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -1204,13 +1227,14 @@
     "priority": "已满技能；优先复用控制装备",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
     "name": "奥西伦",
     "english_name": "Osiren",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -1226,13 +1250,14 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
     "name": "法伊霖",
     "english_name": "Faelin",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "法师",
     "build_type": "DPS",
@@ -1248,13 +1273,14 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {
     "name": "阿特洛克斯",
     "english_name": "Atrox",
-    "identity_status": "候选映射",
+    "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
     "role_snapshot": "战士",
     "build_type": "DPS",
@@ -1270,7 +1296,8 @@
     "priority": "已五星50级、满技能；按实测判断升六星价值",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://minislop.studio/en/watcher-of-realms/heroes"
     ]
   },
   {

@@ -8,7 +8,7 @@
 | Laya / 菈雅 | [查看](https://fastidious.gg/heroes/laya) | 医师、领主；治疗及回怒效果存在技能范围限制。全地面关卡不可默认部署。 |
 | Meriel / 梅利尔 | [查看](https://fastidious.gg/heroes/meriel) | 守护者，防御属性相关治疗；A5带来附近友军持续恢复，不能当作高强度主坦或全场治疗。 |
 | Astrael / 阿斯莱特 | [查看](https://fastidious.gg/heroes/astrael) | 具备护盾及易伤辅助；覆盖对象、倍率、持续时间以游戏内技能为准。 |
-| 职业与阵营交叉参考 | [查看](https://worindex.com/) | 核对 奥伦（Oren）、瓦雷亚（Valara）、关羽（Guan Yu）、阿斯莱特（Astrael）、塔琳（Talin） 等英文英雄分类；不用于判定个人拥有情况。 |
+| 职业与阵营交叉参考 | [查看](https://worindex.com/) | 核对 奥伦（Oren）、瓦蕾亚（Valara）、关羽（Guan Yu）、阿斯莱特（Astrael）、塔琳（Talin） 等英文英雄分类；不用于判定个人拥有情况。 |
 | 史诗分类参考 | [查看](https://minislop.studio/en/watcher-of-realms/heroes) | 核对 梅利尔（Meriel）、马尔丽（Marri） 等；中文名称匹配仍需游戏内确认。 |
 
 ## 证据优先级
@@ -33,7 +33,7 @@
 | [Vierna](https://fastidious.gg/heroes/vierna) | 维尔娜：专项机制或装备参考；有专项资料 |
 | [Ysildra](https://fastidious.gg/heroes/ysildra) | 伊希尔卓拉：专项机制或装备参考；有专项资料 |
 | [Laseer](https://fastidious.gg/heroes/laseer) | 勒席尔：专项机制或装备参考；有专项资料 |
-| [Idril](https://fastidious.gg/heroes/idril) | 伊德丽尔：专项机制或装备参考；有专项资料 |
+| [Idril](https://fastidious.gg/heroes/idril) | 弋德莉尔：专项机制或装备参考；有专项资料 |
 | [Dolores](https://fastidious.gg/heroes/dolores) | 德洛丽丝：专项机制或装备参考；有专项资料 |
 | [Hollow](https://fastidious.gg/heroes/hollow) | 哈洛：专项机制或装备参考；有专项资料 |
 | [Olague](https://fastidious.gg/heroes/olague) | 奥格拉：专项机制或装备参考；有专项资料 |
@@ -113,4 +113,18 @@
 
 - [官方 App Store 更新说明](https://apps.apple.com/cn/app/id6484164228)：中文名爱莉希雅；[中文攻略](https://cp.chinac.com/guide/32885.html)：领主爱莉希雅。用户逐字确认姓名。
 
-已核实卡莉斯特（Calista）的中文名：[官方新春公告](https://www.taptap.cn/moment/632529680968189317)。国服公开名称与国际服显示可能存在差异：特维拉（Veyrathia）对应公开候选“特薇拉”；罗莎莉亚（Rosalia）对应官方公告写法“罗莎莉娅”；伊德丽尔（Idril）对应社区写法“弋德莉尔”。前两项参见[特薇拉公告](https://www.taptap.cn/moment/637330056246460832)、[罗莎莉娅公告](https://www.taptap.cn/moment/825709428396261835?group_id=724766)，第三项参见[社区攻略](https://www.taptap.cn/moment/852229784044831134?group_id=724766)。上述三处仅作异名候选，不自动更改用户现有国际服名录。
+
+## 2026-12-14 名称交叉核对
+
+| 名称 | 依据 |
+| --- | --- |
+| 特薇拉（Twyla） | [中文英雄档案](https://www.taptap.cn/moment/637330056246460832)；[英文图鉴](https://minislop.studio/en/watcher-of-realms/heroes/twyla)；[独立英雄 Veyrathia](https://prospector.gg/hero/veyrathia/)（不属于本记录） |
+| 罗莎莉娅（Rosalia） | [官方召唤公告](https://www.taptap.cn/moment/825709428396261835) |
+| 弋德莉尔（Idril） | [中文公测信息汇总](https://www.taptap.cn/moment/598602462537976844)；[英文图鉴](https://fastidious.gg/heroes/idril) |
+| 瓦蕾亚（Valara） | [渡灵人·瓦蕾亚英雄档案](https://www.taptap.cn/moment/727881077573550448)；[英文图鉴](https://minislop.studio/en/watcher-of-realms/heroes/valara) |
+| 塞雷菲娜（Serephina） | [中文召唤公告](https://www.taptap.cn/moment/615946330321192379)；[英文图鉴](https://minislop.studio/en/watcher-of-realms/heroes/serephina) |
+| 范海辛（Dr. Van Helsing） | [英文图鉴](https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing) |
+| 艾尔莉丝（Eirlys） | [中文技能测评](https://www.taptap.cn/moment/727629216895471532)；[英文技能](https://minislop.studio/en/watcher-of-realms/heroes/eirlys)，单体治疗及愈合祷言对应 |
+| 其余原候选 | [英文英雄名录](https://minislop.studio/en/watcher-of-realms/heroes)、[WOR INDEX](https://worindex.com/)、[Fastidious](https://fastidious.gg/heroes)，按已记录职业、品质与阵营交叉匹配；未逐一取得双语官方公告。 |
+
+2026-12-14：用户授权主动核正中英文异名，不再要求用户确认公开图鉴。中文采用特薇拉、罗莎莉娅、弋德莉尔、瓦蕾亚、塞雷菲娜；特薇拉英文为 Twyla（血色微笑 / The Red Smile），不是另一名紫卡领主 Veyrathia；范海辛英文统一 Dr. Van Helsing。原16条候选映射依公开职业、品质、阵营及可比机制交叉核对，迁移为高置信候选。高置信不等于已登录国际服核验，真实持有与练度不变。

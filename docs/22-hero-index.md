@@ -9,7 +9,7 @@
 | 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10 | AMR23、GR2、GD2、GB-DAILY、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
-| 瓦雷亚 | Valara | 候选映射 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
+| 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GB-DAILY、ARENA-ST |
 | 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
@@ -18,10 +18,10 @@
 | 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GD2、ARENA-ST |
 | 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | 60 | A0 | 未满 | — | GD2、GB-DAILY、ARENA-ST |
 | 璐璐（露露） | Lulu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | — |
-| 罗莎莉亚 | Rosalia | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
+| 罗莎莉娅 | Rosalia | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
 | 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
-| 特维拉 | Veyrathia | 候选映射 | 战士 | 6 | 60 | A1 | 未满 | — | — |
-| 范海辛 | Van Helsing | 候选映射 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
+| 特薇拉 | Twyla | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | — |
+| 范海辛 | Dr. Van Helsing | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
 | 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1 | 未满 | +10 | GR3、GD3、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD3、ARENA-AA |
 | 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、ARENA-AA |
@@ -31,38 +31,38 @@
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +13 | GR1、GD1、FACTION、ARENA-AOE |
 | 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、ARENA-AOE |
 | 别西卜 | Beelzebub | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1、GD1 |
-| 赛雷菲娜 | Serephina | 候选映射 | 法师 | 5 | 50 | A0 | 未满 | — | — |
+| 塞雷菲娜 | Serephina | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
 | 诺克图恩 | Nocturne | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | +10 | GB-DAILY |
 | 勒席尔 | Laseer | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1 |
 | 维诺玛 | Venoma | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1、FACTION、ARENA-AOE |
-| 埃尔德 | Elddr | 候选映射 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
+| 埃尔德 | Elddr | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
 | 伊迪丝 | Edith | 高置信候选 | 守护者 | 5 | 50 | A0 | 未满 | — | — |
 | 卡莉斯特 | Calista | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
 | 琳克斯 | Lynx | 高置信候选 | 射手 | 5 | 50 | A0 | 未满 | — | — |
-| 克莉娅 | Kria | 候选映射 | 法师 | 5 | 50 | A0 | 未满 | — | — |
+| 克莉娅 | Kria | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
 | 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | — |
 | 马尔里克 | Malrik | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | A1 | 未满 | — | GB-DAILY、FACTION、ARENA-ST |
-| 艾瑞斯 | Aeris | 候选映射 | 战士 | 6 | 60 | A1 | 未满 | — | — |
+| 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | — |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
-| 艾尔莉丝 | Eirlys | 候选映射 | 医师 | 6 | 60 | A0 | 满级 | — | — |
+| 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | — |
 | 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | — |
-| 亚洛特 | Knight Arlott | 候选映射 | 守护者 | 6 | 60 | A0 | 未满 | — | — |
+| 亚洛特 | Knight Arlott | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | — |
 | 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | +13 | — |
-| 伊德丽尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
+| 弋德莉尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
 | 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
 | 哈洛 | Hollow | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | GR2、GD2、GD3、FACTION |
 | 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | 60 | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
-| 梅利尔 | Meriel | 候选映射 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
-| 巴拉隆 | Baron | 候选映射 | 守护者 | 5 | 50 | A5 | 满级 | — | — |
+| 梅利尔 | Meriel | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
+| 巴拉隆 | Baron | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | — |
 | 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1 |
 | 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY |
-| 马尔丽 | Marri | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GD1、ARENA-AOE |
-| 艾 | Ai | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
-| 奥西伦 | Osiren | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
-| 法伊霖 | Faelin | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
-| 阿特洛克斯 | Atrox | 候选映射 | 战士 | 5 | 50 | A5 | 满级 | — | — |
+| 马尔丽 | Marri | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GD1、ARENA-AOE |
+| 艾 | Ai | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
+| 奥西伦 | Osiren | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
+| 法伊霖 | Faelin | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | — |
+| 阿特洛克斯 | Atrox | 高置信候选 | 战士 | 5 | 50 | A5 | 满级 | — | — |
 | 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
 | 埃斯特丽德 | Estrid | 高置信候选 | 战士 | 5 | 50 | A1 | 未满 | — | — |

@@ -93,3 +93,5 @@
 
 - [北境阵营图鉴](https://minislop.studio/en/watcher-of-realms/factions/north-throne)：艾尔莉丝、莱特洛克双阵营及米丹、摩尔、埃斯特丽德归属；[米丹](https://minislop.studio/en/watcher-of-realms/heroes/midan)、[摩尔](https://minislop.studio/en/watcher-of-realms/heroes/maul) 机制参考。
 - [诺克图恩专属](https://minislop.studio/en/watcher-of-realms/artifacts/mindflayer-quartz)：英文名及特性确认；用户确认中文名朔魂石英。[涡流](https://minislop.studio/en/watcher-of-realms/heroes/vortex) 用户确认蜗牛即涡流。
+
+- [暴食](https://minislop.studio/en/watcher-of-realms/heroes/gluttony)、[暴怒](https://minislop.studio/en/watcher-of-realms/heroes/wrath)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)：核实职业、阵营、领主及本轮已解锁觉醒效果。

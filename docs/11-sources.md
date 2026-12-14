@@ -95,3 +95,5 @@
 - [诺克图恩专属](https://minislop.studio/en/watcher-of-realms/artifacts/mindflayer-quartz)：英文名及特性确认；用户确认中文名朔魂石英。[涡流](https://minislop.studio/en/watcher-of-realms/heroes/vortex) 用户确认蜗牛即涡流。
 
 - [暴食](https://minislop.studio/en/watcher-of-realms/heroes/gluttony)、[暴怒](https://minislop.studio/en/watcher-of-realms/heroes/wrath)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)：核实职业、阵营、领主及本轮已解锁觉醒效果。
+
+- [伊欧娜 Eona](https://minislop.studio/en/watcher-of-realms/heroes/eona)、[阿比祖 Abyzou](https://minislop.studio/en/watcher-of-realms/heroes/abyzou)：核实阵营、职业、领主及技能机制。阿比祖觉醒未获用户确认，展示 A0 不代表实测未觉醒。

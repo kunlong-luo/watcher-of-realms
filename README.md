@@ -23,7 +23,7 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 | [阵容](docs/05-lineups.md) | 11套首测编队、10个阵营候选 |
 | [培养计划](docs/06-development.md) | 资源投入优先级 |
 | [装备管理](docs/07-equipment.md) | 筛选与装备记录 |
-| [实际装备面板](docs/25-equipment-panels.md) | 10名英雄的战力、属性与强化快照 |
+| [实际装备面板](docs/25-equipment-panels.md) | 17名英雄的战力、属性与强化快照 |
 | [待核验](docs/08-verification.md) | 数据缺口与限制 |
 | [覆盖审计](docs/09-coverage.md) | 数据覆盖情况 |
 | [实战复盘](docs/10-battle-log.md) | 区分候选与实际测试 |

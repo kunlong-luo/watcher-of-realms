@@ -3,6 +3,398 @@
   "scope": "截图对应的面板快照；基础与额外加成分别记录，总值为二者相加。未显示的晋升、具体套装、佩戴神器不推断；攻速为游戏面板数值而非百分比。暴击率保留原始面板数值，包括超过100%的情况。",
   "records": [
     {
+      "name": "艾吉奥",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3701.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 102586,
+      "base": {
+        "hp": 30710,
+        "attack": 5617,
+        "defense": 2769,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 13
+      },
+      "bonus": {
+        "hp": 30063,
+        "attack": 11831,
+        "defense": 1024,
+        "attack_speed": 405,
+        "crit_rate_pct": 97,
+        "crit_damage_pct": 150.5,
+        "healing_effect": 20,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 60773,
+        "attack": 17448,
+        "defense": 3793,
+        "attack_speed": 505,
+        "crit_rate_pct": 97,
+        "crit_damage_pct": 300.5,
+        "healing_effect": 20,
+        "rage_regen_pct": 0,
+        "natural_rage": 13
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "孙悟空",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3700.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 96756,
+      "base": {
+        "hp": 28761,
+        "attack": 6798,
+        "defense": 2136,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 13
+      },
+      "bonus": {
+        "hp": 14170,
+        "attack": 12171,
+        "defense": 1025,
+        "attack_speed": 296,
+        "crit_rate_pct": 108.7,
+        "crit_damage_pct": 230,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 42931,
+        "attack": 18969,
+        "defense": 3161,
+        "attack_speed": 396,
+        "crit_rate_pct": 108.7,
+        "crit_damage_pct": 380,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 13
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "沃尔卡",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3702.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 95695,
+      "base": {
+        "hp": 19296,
+        "attack": 4867,
+        "defense": 3008,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 12
+      },
+      "bonus": {
+        "hp": 4110,
+        "attack": 10515,
+        "defense": 902,
+        "attack_speed": 458,
+        "crit_rate_pct": 95,
+        "crit_damage_pct": 160.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 46.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 23406,
+        "attack": 15382,
+        "defense": 3910,
+        "attack_speed": 558,
+        "crit_rate_pct": 95,
+        "crit_damage_pct": 310.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 46.5,
+        "natural_rage": 12
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "罗莎莉娅",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3703.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 94236,
+      "base": {
+        "hp": 19185,
+        "attack": 4718,
+        "defense": 3248,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 12
+      },
+      "bonus": {
+        "hp": 3960,
+        "attack": 8951,
+        "defense": 1139,
+        "attack_speed": 449,
+        "crit_rate_pct": 101,
+        "crit_damage_pct": 198.9,
+        "healing_effect": 0,
+        "rage_regen_pct": 22.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 23145,
+        "attack": 13669,
+        "defense": 4387,
+        "attack_speed": 549,
+        "crit_rate_pct": 101,
+        "crit_damage_pct": 348.9,
+        "healing_effect": 0,
+        "rage_regen_pct": 22.5,
+        "natural_rage": 12
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "塔琳",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3704.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 92665,
+      "base": {
+        "hp": 13097,
+        "attack": 4324,
+        "defense": 1026,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 6579,
+        "attack": 9119,
+        "defense": 227,
+        "attack_speed": 396,
+        "crit_rate_pct": 98.5,
+        "crit_damage_pct": 128.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 39.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 19676,
+        "attack": 13443,
+        "defense": 1253,
+        "attack_speed": 496,
+        "crit_rate_pct": 98.5,
+        "crit_damage_pct": 278.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 39.5,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "奥伦",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3705.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 92624,
+      "base": {
+        "hp": 21938,
+        "attack": 5472,
+        "defense": 3179,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 12
+      },
+      "bonus": {
+        "hp": 8426,
+        "attack": 12461,
+        "defense": 1255,
+        "attack_speed": 334,
+        "crit_rate_pct": 105.3,
+        "crit_damage_pct": 137,
+        "healing_effect": 0,
+        "rage_regen_pct": 16.5,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 30364,
+        "attack": 17933,
+        "defense": 4434,
+        "attack_speed": 434,
+        "crit_rate_pct": 105.3,
+        "crit_damage_pct": 287,
+        "healing_effect": 0,
+        "rage_regen_pct": 16.5,
+        "natural_rage": 12
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
+      "name": "哪吒",
+      "as_of": "2026-12-14",
+      "source": {
+        "type": "用户装备面板截图",
+        "filename": "IMG_3706.jpeg",
+        "image_stored_in_repo": false
+      },
+      "battle_power": 91175,
+      "base": {
+        "hp": 16758,
+        "attack": 5025,
+        "defense": 3041,
+        "attack_speed": 100,
+        "crit_rate_pct": 0,
+        "crit_damage_pct": 150,
+        "healing_effect": 0,
+        "rage_regen_pct": 0,
+        "natural_rage": 14
+      },
+      "bonus": {
+        "hp": 3600,
+        "attack": 13415,
+        "defense": 775,
+        "attack_speed": 247,
+        "crit_rate_pct": 100.5,
+        "crit_damage_pct": 144.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 18,
+        "natural_rage": 0
+      },
+      "total": {
+        "hp": 20358,
+        "attack": 18440,
+        "defense": 3816,
+        "attack_speed": 347,
+        "crit_rate_pct": 100.5,
+        "crit_damage_pct": 294.5,
+        "healing_effect": 0,
+        "rage_regen_pct": 18,
+        "natural_rage": 14
+      },
+      "gear": {
+        "enhancement_levels": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "set_names": null,
+        "individual_main_stats": null
+      },
+      "promotion": null,
+      "equipped_artifact": null
+    },
+    {
       "name": "菈雅",
       "as_of": "2026-12-14",
       "source": {

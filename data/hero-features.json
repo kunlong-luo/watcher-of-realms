@@ -4,10 +4,10 @@
     "importance_max": 60,
     "training_max": 40,
     "importance_method": "按当前副本推进、跨玩法及稀缺机制主观评估1–5分×12",
-    "training_method": "等级10、星级8、技能12（满12/未满4）、觉醒5、专属5；未知不加分，不表示未培养；历史值用最近记录，保留原证据",
+    "training_method": "等级10、星级8、技能12（满12/未满4）、觉醒5、专属5；未知不加分，不表示未培养；当前英雄星级、等级、觉醒和技能状态均已确认",
     "tiers": "S 前15，A 16–35，B 其余；身份或持有不明不排名",
     "tie_break": "重要性、练度、主名录顺序",
-    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；现有76名英雄觉醒均经用户确认，A0表示未觉醒；现有76名英雄技能状态均已确认，非满级不展示技能特性"
+    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；现有76名英雄觉醒均经用户确认，A0表示未觉醒；现有76名英雄技能状态均已确认，非满级不展示技能特性；当前专属记录12条，未记录专属不等于无专属。"
   },
   "heroes": [
     {
@@ -680,7 +680,7 @@
       }
     },
     {
-      "name": "卡丽丝特",
+      "name": "卡莉斯特",
       "importance": 37.2,
       "training": 19,
       "score": 56.2,
@@ -691,7 +691,8 @@
       "exclusive_effect": "",
       "key_awakening": "A3 击退附眩晕",
       "sources": [
-        "https://minislop.studio/en/watcher-of-realms/heroes/calista"
+        "https://minislop.studio/en/watcher-of-realms/heroes/calista",
+        "https://www.taptap.cn/moment/632529680968189317"
       ],
       "identity_status": "高置信候选",
       "display": {

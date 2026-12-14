@@ -96,7 +96,7 @@
 
 - [暴食](https://minislop.studio/en/watcher-of-realms/heroes/gluttony)、[暴怒](https://minislop.studio/en/watcher-of-realms/heroes/wrath)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)：核实职业、阵营、领主及本轮已解锁觉醒效果。
 
-- [伊欧娜 Eona](https://minislop.studio/en/watcher-of-realms/heroes/eona)、[阿比祖 Abyzou](https://minislop.studio/en/watcher-of-realms/heroes/abyzou)：核实阵营、职业、领主及技能机制。阿比祖觉醒未获用户确认，展示 A0 不代表实测未觉醒。
+- [伊欧娜 Eona](https://minislop.studio/en/watcher-of-realms/heroes/eona)、[阿比祖 Abyzou](https://minislop.studio/en/watcher-of-realms/heroes/abyzou)：核实阵营、职业、领主及技能机制。阿比祖现已由用户确认A0。
 
 - [派洛斯 Pyros](https://minislop.studio/en/watcher-of-realms/heroes/pyros)、[中文阵营攻略](https://www.taptap.cn/moment/601034517691502414)：炼狱爆破紫卡法师领主，集火及穿透机制。
 
@@ -106,9 +106,11 @@
 
 - [弗拉多夫 Vladov](https://minislop.studio/en/watcher-of-realms/heroes/vladov)、[官方碎片召唤公告](https://www.taptap.cn/moment/605824797078720115)：史诗战士，混沌与噩梦双阵营；领主技能仅针对混沌。
 
-- [天空女王 Elysia](https://minislop.studio/en/watcher-of-realms/heroes/elysia)：紫卡战士、至高仲裁者领主；地面、对空、真伤和神力机制。
+- [天空女王·爱莉希雅 Elysia](https://minislop.studio/en/watcher-of-realms/heroes/elysia)：紫卡战士、至高仲裁者领主；地面、对空、真伤和神力机制。
 
 公开名称核对：[派洛斯攻略](https://m.ali213.net/news/gl2410/1532739.html)、[堕天双生官方公告](https://www.taptap.cn/moment/876567578107972036)、[巨龙遗迹及泰坦废墟难度](https://www.taptap.cn/moment/727272004989749114)。公开资料不代表个人实战结果。
 天空女王·爱莉希雅（Elysia）：中文名由用户逐字确认，与官方 App Store 更新说明一致。派洛斯（Pyros）沿用公开中文攻略用名，口述亦有“帕洛斯”。
 
 - [官方 App Store 更新说明](https://apps.apple.com/cn/app/id6484164228)：中文名爱莉希雅；[中文攻略](https://cp.chinac.com/guide/32885.html)：领主爱莉希雅。用户逐字确认姓名。
+
+已核实卡莉斯特（Calista）的中文名：[官方新春公告](https://www.taptap.cn/moment/632529680968189317)。国服公开名称与国际服显示可能存在差异：特维拉（Veyrathia）对应公开候选“特薇拉”；罗莎莉亚（Rosalia）对应官方公告写法“罗莎莉娅”；伊德丽尔（Idril）对应社区写法“弋德莉尔”。前两项参见[特薇拉公告](https://www.taptap.cn/moment/637330056246460832)、[罗莎莉娅公告](https://www.taptap.cn/moment/825709428396261835?group_id=724766)，第三项参见[社区攻略](https://www.taptap.cn/moment/852229784044831134?group_id=724766)。上述三处仅作异名候选，不自动更改用户现有国际服名录。

@@ -21,11 +21,11 @@
     "level": "60",
     "awakening": "A1",
     "skills": "满级",
-    "exclusive_artifact": "+10（历史）",
+    "exclusive_artifact": "+10",
     "role": "战士",
     "factions": "守望者小队、秘法会",
     "lord_of": "—",
-    "notes": "六星已确认；觉醒已确认",
+    "notes": "六星已确认；觉醒已确认；火尖枪+10取消旧值标记（用户统一确认）",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -465,7 +465,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "卡丽丝特",
+    "name": "卡莉斯特",
     "rarity": "传说",
     "stars": "5",
     "level": "50",
@@ -475,7 +475,7 @@
     "role": "战士",
     "factions": "守望者小队",
     "lord_of": "—",
-    "notes": "卡莉斯忒；A0已确认；技能未满（用户确认）；五星已确认",
+    "notes": "A0已确认；技能未满（用户确认）；五星已确认；中文名据官方新春活动公告核正",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -610,7 +610,7 @@
     "role": "战士",
     "factions": "噩梦议会",
     "lord_of": "—",
-    "notes": "用户确认骷髅战士；公开图鉴对应骷洛维兹 Clavicus；保留原传说品质记录，星级、等级待核。；2026-12-13 用户确认6星；等级按既有规则60级；用户确认满技能；A0已确认",
+    "notes": "用户确认骷髅战士；公开图鉴对应骷洛维兹 Clavicus；保留原传说品质记录，2026-12-13 用户确认6星；等级按既有规则60级；用户确认满技能；A0已确认",
     "classification_evidence": "2026-12-13 用户确认战士；中文图鉴与骨气之旅攻略交叉核实",
     "ownership_evidence": "现有档案记录"
   },
@@ -625,7 +625,7 @@
     "role": "守护者",
     "factions": "诅咒神教、炼狱爆破",
     "lord_of": "—",
-    "notes": "历史名单；2026-12-13 用户确认6星、技能未满；等级按既有规则60级；A0已确认",
+    "notes": "2026-12-13 用户确认6星、技能未满；等级按既有规则60级；A0已确认",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -835,7 +835,7 @@
     "role": "法师",
     "factions": "秘法会",
     "lord_of": "—",
-    "notes": "译名待核对；用户确认中文名称",
+    "notes": "用户确认中文名称",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -850,7 +850,7 @@
     "role": "战士",
     "factions": "诅咒神教、混沌征服者",
     "lord_of": "—",
-    "notes": "历史名单；2026-12-13 用户确认5星、技能满级；等级按既有规则50级；觉醒已确认",
+    "notes": "2026-12-13 用户确认5星、技能满级；等级按既有规则50级；觉醒已确认",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },

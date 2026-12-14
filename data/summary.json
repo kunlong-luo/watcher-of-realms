@@ -83,7 +83,7 @@
       "守望者小队",
       16,
       "菈雅",
-      "孙悟空、哪吒、艾吉奥、关羽、塔琳、菈雅、伊迪丝、卡丽丝特、艾瑞斯、艾尔莉丝、雷古拉斯、伊德丽尔、梅利尔、莱特洛克、伊欧娜、布蕾妮"
+      "孙悟空、哪吒、艾吉奥、关羽、塔琳、菈雅、伊迪丝、卡莉斯特、艾瑞斯、艾尔莉丝、雷古拉斯、伊德丽尔、梅利尔、莱特洛克、伊欧娜、布蕾妮"
     ],
     [
       "北境王座",
@@ -140,8 +140,8 @@
       "加洛威"
     ]
   ],
-  "exclusive_current": 11,
-  "exclusive_historical": 1,
+  "exclusive_current": 12,
+  "exclusive_historical": 0,
   "lord_records": 15,
   "ownership_review": {
     "historical": [],

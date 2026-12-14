@@ -148,7 +148,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "Cruel Fate 专属（持有未知），或伤害类",
-    "priority": "技能已满；历史A4待核对",
+    "priority": "技能已满；A4已确认",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -216,7 +216,7 @@
       "artifact": "辅助、护盾、回怒或减伤类，核对职业"
     },
     "artifact": "永不陷落的勇气历史+13；太阳王的冠冕曾讨论，先核对适配",
-    "priority": "已六星；技能状态未知，先核实",
+    "priority": "已六星；技能未满，先实测",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -692,7 +692,7 @@
     ]
   },
   {
-    "name": "卡丽丝特",
+    "name": "卡莉斯特",
     "english_name": "Calista",
     "identity_status": "高置信候选",
     "profile_status": "职业模板待个体核验",
@@ -710,7 +710,8 @@
     "priority": "暂不追加稀缺资源；先核实实际技能与需求",
     "sources": [
       "https://worindex.com/",
-      "https://fastidious.gg/heroes"
+      "https://fastidious.gg/heroes",
+      "https://www.taptap.cn/moment/632529680968189317"
     ]
   },
   {
@@ -951,7 +952,7 @@
       "artifact": "同职业减伤、护盾、生命或防御类"
     },
     "artifact": "狮心剑首 +13；用户确认中文名及等级",
-    "priority": "六星60级；测试承伤与团队保护，觉醒及技能待核",
+    "priority": "六星60级；测试承伤与团队保护，A0、技能未满已确认",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"

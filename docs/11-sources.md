@@ -106,4 +106,7 @@
 
 - [弗拉多夫 Vladov](https://minislop.studio/en/watcher-of-realms/heroes/vladov)、[官方碎片召唤公告](https://www.taptap.cn/moment/605824797078720115)：史诗战士，混沌与噩梦双阵营；领主技能仅针对混沌。
 
-- [艾丽西亚 Elysia](https://minislop.studio/en/watcher-of-realms/heroes/elysia)：紫卡战士、至高仲裁者领主；地面、对空、真伤和神力机制。
+- [天空女王 Elysia](https://minislop.studio/en/watcher-of-realms/heroes/elysia)：紫卡战士、至高仲裁者领主；地面、对空、真伤和神力机制。
+
+公开名称核对：[派洛斯攻略](https://m.ali213.net/news/gl2410/1532739.html)、[堕天双生官方公告](https://www.taptap.cn/moment/876567578107972036)、[巨龙遗迹及泰坦废墟难度](https://www.taptap.cn/moment/727272004989749114)。公开资料不代表个人实战结果。
+天空女王（Elysia）的原中文译名已被用户否定；正式中文姓名待游戏内核实，口述“艾希利亚”尚未确认字形。派洛斯（Pyros）沿用公开中文攻略用名，口述亦有“帕洛斯”。

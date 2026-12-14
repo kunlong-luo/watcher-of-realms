@@ -315,7 +315,7 @@
     "id": "GB-DAILY",
     "mode": "公会BOSS·每日",
     "target": "当前可挑战难度",
-    "progress": "未知；先记录难度与血量/分数",
+    "progress": "巨龙遗迹噩梦IV可领取奖励；深渊未突破，具体伤害待记录",
     "status": "候选待实测",
     "lords": [
       "托罗多",
@@ -361,7 +361,7 @@
     "id": "FACTION",
     "mode": "阵营试炼",
     "target": "优先补当前未满星关",
-    "progress": "298星（2026-12-13 用户确认）；各阵营星数待记录",
+    "progress": "298星；九项明细见 account.json",
     "status": "候选待实测",
     "lords": [
       "菈雅",
@@ -408,7 +408,7 @@
     "id": "ARENA-ST",
     "mode": "竞技场·单体",
     "target": "当前段位测试",
-    "progress": "未知",
+    "progress": "通常白金III；各模式胜率待记录",
     "status": "候选待实测",
     "lords": [
       "奥伦",
@@ -448,7 +448,7 @@
     "id": "ARENA-AOE",
     "mode": "竞技场·群体",
     "target": "当前段位测试",
-    "progress": "未知",
+    "progress": "通常白金III；各模式胜率待记录",
     "status": "候选待实测",
     "lords": [
       "维诺玛",
@@ -487,7 +487,7 @@
     "id": "ARENA-AA",
     "mode": "竞技场·对空",
     "target": "当前段位测试",
-    "progress": "未知",
+    "progress": "通常白金III；各模式胜率待记录",
     "status": "候选待实测",
     "lords": [
       "菈雅",

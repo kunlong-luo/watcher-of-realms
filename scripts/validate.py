@@ -52,7 +52,7 @@ assert dict(Counter(p['identity_status'] for p in profiles)) == ps['identity']
 assert dict(Counter(p['profile_status'] for p in profiles)) == ps['profile']
 for h,p in zip(heroes, profiles):
     assert p['role_snapshot'] == h['role']
-    assert p['identity_status'] in ('未映射','候选映射','高置信候选','历史明确英文名')
+    assert p['identity_status'] in ('未映射','候选映射','高置信候选','历史明确英文名','称号已确认；中文姓名待核')
     assert (p['english_name'] is None) == (p['identity_status']=='未映射')
     assert p['profile_status'] in ('有专项资料','部分机制待核验','职业模板待个体核验')
     assert set(p['gear']) == {'main','sub','sets','artifact'}
@@ -127,3 +127,7 @@ assert all(abs(x['score']-sum(x[k] for k in ('core','depth','coverage','lord')))
 assert all(0<=x['score']<=100 for x in fs)
 assert all(set(f['display'])=={'skill','exclusive','awakening'} for f in features)
 print('PASS: faction score and compact feature coverage:',len(fs))
+
+assert sum(x["stars"] for x in account["faction_trials"]) == next(x["cleared"] for x in account["progress"] if x["mode"] == "阵营试炼")
+assert len({x["name"] for x in account["faction_trials"]}) == len(account["faction_trials"])
+print("PASS: faction trial subtotal")

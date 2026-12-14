@@ -300,7 +300,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "卡美特",
+    "name": "喀美特",
     "rarity": "传说",
     "stars": "6",
     "level": "60",
@@ -310,7 +310,7 @@
     "role": "法师",
     "factions": "秘法会",
     "lord_of": "—",
-    "notes": "法师",
+    "notes": "法师；用户确认中文名称",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },
@@ -770,12 +770,12 @@
     "stars": "5",
     "level": "50",
     "awakening": "A5",
-    "skills": "基本满",
+    "skills": "满级",
     "exclusive_artifact": "—",
     "role": "法师",
     "factions": "秘法会",
     "lord_of": "—",
-    "notes": "Laurel 暂定译名对应，阵营据公开图鉴补录",
+    "notes": "Laurel 暂定译名对应，阵营据公开图鉴补录；用户确认满技能",
     "classification_evidence": "公开图鉴匹配（译名待游戏内核对）",
     "ownership_evidence": "现有档案记录"
   },
@@ -825,7 +825,7 @@
     "ownership_evidence": "现有档案记录"
   },
   {
-    "name": "法伊琳",
+    "name": "法伊霖",
     "rarity": "史诗",
     "stars": "5",
     "level": "50",
@@ -835,7 +835,7 @@
     "role": "法师",
     "factions": "秘法会",
     "lord_of": "—",
-    "notes": "译名待核对",
+    "notes": "译名待核对；用户确认中文名称",
     "classification_evidence": "V1.2 分类，待游戏内核对",
     "ownership_evidence": "现有档案记录"
   },

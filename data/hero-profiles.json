@@ -446,7 +446,7 @@
     ]
   },
   {
-    "name": "卡美特",
+    "name": "喀美特",
     "english_name": "Khamet",
     "identity_status": "高置信候选",
     "profile_status": "有专项资料",
@@ -1155,7 +1155,7 @@
       "artifact": "低成本可用件；先完成所需晋升"
     },
     "artifact": "不抢输出神器；优先部署回怒功能",
-    "priority": "先核对晋升，保留五星",
+    "priority": "五星A5满技能；先核对晋升与撤退回怒触发条件，不再投入技能材料",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -1229,7 +1229,7 @@
     ]
   },
   {
-    "name": "法伊琳",
+    "name": "法伊霖",
     "english_name": "Faelin",
     "identity_status": "候选映射",
     "profile_status": "职业模板待个体核验",

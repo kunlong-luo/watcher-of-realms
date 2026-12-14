@@ -1,47 +1,47 @@
 {
-  "records": 63,
+  "records": 65,
   "rarity": {
     "传说": 44,
-    "史诗": 19
+    "史诗": 21
   },
   "stars": {
-    "5": 19,
+    "5": 21,
     "6": 34,
     "6*": 3,
     "5*": 7
   },
   "level": {
-    "50": 26,
+    "50": 28,
     "60": 37
   },
   "awakening": {
     "A2*": 2,
     "A1*": 3,
-    "—": 31,
+    "—": 30,
     "A4*": 1,
     "A0": 4,
     "A0*": 1,
-    "A1": 4,
+    "A1": 5,
     "A5": 12,
-    "A2": 1,
+    "A2": 2,
     "A4": 2,
     "A5*": 1,
-    "A3": 1
+    "A3": 2
   },
   "skills": {
-    "满级": 28,
-    "—": 21,
-    "未满": 10,
-    "基本满": 4
+    "满级": 31,
+    "—": 20,
+    "未满": 11,
+    "基本满": 3
   },
   "role_rows": [
     [
       "战士",
-      15,
+      17,
       13,
-      2,
+      4,
       8,
-      5
+      7
     ],
     [
       "法师",
@@ -49,7 +49,7 @@
       12,
       6,
       6,
-      3
+      4
     ],
     [
       "射手",
@@ -99,9 +99,9 @@
     ],
     [
       "噩梦议会",
-      11,
-      "托罗多",
-      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、骷洛维兹、巴拉隆、贪婪"
+      13,
+      "托罗多、暴怒",
+      "孙悟空、沃尔卡、阿斯莱特、萨拉查、特维拉、范海辛、巴耶克、托罗多、骷洛维兹、巴拉隆、贪婪、暴食、暴怒"
     ],
     [
       "诅咒神教",
@@ -142,35 +142,35 @@
   ],
   "exclusive_current": 11,
   "exclusive_historical": 1,
-  "lord_records": 7,
+  "lord_records": 8,
   "ownership_review": {
     "historical": [],
     "possible_duplicate": []
   },
   "coverage": {
     "stars": {
-      "current": 53,
+      "current": 55,
       "historical": 10,
       "unknown": 0,
       "approximate": 0
     },
     "level": {
-      "current": 63,
+      "current": 65,
       "historical": 0,
       "unknown": 0,
       "approximate": 0
     },
     "awakening": {
-      "current": 24,
+      "current": 27,
       "historical": 8,
-      "unknown": 31,
+      "unknown": 30,
       "approximate": 0
     },
     "skills": {
-      "current": 38,
+      "current": 42,
       "historical": 0,
-      "unknown": 21,
-      "approximate": 4
+      "unknown": 20,
+      "approximate": 3
     }
   }
 }

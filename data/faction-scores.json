@@ -66,30 +66,30 @@
     },
     {
       "faction": "噩梦议会",
-      "score": 88.3,
+      "score": 89.6,
       "rank": 3,
-      "core": 52.9,
+      "core": 53.8,
       "depth": 20,
       "coverage": 8.3,
-      "lord": 7.1,
-      "records": 11,
-      "ranked_members": 11,
+      "lord": 7.5,
+      "records": 13,
+      "ranked_members": 13,
       "six_star_records": 9,
       "roles": [
         "战士",
         "射手",
         "战术大师",
-        "守护者",
-        "法师"
+        "法师",
+        "守护者"
       ],
       "top_five": [
         "孙悟空",
         "沃尔卡",
         "范海辛",
         "巴耶克",
-        "阿斯莱特"
+        "骷洛维兹"
       ],
-      "best_lord": "托罗多"
+      "best_lord": "暴怒"
     },
     {
       "faction": "秘法会",
@@ -141,9 +141,9 @@
     },
     {
       "faction": "诅咒神教",
-      "score": 67.3,
+      "score": 67.7,
       "rank": 6,
-      "core": 48.1,
+      "core": 48.5,
       "depth": 12.5,
       "coverage": 6.7,
       "lord": 0,

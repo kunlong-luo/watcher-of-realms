@@ -13,7 +13,7 @@
 | 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6* | 60 | A2* | 满级 | +25 | AMR23、GD2、GB-DAILY、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | — | 满级 | — | AMR23、GR2、GD2、ARENA-ST、ARENA-AOE |
 | 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4* | 满级 | — | AMR23、GR2、GD2、GB-DAILY、FACTION |
-| 塔林 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
+| 塔琳 | Talin | 高置信候选 | 射手 | 6 | 60 | — | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
 | 菈雅 | Laya | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | — | — | — | AMR23、GR2、GD2、ARENA-ST |
 | 萨拉查 | Salazar | 高置信候选 | 战士 | 6 | 60 | — | — | — | GD2、GB-DAILY、ARENA-ST |
@@ -22,9 +22,9 @@
 | 葛雷琴 | Gretchen | 高置信候选 | 战士 | 6 | 60 | — | 满级 | — | — |
 | 特维拉 | Veyrathia | 候选映射 | 战士 | 6 | 60 | A1* | — | — | — |
 | 范海辛 | Van Helsing | 候选映射 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、GB-DAILY、ARENA-AA |
-| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1* | 满级 | +10 | GR3、GD3、ARENA-AA |
+| 巴耶克 | Bayek | 高置信候选 | 射手 | 6 | 60 | A1* | 未满 | +10 | GR3、GD3、ARENA-AA |
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、ARENA-AA |
-| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 满级 | +19 | GR3、GD3、ARENA-AA |
+| 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 未满 | +19 | GR3、GD3、ARENA-AA |
 | 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
 | 卡美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | — | 未满 | — | GR1 |
@@ -73,5 +73,11 @@
 | 伊欧娜 | Eona | 高置信候选 | 法师 | 5 | 50 | A2 | 未满 | — | — |
 | 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | — | 未满 | — | — |
 | 派洛斯 | Pyros | 高置信候选 | 法师 | — | 1 | A0 | 未满 | — | — |
+| 莉莉 | Lili | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
+| 迪奥温 | Theowin | 高置信候选 | 射手 | 5 | 50 | A5 | 满级 | — | — |
+| 布蕾妮 | Brienne | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | — |
+| 瓦格斯 | Vargus | 高置信候选 | 射手 | 5 | 50 | A4 | 未满 | — | — |
+| 露娜瑞亚 | Luneria | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
+| 伊莱莎 | Eliza | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

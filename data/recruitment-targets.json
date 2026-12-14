@@ -88,7 +88,7 @@
       "role": "射手·贯星领主",
       "mechanism": "阵营射程增益、单体爆发及射手协同",
       "limitation": "领主收益依赖阵营和队伍；不假定对所有成员相同",
-      "when": "现有射手60级后仍因路线或射程卡关，且未拥有贯星领主",
+      "when": "露娜瑞亚或伊莱莎提供射程后仍无法稳定通关，或需要更强领主与输出时",
       "sources": [
         "https://fastidious.gg/heroes/iovar",
         "https://watcher-of-realms.fandom.com/wiki/Iovar"
@@ -106,7 +106,7 @@
       "role": "战士·贯星领主",
       "mechanism": "贯星射程及阵营增益，自身远程战斗",
       "limitation": "与Iovar有功能重叠；不等同射手型主输出",
-      "when": "未有贯星领主且当前卡池适用时作为替代目标",
+      "when": "紫卡贯星领主实测不足，且需要地面贯星领主时",
       "sources": [
         "https://fastidious.gg/heroes/aracha",
         "https://watcher-of-realms.fandom.com/wiki/Aracha"

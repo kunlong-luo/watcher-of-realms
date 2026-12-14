@@ -68,6 +68,6 @@
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
 | 埃斯特丽德 | Estrid | 高置信候选 | 战士 | 5 | 50 | A1 | — | — | — |
 | 摩尔 | Maul | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | — |
-| 蜗牛（疑似涡流） | Vortex | 候选映射 | 医师 | 5 | 50 | A1 | — | — | — |
+| 涡流 | Vortex | 高置信候选 | 医师 | 5 | 50 | A1 | — | — | — |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

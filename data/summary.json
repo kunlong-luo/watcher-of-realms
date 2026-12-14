@@ -21,9 +21,8 @@
   "awakening": {
     "A2": 7,
     "A1": 8,
-    "—": 33,
+    "A0": 39,
     "A4": 4,
-    "A0": 6,
     "A5": 15,
     "A3": 3
   },
@@ -165,9 +164,9 @@
       "approximate": 0
     },
     "awakening": {
-      "current": 43,
+      "current": 76,
       "historical": 0,
-      "unknown": 33,
+      "unknown": 0,
       "approximate": 0
     },
     "skills": {

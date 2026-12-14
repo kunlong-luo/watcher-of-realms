@@ -11,21 +11,22 @@
   "factions": [
     {
       "faction": "守望者小队",
-      "score": 92.3,
+      "score": 94,
       "rank": 1,
       "core": 55.2,
       "depth": 20,
-      "coverage": 8.3,
+      "coverage": 10,
       "lord": 8.8,
-      "records": 14,
-      "ranked_members": 14,
+      "records": 15,
+      "ranked_members": 15,
       "six_star_records": 10,
       "roles": [
         "战术大师",
         "战士",
         "射手",
         "守护者",
-        "医师"
+        "医师",
+        "法师"
       ],
       "top_five": [
         "艾吉奥",
@@ -92,9 +93,35 @@
       "best_lord": "暴怒"
     },
     {
+      "faction": "诅咒神教",
+      "score": 75.7,
+      "rank": 4,
+      "core": 49.2,
+      "depth": 12.5,
+      "coverage": 6.7,
+      "lord": 7.3,
+      "records": 13,
+      "ranked_members": 13,
+      "six_star_records": 5,
+      "roles": [
+        "医师",
+        "法师",
+        "战士",
+        "守护者"
+      ],
+      "top_five": [
+        "哈洛",
+        "维尔娜",
+        "罗莎莉亚",
+        "别西卜",
+        "贪婪"
+      ],
+      "best_lord": "阿比祖"
+    },
+    {
       "faction": "秘法会",
       "score": 71.5,
-      "rank": 4,
+      "rank": 5,
       "core": 49.7,
       "depth": 10,
       "coverage": 5,
@@ -119,7 +146,7 @@
     {
       "faction": "贯星之箭",
       "score": 70.3,
-      "rank": 5,
+      "rank": 6,
       "core": 53.6,
       "depth": 15,
       "coverage": 1.7,
@@ -136,32 +163,6 @@
         "亚琪拉",
         "巴耶克",
         "伊薇·弗莱"
-      ],
-      "best_lord": null
-    },
-    {
-      "faction": "诅咒神教",
-      "score": 67.7,
-      "rank": 6,
-      "core": 48.5,
-      "depth": 12.5,
-      "coverage": 6.7,
-      "lord": 0,
-      "records": 11,
-      "ranked_members": 11,
-      "six_star_records": 5,
-      "roles": [
-        "医师",
-        "法师",
-        "战士",
-        "守护者"
-      ],
-      "top_five": [
-        "哈洛",
-        "维尔娜",
-        "别西卜",
-        "贪婪",
-        "勒西尔（乐希尔）"
       ],
       "best_lord": null
     },
@@ -231,7 +232,7 @@
       "top_five": [
         "阿特洛克斯",
         "葛雷琴",
-        "克博洛斯"
+        "刻耳柏洛斯"
       ],
       "best_lord": null
     }

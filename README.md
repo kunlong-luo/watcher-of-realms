@@ -2,7 +2,7 @@
 
 69级｜iOS 国际服｜基准 V2.0（2026-12-13）
 
-本仓库用于跨会话维护个人游戏资料。当前基准含65条英雄记录（44传说、21史诗）、34名明确六星、另3名历史六星、37名60级、28条50级、31名明确满技能、11条当前专属记录及1条历史记录。
+本仓库用于跨会话维护个人游戏资料。当前基准含67条英雄记录（44传说、23史诗）、34名明确六星、另3名历史六星、37名60级、30条50级、32名明确满技能、11条当前专属记录及1条历史记录。
 
 ## 快速入口
 
@@ -39,7 +39,7 @@ V2.0 为现有数据整合版，旧会话、个体机制及实战数据仍有缺
 | [抽卡目标](docs/20-recruitment-targets.md) | 13名条件式关注候选 |
 | [召唤与觉醒决策](docs/21-summon-awakening-policy.md) | 材料投入及保底核验原则 |
 | [机制 JSON](data/mechanism-gaps.json) / [目标 JSON](data/recruitment-targets.json) | 独立候选数据 |
-| [英雄专项 JSON](data/hero-profiles.json) | 65条对应档案 |
+| [英雄专项 JSON](data/hero-profiles.json) | 67条对应档案 |
 | [特色机制与账号排名](data/hero-features.json) | 特殊技能、专属、觉醒及评分依据 |
 | [阵营评分](data/faction-scores.json) | 核心、储备、职业与领主评分 |
 | [专项统计](data/profile-summary.json) | 核验覆盖 |

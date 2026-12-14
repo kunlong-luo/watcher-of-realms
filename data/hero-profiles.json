@@ -156,7 +156,7 @@
     ]
   },
   {
-    "name": "塔林",
+    "name": "塔琳",
     "english_name": "Talin",
     "identity_status": "高置信候选",
     "profile_status": "有专项资料",
@@ -1487,6 +1487,132 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/pyros",
       "https://www.taptap.cn/moment/601034517691502414",
       "https://prospector.gg/hero/pyros/"
+    ]
+  },
+  {
+    "name": "莉莉",
+    "english_name": "Lili",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "医师",
+    "build_type": "治疗辅助",
+    "mechanism": "单体治疗、低血强化、免死护盾",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%与生存",
+      "sub": "怒气、攻击%、治疗效果、生存",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "满技能，不再投入技能材料；先实测",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/lili"
+    ]
+  },
+  {
+    "name": "迪奥温",
+    "english_name": "Theowin",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "对空/输出",
+    "mechanism": "旋刃持续群伤、减速",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "满技能，不再投入技能材料；先实测",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/theowin"
+    ]
+  },
+  {
+    "name": "布蕾妮",
+    "english_name": "Brienne",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "对空/输出",
+    "mechanism": "多重箭、分裂箭、对空增伤",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "满技能，不再投入技能材料；先实测",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/brienne"
+    ]
+  },
+  {
+    "name": "瓦格斯",
+    "english_name": "Vargus",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "对空/输出",
+    "mechanism": "大招耗血、流血目标增伤、击杀增攻",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "实测后决定技能投入",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/vargus"
+    ]
+  },
+  {
+    "name": "露娜瑞亚",
+    "english_name": "Luneria",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "领主/输出",
+    "mechanism": "领主扩射程、暗月标记叠易伤",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "优先测试扩射程领主收益",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/luneria"
+    ]
+  },
+  {
+    "name": "伊莱莎",
+    "english_name": "Eliza",
+    "identity_status": "高置信候选",
+    "profile_status": "部分机制待核验",
+    "role_snapshot": "射手",
+    "build_type": "领主/输出",
+    "mechanism": "领主扩射程、部署隐身增伤、击杀连击",
+    "modes": "贯星试炼及适配副本候选",
+    "gear": {
+      "main": "攻击%或暴伤",
+      "sub": "双暴、攻击%、有效攻速",
+      "sets": "复用适配现有套装",
+      "artifact": "同职业适配神器"
+    },
+    "artifact": "未记录专属",
+    "priority": "优先测试扩射程领主收益",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/eliza"
     ]
   }
 ]

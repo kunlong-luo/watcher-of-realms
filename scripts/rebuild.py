@@ -55,10 +55,10 @@ def build(root):
          "lord_records": sum(x["lord_of"] != "—" for x in h),
          "ownership_review": {"historical": [x["name"] for x in h if x["ownership_evidence"] == "历史拥有"],
                               "possible_duplicate": [x["name"] for x in h if "疑似重复" in x["ownership_evidence"]]},
-         "coverage": {k: {"current": sum(x[k] != "—" and not x[k].endswith("*") and x[k] != "基本满" for x in h),
+         "coverage": {k: {"current": sum(x[k] != "—" and not x[k].endswith("*") for x in h),
                           "historical": sum(x[k].endswith("*") for x in h),
                           "unknown": sum(x[k] == "—" for x in h),
-                          "approximate": sum(x[k] == "基本满" for x in h)}
+                          "approximate": 0}
                       for k in ("stars","level","awakening","skills")}}
     ps = {"records":len(p), "identity":count(p,"identity_status"), "profile":count(p,"profile_status")}
     def value(key, label):
@@ -80,7 +80,7 @@ def build(root):
     index = GENERATED + "# 英雄中英文检索索引\n\n按主名录顺序列出；* 为历史，— 为未知。英文候选及职业/阵营均可能需游戏内核实。计划编号表示候选池引用，不代表已上阵或通关。\n\n" + table(["中文名","英文名","身份状态","职业","星级","等级","觉醒","技能","专属","候选玩法"], [
         [x["name"],q["english_name"],q["identity_status"],x["role"],x["stars"],x["level"],x["awakening"],x["skills"],x["exclusive_artifact"],join(z["id"] for z in plans if any(x["name"] in z[k] for k in ("lords","core","support","reserve")))]
         for x,q in zip(h,p)]) + "\n\n[主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)\n"
-    hero_doc = GENERATED + "# 英雄名录\n\n— 为未知，* 为历史，基本满不计作明确满技能。分类仍待游戏内核实；记录条数不等于当前确认独立英雄数。\n\n" + "\n\n".join("## " + r + "\n\n" + table(["英雄","星级","等级","觉醒","技能","专属神器","职业","阵营","领主","备注"],[[x[k] for k in ("name","stars","level","awakening","skills","exclusive_artifact","role","factions","lord_of","notes")] for x in h if x["rarity"] == r]) for r in ("传说","史诗")) + "\n"
+    hero_doc = GENERATED + "# 英雄名录\n\n— 为未知，* 为历史，用户确认旧概略技能记录均为满级。分类仍待游戏内核实；记录条数不等于当前确认独立英雄数。\n\n" + "\n\n".join("## " + r + "\n\n" + table(["英雄","星级","等级","觉醒","技能","专属神器","职业","阵营","领主","备注"],[[x[k] for k in ("name","stars","level","awakening","skills","exclusive_artifact","role","factions","lord_of","notes")] for x in h if x["rarity"] == r]) for r in ("传说","史诗")) + "\n"
     roles_doc = GENERATED + "# 职业与阵营统计\n\n双阵营分别计数；未核实的分类不视为游戏内确认。\n\n" + table(["职业","记录数","金卡","紫卡","确认六星","确认满技能"],[*s["role_rows"],["合计",len(h),value("rarity","传说"),value("rarity","史诗"),value("stars","6"),value("skills","满级")]]) + "\n\n## 职业明细\n\n" + table(["职业","英雄"],[[r[0],join(x["name"] for x in h if x["role"] == r[0])] for r in s["role_rows"]]) + "\n\n## 阵营与领主\n\n" + table(["阵营","成员","已记录领主","成员名单"],s["faction_rows"]) + "\n\n分类参考见 [资料来源](11-sources.md)，不能用于判定账号拥有情况。\n"
     coverage_doc = GENERATED + "# 培养与数据覆盖审计\n\n统计对象：" + str(len(h)) + "条英雄记录。明确记录包括已知未满级/未满技能；未知不等于未培养。\n\n" + table(["字段","明确","历史","概略","未知"],[[{"stars":"星级","level":"等级","awakening":"觉醒","skills":"技能"}[k],v["current"],v["historical"],v["approximate"],v["unknown"]] for k,v in s["coverage"].items()]) + "\n\n" + table(["关键指标","数量"],[["明确六星",value("stars","6")],["历史六星",value("stars","6*")],["明确满技能",value("skills","满级")],["明确五觉",value("awakening","A5")],["历史五觉",value("awakening","A5*")],["当前专属记录",s["exclusive_current"]],["历史专属记录",s["exclusive_historical"]],["领主记录",s["lord_records"]]]) + "\n\n职业已有分类：" + str(sum(x["role"] != "待核实" for x in h)) + "/" + str(len(h)) + "；阵营已有分类：" + str(sum(x["factions"] != "待核实" for x in h)) + "/" + str(len(h)) + "。分类仍需核验。\n"
     return {"data/heroes.csv":"\ufeff"+buf.getvalue(),"data/summary.json":dump(s),"data/profile-summary.json":dump(ps),

@@ -27,15 +27,15 @@ for h in heroes:
     assert h['rarity'] in ('传说','史诗')
     assert h['stars'] in ('—', *[str(i)+suffix for i in range(1,7) for suffix in ('','*')])
     assert h['awakening'] in ('—', *['A'+str(i)+suffix for i in range(6) for suffix in ('','*')])
-    assert h['skills'] in ('—','满级','未满','基本满')
+    assert h['skills'] in ('—','满级','未满')
 for r in s['faction_rows']:
     lords = '、'.join(h['name'] for h in heroes if h['lord_of']==r[0])
     assert r[2] == (lords or ('—' if r[0]=='待核实' else '未确认'))
 for k,v in s['coverage'].items():
-    expected = {'current':sum(h[k]!='—' and not h[k].endswith('*') and h[k]!='基本满' for h in heroes),
+    expected = {'current':sum(h[k]!='—' and not h[k].endswith('*') for h in heroes),
                 'historical':sum(h[k].endswith('*') for h in heroes),
                 'unknown':sum(h[k]=='—' for h in heroes),
-                'approximate':sum(h[k]=='基本满' for h in heroes)}
+                'approximate':0}
     assert v == expected and sum(v.values()) == len(heroes), k
 assert s['ownership_review']['historical'] == [h['name'] for h in heroes if h['ownership_evidence']=='历史拥有']
 assert s['ownership_review']['possible_duplicate'] == [h['name'] for h in heroes if '疑似重复' in h['ownership_evidence']]

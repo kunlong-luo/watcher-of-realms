@@ -33,10 +33,9 @@
     "A3": 3
   },
   "skills": {
-    "满级": 35,
+    "满级": 37,
     "—": 20,
-    "未满": 19,
-    "基本满": 2
+    "未满": 19
   },
   "role_rows": [
     [
@@ -53,7 +52,7 @@
       12,
       9,
       6,
-      5
+      7
     ],
     [
       "射手",
@@ -177,10 +176,10 @@
       "approximate": 0
     },
     "skills": {
-      "current": 54,
+      "current": 56,
       "historical": 0,
       "unknown": 20,
-      "approximate": 2
+      "approximate": 0
     }
   }
 }

@@ -4,12 +4,12 @@
 
 | 资料 | 链接 | 本次核对内容 |
 | --- | --- | --- |
-| Talin / 塔林 | [查看](https://fastidious.gg/heroes/talin) | 射手；支持地面和高台部署。地面形态拥有控制与防护能力。 |
+| Talin / 塔琳 | [查看](https://fastidious.gg/heroes/talin) | 射手；支持地面和高台部署。地面形态拥有控制与防护能力。 |
 | Laya / 菈雅 | [查看](https://fastidious.gg/heroes/laya) | 医师、领主；治疗及回怒效果存在技能范围限制。全地面关卡不可默认部署。 |
 | Meriel / 梅利尔 | [查看](https://fastidious.gg/heroes/meriel) | 守护者，防御属性相关治疗；A5带来附近友军持续恢复，不能当作高强度主坦或全场治疗。 |
 | Astrael / 阿斯莱特 | [查看](https://fastidious.gg/heroes/astrael) | 具备护盾及易伤辅助；覆盖对象、倍率、持续时间以游戏内技能为准。 |
-| 职业与阵营交叉参考 | [查看](https://worindex.com/) | 核对 Oren、Valara、Guan Yu、Astrael、Talin 等英文英雄分类；不用于判定个人拥有情况。 |
-| 史诗分类参考 | [查看](https://minislop.studio/en/watcher-of-realms/heroes) | 核对 Meriel、Marri 等；中文名称匹配仍需游戏内确认。 |
+| 职业与阵营交叉参考 | [查看](https://worindex.com/) | 核对 奥伦（Oren）、瓦雷亚（Valara）、关羽（Guan Yu）、阿斯莱特（Astrael）、塔琳（Talin） 等英文英雄分类；不用于判定个人拥有情况。 |
+| 史诗分类参考 | [查看](https://minislop.studio/en/watcher-of-realms/heroes) | 核对 梅利尔（Meriel）、马尔丽（Marri） 等；中文名称匹配仍需游戏内确认。 |
 
 ## 证据优先级
 
@@ -27,12 +27,12 @@
 | --- | --- |
 | [Sun Wukong](https://fastidious.gg/heroes/sun-wukong) | 孙悟空：专项机制或装备参考；有专项资料 |
 | [Volka](https://fastidious.gg/heroes/volka) | 沃尔卡：专项机制或装备参考；有专项资料 |
-| [Talin](https://fastidious.gg/heroes/talin) | 塔林：专项机制或装备参考；有专项资料 |
+| [Talin](https://fastidious.gg/heroes/talin) | 塔琳：专项机制或装备参考；有专项资料 |
 | [Astrael](https://fastidious.gg/heroes/astrael) | 阿斯莱特：专项机制或装备参考；部分机制待核验 |
-| [Khamet](https://fastidious.gg/heroes/khamet) | 卡美特：专项机制或装备参考；有专项资料 |
+| [Khamet](https://fastidious.gg/heroes/khamet) | 喀美特：专项机制或装备参考；有专项资料 |
 | [Vierna](https://fastidious.gg/heroes/vierna) | 维尔娜：专项机制或装备参考；有专项资料 |
 | [Ysildra](https://fastidious.gg/heroes/ysildra) | 伊希尔卓拉：专项机制或装备参考；有专项资料 |
-| [Laseer](https://fastidious.gg/heroes/laseer) | 勒西尔（乐希尔）：专项机制或装备参考；有专项资料 |
+| [Laseer](https://fastidious.gg/heroes/laseer) | 勒席尔：专项机制或装备参考；有专项资料 |
 | [Idril](https://fastidious.gg/heroes/idril) | 伊德丽尔：专项机制或装备参考；有专项资料 |
 | [Dolores](https://fastidious.gg/heroes/dolores) | 德洛丽丝：专项机制或装备参考；有专项资料 |
 | [Hollow](https://fastidious.gg/heroes/hollow) | 哈洛：专项机制或装备参考；有专项资料 |
@@ -67,20 +67,20 @@
 
 | 英雄 | 资料 | 用途 |
 | --- | --- | --- |
-| Draelyn | [1](https://fastidious.gg/heroes/draelyn) / [2](https://wardsage.com/en/heroes/draelyn) | 生命倍率治疗、溢出治疗转护盾、范围减伤与保命机制 |
-| Khadgrim | [1](https://fastidious.gg/heroes/khadgrim) / [2](https://wardsage.com/en/heroes/khadgrim) | 自身护盾、自我恢复/复活、相邻友军护盾与减伤 |
-| Constance | [1](https://fastidious.gg/heroes/constance) / [2](https://wardsage.com/en/heroes/constance) | 地面治疗与范围攻击激励 |
-| Elowyn | [1](https://fastidious.gg/heroes/elowyn) / [2](https://wardsage.com/en/heroes/elowyn) | 群体治疗、友方净化、场上友军回怒辅助 |
-| Iovar | [1](https://fastidious.gg/heroes/iovar) / [2](https://watcher-of-realms.fandom.com/wiki/Iovar) | 阵营射程增益、单体爆发及射手协同 |
-| Aracha | [1](https://fastidious.gg/heroes/aracha) / [2](https://watcher-of-realms.fandom.com/wiki/Aracha) | 贯星射程及阵营增益，自身远程战斗 |
-| Ingrid | [1](https://fastidious.gg/heroes/ingrid) / [2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) | 单体/群体模式切换、远距离输出、守望领主与仲裁阵营身份 |
-| Praetus | [1](https://fastidious.gg/heroes/praetus) / [2](https://watcher-of-realms.fandom.com/wiki/Praetus) | 仲裁领主及真伤机制 |
-| Rivenhald | [1](https://fastidious.gg/heroes/rivenhald) / [2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) | 护盾协同、治疗与北境领主机制 |
-| Demi | [1](https://watcher-of-realms.fandom.com/wiki/Demi) / [2](https://worindex.com/) | 范围攻击、减速、禁疗与阵营领主 |
-| Nastya | [1](https://wardsage.com/en/heroes/nastya) / [2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) | 魔法输出、毒机制、秘法领主 |
-| Lucius | [1](https://wardsage.com/en/heroes/lucius) / [2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) | 敌方增益驱散与对空输出 |
-| Silas | [1](https://fastidious.gg/heroes/silas) / [2](https://wardsage.com/en/heroes/silas) | 单体物理输出、无视防御机制；与维尔娜羁绊 |
-| Eirlys | [1](https://fastidious.gg/heroes/eirlys) / [2](https://minislop.studio/en/watcher-of-realms/heroes/eirlys) | 高台医师，治疗、减伤、回怒与保命 |
+| 德蕾琳（Draelyn，中文译名待核） | [1](https://fastidious.gg/heroes/draelyn) / [2](https://wardsage.com/en/heroes/draelyn) | 生命倍率治疗、溢出治疗转护盾、范围减伤与保命机制 |
+| 卡德格里姆（Khadgrim，中文译名待核） | [1](https://fastidious.gg/heroes/khadgrim) / [2](https://wardsage.com/en/heroes/khadgrim) | 自身护盾、自我恢复/复活、相邻友军护盾与减伤 |
+| 康斯坦丝（Constance，中文译名待核） | [1](https://fastidious.gg/heroes/constance) / [2](https://wardsage.com/en/heroes/constance) | 地面治疗与范围攻击激励 |
+| 艾洛温（Elowyn，中文译名待核） | [1](https://fastidious.gg/heroes/elowyn) / [2](https://wardsage.com/en/heroes/elowyn) | 群体治疗、友方净化、场上友军回怒辅助 |
+| 伊奥瓦尔（Iovar，中文译名待核） | [1](https://fastidious.gg/heroes/iovar) / [2](https://watcher-of-realms.fandom.com/wiki/Iovar) | 阵营射程增益、单体爆发及射手协同 |
+| 阿拉查（Aracha，中文译名待核） | [1](https://fastidious.gg/heroes/aracha) / [2](https://watcher-of-realms.fandom.com/wiki/Aracha) | 贯星射程及阵营增益，自身远程战斗 |
+| 英格丽德（Ingrid，中文译名待核） | [1](https://fastidious.gg/heroes/ingrid) / [2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) | 单体/群体模式切换、远距离输出、守望领主与仲裁阵营身份 |
+| 普雷图斯（Praetus，中文译名待核） | [1](https://fastidious.gg/heroes/praetus) / [2](https://watcher-of-realms.fandom.com/wiki/Praetus) | 仲裁领主及真伤机制 |
+| 里文哈尔德（Rivenhald，中文译名待核） | [1](https://fastidious.gg/heroes/rivenhald) / [2](https://minislop.studio/en/watcher-of-realms/heroes/rivenhald) | 护盾协同、治疗与北境领主机制 |
+| 德米（Demi，中文译名待核） | [1](https://watcher-of-realms.fandom.com/wiki/Demi) / [2](https://worindex.com/) | 范围攻击、减速、禁疗与阵营领主 |
+| 娜斯佳（Nastya，中文译名待核） | [1](https://wardsage.com/en/heroes/nastya) / [2](https://minislop.studio/en/watcher-of-realms/heroes/nastya) | 魔法输出、毒机制、秘法领主 |
+| 卢修斯（Lucius，中文译名待核） | [1](https://wardsage.com/en/heroes/lucius) / [2](https://minislop.studio/en/watcher-of-realms/heroes/lucius) | 敌方增益驱散与对空输出 |
+| 塞拉斯（Silas，中文译名待核） | [1](https://fastidious.gg/heroes/silas) / [2](https://wardsage.com/en/heroes/silas) | 单体物理输出、无视防御机制；与维尔娜羁绊 |
+| 艾尔莉丝（Eirlys） | [1](https://fastidious.gg/heroes/eirlys) / [2](https://minislop.studio/en/watcher-of-realms/heroes/eirlys) | 高台医师，治疗、减伤、回怒与保命 |
 
 召唤参考：[社区规则](https://watcher-of-realms.fandom.com/wiki/Banner)、[官方公告渠道](https://www.youtube.com/channel/UCwjjdREI10MFG0_2iosWCKw)。不承诺当前池或旧保底数字仍有效。
 

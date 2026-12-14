@@ -101,3 +101,5 @@
 - [派洛斯 Pyros](https://minislop.studio/en/watcher-of-realms/heroes/pyros)、[中文阵营攻略](https://www.taptap.cn/moment/601034517691502414)：炼狱爆破紫卡法师领主，集火及穿透机制。
 
 - [贯星图鉴](https://minislop.studio/en/watcher-of-realms/factions/star-piercers)、[中文贯星试炼攻略](https://www.taptap.cn/moment/802527652769432238)：新增六名紫卡英雄身份、双阵营和领主；各自英雄页见 hero-features.json。
+
+- [加洛威 Galloway](https://minislop.studio/en/watcher-of-realms/heroes/galloway)、[暮影之刃图鉴](https://minislop.studio/en/watcher-of-realms/factions/grey-blades)、[中文攻略](https://www.taptap.cn/moment/877315316445611204?group_id=724766)：紫卡射手领主，追击机制。用户确认仅持有加洛威。

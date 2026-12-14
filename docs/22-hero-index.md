@@ -26,7 +26,7 @@
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | — | 满级 | +13 | GR3、GD3、ARENA-AA |
 | 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0* | 未满 | +19 | GR3、GD3、ARENA-AA |
 | 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | — | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
-| 卡美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
+| 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | — | 未满 | +10 | GR1、GD1、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | — | 未满 | — | GR1 |
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +13 | GR1、GD1、FACTION、ARENA-AOE |
 | 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、ARENA-AOE |
@@ -57,11 +57,11 @@
 | 梅利尔 | Meriel | 候选映射 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 巴拉隆 | Baron | 候选映射 | 守护者 | 5 | 50 | A5 | 满级 | — | — |
 | 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1 |
-| 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 基本满 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY |
+| 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY |
 | 马尔丽 | Marri | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GD1、ARENA-AOE |
 | 艾 | Ai | 候选映射 | 法师 | 5 | 50 | A5 | 满级 | — | — |
 | 奥西伦 | Osiren | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
-| 法伊琳 | Faelin | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
+| 法伊霖 | Faelin | 候选映射 | 法师 | 5 | 50 | A5 | 基本满 | — | — |
 | 阿特洛克斯 | Atrox | 候选映射 | 战士 | 5 | 50 | A5* | 满级 | — | — |
 | 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | — |
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
@@ -79,5 +79,6 @@
 | 瓦格斯 | Vargus | 高置信候选 | 射手 | 5 | 50 | A4 | 未满 | — | — |
 | 露娜瑞亚 | Luneria | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
 | 伊莱莎 | Eliza | 高置信候选 | 射手 | 5 | 50 | A2 | 未满 | — | GR3、GD3、ARENA-AA |
+| 加洛威 | Galloway | 高置信候选 | 射手 | 5 | 50 | — | — | — | — |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

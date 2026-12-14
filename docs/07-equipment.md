@@ -4,8 +4,8 @@
 
 | 代码 | 原作者定位 | 当前建议 |
 | --- | --- | --- |
-| `ODE2MzU=` | Slate Level 2，装备19–21关 | 当前21关阶段优先试用 |
-| `ODE2Mzk=` | Slate Level 3，装备22–24关 | 突破后再评估，避免过早严格过滤 |
+| `ODE2MzU=` | Slate Level 2，装备副本第19–21关 | 当前21关阶段优先试用 |
+| `ODE2Mzk=` | Slate Level 3，装备副本第22–24关 | 突破后再评估，避免过早严格过滤 |
 
 来源：Slate《Updated Gear Recommendation Settings: What Gear Is Actually Worth Keeping》https://www.youtube.com/watch?v=eck0bji1K0M 。历史会话12月7日曾推荐两码，后因进度20关改荐 Level 2。原18类具体规则未恢复，以下仅为新增保留原则，不等于代码原始配置。
 

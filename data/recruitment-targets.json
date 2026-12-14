@@ -14,7 +14,7 @@
       "role": "守护者",
       "mechanism": "生命倍率治疗、溢出治疗转护盾、范围减伤与保命机制",
       "limitation": "技能范围、触发条件和冷却限制；不能视为永久全局治疗",
-      "when": "神器23仍因输出阵亡失败时优先；先确认名录没有漏录",
+      "when": "神器材料副本第23关仍因输出阵亡失败时优先；先确认名录没有漏录",
       "sources": [
         "https://fastidious.gg/heroes/draelyn",
         "https://wardsage.com/en/heroes/draelyn"
@@ -69,7 +69,7 @@
       ],
       "role": "医师",
       "mechanism": "群体治疗、友方净化、场上友军回怒辅助",
-      "limitation": "通常需要高台部署；不能默认解决神器23无高台限制",
+      "limitation": "通常需要高台部署；不能默认解决神器材料副本第23关无高台限制",
       "when": "常规副本或BOSS确实缺净化/回怒时；先核对艾尔莉丝其他技能",
       "sources": [
         "https://fastidious.gg/heroes/elowyn",
@@ -249,7 +249,7 @@
       "possible_english": "Eirlys",
       "status": "公开资料高置信匹配Eirlys；用户确认持有及练度",
       "mechanism": "单体治疗、愈合祷言、范围致死保护、在场回怒；高台医师",
-      "action": "验证实战覆盖与装备；不用于仅允许地面部署的神器23",
+      "action": "验证实战覆盖与装备；不用于仅允许地面部署的神器材料副本第23关",
       "sources": [
         "https://fastidious.gg/heroes/eirlys",
         "https://minislop.studio/en/watcher-of-realms/heroes/eirlys",

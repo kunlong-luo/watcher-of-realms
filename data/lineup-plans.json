@@ -32,16 +32,16 @@
       "关羽",
       "埃索尔德"
     ],
-    "mechanic": "用户确认仅地面部署、英雄易死；公开数据为115名敌人，其中108名飞行单位，7波。优先解决地面对空、死亡爆炸与毒素压力。",
+    "mechanic": "115敌人（数据库108飞行标签）、7波；死亡爆炸41只、毒素6只，首领限时护盾失败可能回血及不可阻挡；实际机制需游戏验证。",
     "setup": [
-      "开局25费用；哪吒18费、瓦蕾亚17费，先部署一人处理飞行敌人，费用允许后补另一人；不能假设两人开局同时上场。",
-      "孙悟空主打首领，艾吉奥补输出；阿斯莱特靠近需要保护的友军，终结技护盾只覆盖自身与一名相邻低血量友军。",
-      "梅利尔A5靠近最多三名友军提供生命百分比恢复，终结技A1全队回血；错开保护技能。",
-      "哪吒、瓦蕾亚处理密集飞行敌人；沃尔卡用于撤退再部署，塔琳地面形态按实际可用性使用；最多同时部署8人。"
+      "25初始费用，哪吒18费首发，17费瓦蕾亚最早10秒补位；若生存为主改梅利尔先补，按实际路线决定。",
+      "首领50秒刷新；孙悟空主攻，奥伦或沃尔卡易伤对齐限时破盾；不等待护盾自行消失。艾吉奥按空位补伤。",
+      "阿斯莱特仅保护自身与一名最低血量相邻友军；梅利尔A5覆盖三名邻友，A1全队恢复25%；错开保护，塔琳地面形态按实际可用性。",
+      "第6波优先毒素，第7波35只爆炸敌人；控制击杀位置与保护覆盖，必要时局部撤退，维持核心和首领阻挡。"
     ],
     "test": [
-      "漏怪优先解决对空；首个阵亡是输出则检查护盾和治疗覆盖；全部存活但超时才提高伤害。",
-      "首通后同配置复测3次；未改善继续刷第22关。"
+      "区分首领破盾失败、输出死亡、飞行路线漏怪及末波连爆；单次只改一项。",
+      "首通后同配置连续3次复测；未改善继续刷22关。"
     ],
     "gate": "首次通过23关后再以同一配置连续复测3次；三次稳定才记录为建议刷取阵容，未达标继续刷22。",
     "sources": [
@@ -50,7 +50,17 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
       "https://minislop.studio/en/watcher-of-realms/heroes/valara",
       "https://minislop.studio/en/watcher-of-realms/heroes/astrael",
-      "https://minislop.studio/en/watcher-of-realms/heroes/meriel"
+      "https://minislop.studio/en/watcher-of-realms/heroes/meriel",
+      "https://apps.apple.com/cy/app/watcher-of-realms/id1585948508",
+      "https://minislop.studio/en/watcher-of-realms/bosses/the-lord-of-the-grand-necropolis",
+      "https://www.reddit.com/r/WatcherofRealmsGame/comments/1t1vsjm/artifact_raid_23_how_to_kill_boss/",
+      "https://minislop.studio/en/watcher-of-realms/heroes/king-harz",
+      "https://minislop.studio/en/watcher-of-realms/heroes/oren",
+      "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
+      "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore",
+      "https://minislop.studio/en/watcher-of-realms/heroes/volka",
+      "https://minislop.studio/en/watcher-of-realms/heroes/talin",
+      "https://minislop.studio/en/watcher-of-realms/gear"
     ],
     "priority": "P1",
     "recommended": {
@@ -70,8 +80,8 @@
         "沃尔卡",
         "塔琳"
       ],
-      "swap": "漏怪优先保留哪吒、瓦蕾亚并调整射程；生存不足以埃索尔德替换一名非关键输出；关羽用于地面清怪或承伤补位，不默认可对空。",
-      "focus": "用户确认仅地面部署、英雄易死；公开数据为115名敌人，其中108名飞行单位，7波。优先解决地面对空、死亡爆炸与毒素压力。",
+      "swap": "首领破盾不足先对齐奥伦/沃尔卡易伤与孙悟空大招，必要时艾吉奥替换非关键位；生存不足优先阿斯莱特与梅利尔循环，仍不足则埃索尔德替换非关键输出；漏怪先核对对空与地面形态。",
+      "focus": "115敌人（数据库108飞行标签）、7波；死亡爆炸41只、毒素6只，首领限时护盾失败可能回血及不可阻挡；实际机制需游戏验证。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
@@ -83,18 +93,24 @@
       "squad_size": 10,
       "deploy_limit": 8,
       "recommended_power_min": 637500,
-      "recommended_power_max": 900000
+      "recommended_power_max": 900000,
+      "cost_regen_per_second": 1,
+      "core_lives": 3,
+      "stamina": 24,
+      "first_boss_seconds": 50,
+      "last_spawn_seconds": 394
     },
-    "research_as_of": "2026-12-14",
+    "research_as_of": "2026-12-15",
     "stage_version_review": {
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "client_version": "1.6.56.853.1",
       "data_version": "1.6.54.853.1",
       "export_date": "2026-12-13",
       "compatibility": "尚未证实",
       "source": "https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23"
     },
-    "guide_quality": "L2初步完成，版本适配及实战待验证"
+    "guide_quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+    "detailed_guide": "docs/30-artifact-material-raid-stage-23.md"
   },
   {
     "id": "GR1",

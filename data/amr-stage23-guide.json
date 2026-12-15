@@ -1,0 +1,402 @@
+{
+  "id": "AMR23",
+  "researched_at": "2026-12-15",
+  "timezone_note": "沿用仓库北京时间日期",
+  "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "database": "1.6.54.853.1",
+    "export_date": "2026-12-13",
+    "match": "未证实"
+  },
+  "stage": {
+    "enemies": 115,
+    "flying": 108,
+    "waves": 7,
+    "starting_cost": 25,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "recommended_power_min": 637500,
+    "recommended_power_max": 900000,
+    "cost_regen_per_second": 1,
+    "core_lives": 3,
+    "stamina": 24,
+    "first_boss_seconds": 50,
+    "last_spawn_seconds": 394
+  },
+  "members": [
+    "哈尔兹王",
+    "奥伦",
+    "孙悟空",
+    "哪吒",
+    "瓦蕾亚",
+    "艾吉奥",
+    "阿斯莱特",
+    "梅利尔",
+    "沃尔卡",
+    "塔琳"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "哈尔兹王",
+      "faction": "北境王座",
+      "members": [
+        "哈尔兹王",
+        "阿斯莱特"
+      ],
+      "effect": "所属阵营基础属性及周期盾；非北境盾覆盖按实际游戏规则验证。北境人数少，优先测试护盾而非假定全队常驻减伤。"
+    },
+    {
+      "lord": "奥伦",
+      "faction": "至高仲裁者",
+      "members": [
+        "奥伦",
+        "瓦蕾亚",
+        "艾吉奥"
+      ],
+      "effect": "阵营基础属性+15%；神性与裁决、神圣祝福。终结技范围内施加物理、魔法、真实易伤；不是全局增伤，A0不计后续觉醒。"
+    }
+  ],
+  "costs": [
+    {
+      "name": "哈尔兹王",
+      "cost": 19,
+      "air_profile": false,
+      "role": "领主护盾、备用坦克",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
+    },
+    {
+      "name": "奥伦",
+      "cost": 22,
+      "air_profile": false,
+      "role": "领主、范围三类易伤，破盾窗口",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/oren"
+    },
+    {
+      "name": "孙悟空",
+      "cost": 15,
+      "air_profile": false,
+      "role": "首领多段爆发",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong"
+    },
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "air_profile": true,
+      "role": "对空与密集清怪",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha"
+    },
+    {
+      "name": "瓦蕾亚",
+      "cost": 17,
+      "air_profile": true,
+      "role": "对空、机动群攻，0阻挡",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/valara"
+    },
+    {
+      "name": "艾吉奥",
+      "cost": 18,
+      "air_profile": false,
+      "role": "首领破盾补伤、地面机动",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore"
+    },
+    {
+      "name": "阿斯莱特",
+      "cost": 18,
+      "air_profile": false,
+      "role": "单邻友护盾、净化及普攻回血",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/astrael"
+    },
+    {
+      "name": "梅利尔",
+      "cost": 17,
+      "air_profile": false,
+      "role": "3阻挡、相邻恢复、全队急救",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/meriel"
+    },
+    {
+      "name": "沃尔卡",
+      "cost": 20,
+      "air_profile": false,
+      "role": "首领易伤、再部署支持",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/volka"
+    },
+    {
+      "name": "塔琳",
+      "cost": 16,
+      "air_profile": true,
+      "role": "对空候选；地面形态治疗与驱散须实测",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/talin"
+    }
+  ],
+  "opening_air": [
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "瓦蕾亚",
+      "cost": 17,
+      "cumulative": 35,
+      "earliest_seconds": 10
+    },
+    {
+      "name": "梅利尔",
+      "cost": 17,
+      "cumulative": 52,
+      "earliest_seconds": 27
+    },
+    {
+      "name": "孙悟空",
+      "cost": 15,
+      "cumulative": 67,
+      "earliest_seconds": 42
+    },
+    {
+      "name": "阿斯莱特",
+      "cost": 18,
+      "cumulative": 85,
+      "earliest_seconds": 60
+    },
+    {
+      "name": "奥伦",
+      "cost": 22,
+      "cumulative": 107,
+      "earliest_seconds": 82
+    },
+    {
+      "name": "塔琳",
+      "cost": 16,
+      "cumulative": 123,
+      "earliest_seconds": 98
+    },
+    {
+      "name": "沃尔卡",
+      "cost": 20,
+      "cumulative": 143,
+      "earliest_seconds": 118
+    }
+  ],
+  "opening_protection": [
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "梅利尔",
+      "cost": 17,
+      "cumulative": 35,
+      "earliest_seconds": 10
+    },
+    {
+      "name": "孙悟空",
+      "cost": 15,
+      "cumulative": 50,
+      "earliest_seconds": 25
+    },
+    {
+      "name": "阿斯莱特",
+      "cost": 18,
+      "cumulative": 68,
+      "earliest_seconds": 43
+    },
+    {
+      "name": "瓦蕾亚",
+      "cost": 17,
+      "cumulative": 85,
+      "earliest_seconds": 60
+    },
+    {
+      "name": "奥伦",
+      "cost": 22,
+      "cumulative": 107,
+      "earliest_seconds": 82
+    },
+    {
+      "name": "沃尔卡",
+      "cost": 20,
+      "cumulative": 127,
+      "earliest_seconds": 102
+    },
+    {
+      "name": "塔琳",
+      "cost": 16,
+      "cumulative": 143,
+      "earliest_seconds": 118
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "count": 9,
+      "flying": 9,
+      "time": "00:05–00:27",
+      "explosive": 0,
+      "poison": 0,
+      "action": "九只分散路线；哪吒或瓦蕾亚首发，优先保核心；地图标签与实际可攻击性须核对。"
+    },
+    {
+      "wave": 2,
+      "count": 1,
+      "flying": 0,
+      "time": "00:50",
+      "explosive": 0,
+      "poison": 0,
+      "action": "首领刷新；孙悟空与梅利尔准备阻挡和伤害，护盾出现才对齐易伤与爆发。"
+    },
+    {
+      "wave": 3,
+      "count": 10,
+      "flying": 10,
+      "time": "01:20–01:51",
+      "explosive": 0,
+      "poison": 0,
+      "action": "多方向来敌，补齐对空覆盖，保留首领破盾能力。"
+    },
+    {
+      "wave": 4,
+      "count": 18,
+      "flying": 16,
+      "time": "02:30–03:16",
+      "explosive": 4,
+      "poison": 0,
+      "action": "首批死亡爆炸；优先远离脆弱输出清怪，保留阿斯莱特护盾。"
+    },
+    {
+      "wave": 5,
+      "count": 20,
+      "flying": 20,
+      "time": "03:40–04:27",
+      "explosive": 2,
+      "poison": 0,
+      "action": "错开哪吒与瓦蕾亚大招，优先隔离爆炸敌人。"
+    },
+    {
+      "wave": 6,
+      "count": 22,
+      "flying": 18,
+      "time": "04:50–05:48",
+      "explosive": 0,
+      "poison": 6,
+      "action": "毒素敌人优先处理；阿斯莱特净化给实际中毒的低血量邻友，梅利尔维持治疗。"
+    },
+    {
+      "wave": 7,
+      "count": 35,
+      "flying": 35,
+      "time": "06:12–06:34",
+      "explosive": 35,
+      "poison": 0,
+      "action": "最大连爆压力；尽量远距离击杀、分散非必要邻接、分批释放群攻和保护；局部撤退而不丢首领阻挡。"
+    }
+  ],
+  "builds": [
+    {
+      "name": "孙悟空",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "高属性爆发套；Hell's Lament / Soulbound Arcana 比较",
+      "stats": "攻击%、暴伤、有效暴击；保留生命",
+      "artifact": "如意金箍棒 +16",
+      "note": "攻击18,969、生命42,931、暴击108.7%、暴伤380%；先保持原装，破盾不足再比较攻击与专属强化。"
+    },
+    {
+      "name": "哪吒",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / Infernal Roar 比较",
+      "stats": "攻击%、双暴、怒气、生命",
+      "artifact": "火尖枪 +10",
+      "note": "攻击18,440、生命20,358；对空核心，若先死优先生存。未拥有二郎神，不计其羁绊免控回血。"
+    },
+    {
+      "name": "瓦蕾亚",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "高属性群攻套 / Soulbound Arcana",
+      "stats": "攻击%、双暴、有效攻速、怒气",
+      "artifact": "适配战术大师输出神器（库存未知）",
+      "note": "攻击22,662、暴击85.5%、生命32,011；A0不计A3减伤；普攻魔法描述与面板物理标签冲突，实际类型待核。"
+    },
+    {
+      "name": "阿斯莱特",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Guardian / 高攻击怒气散件",
+      "stats": "攻击%、怒气、生命；护盾倍率优先",
+      "artifact": "现有适配护盾/生存神器（库存未知）",
+      "note": "六星A0未满；护盾基础100%攻击、10秒，满技能提升护盾与时长；A5结束回血回怒未解锁。"
+    },
+    {
+      "name": "梅利尔",
+      "two_piece": "Immortal Warrior / Life Force",
+      "three_piece": "Asclepius / Guardian / Unshaken Will 比较",
+      "stats": "生命%、防御%、怒气，兼顾攻击治疗倍率",
+      "artifact": "适配守护者治疗/护盾神器（库存未知）",
+      "note": "五星A5满技能；防御10%转攻击，A1全队25%回血、A5三邻友恢复2%最大生命；可先实测再决定升六星。"
+    },
+    {
+      "name": "沃尔卡",
+      "two_piece": "Immortal Warrior / Warlord",
+      "three_piece": "Guardian / 高怒气生存散件",
+      "stats": "怒气、攻速、生命、防御",
+      "artifact": "适配战士生存神器（库存未知）",
+      "note": "A4满技能；生命23,406、攻速558、怒气46.5%；优先易伤覆盖，不追求个人战力。"
+    },
+    {
+      "name": "塔琳",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "高属性散件 / Guardian（保命测试）",
+      "stats": "生命、有效攻速、怒气；对空形态兼顾双暴",
+      "artifact": "适配射手生存/输出神器（库存未知）",
+      "note": "生命19,676、攻速496、怒气39.5%；地面狂暴形态与对空不能默认同时成立。"
+    },
+    {
+      "name": "奥伦",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / 高怒气散件",
+      "stats": "攻击%、双暴、怒气、生存",
+      "artifact": "适配战士输出神器（库存未知）",
+      "note": "攻击17,933、生命30,364、暴击105.3%；优先让终结技覆盖首领。"
+    },
+    {
+      "name": "艾吉奥",
+      "two_piece": "Warlord / 高属性现有套",
+      "three_piece": "保留现有输出生存组合",
+      "stats": "攻击、双暴、有效攻速、生命",
+      "artifact": "奥迪托雷袖剑 +25",
+      "note": "战力102,586、生命60,773；破盾伤害不足时替换沃尔卡或其他非关键位，评估失去易伤或再部署的成本；不可对空。"
+    },
+    {
+      "name": "哈尔兹王",
+      "two_piece": "Immortal Warrior / Astral Guardian",
+      "three_piece": "Guardian / Tempered Will",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "适配守护者减伤神器（库存未知）",
+      "note": "六星A0未满；优先领主或临时换坦，不盲目补技能。"
+    }
+  ],
+  "boss_mechanic": {
+    "shield": "数据库首领技能库列限时护盾：未击破会按剩余护盾回血且不可阻挡；同关历史玩家报告支持破盾失败后穿过阻挡。技能库混合多个版本，实际免伤及触发条件未验证。",
+    "burst": "先确认首领护盾，奥伦范围易伤或沃尔卡标记后孙悟空大招；不假定同类易伤叠加；艾吉奥按需要补伤。"
+  },
+  "sources": [
+    "https://apps.apple.com/cy/app/watcher-of-realms/id1585948508",
+    "https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23",
+    "https://minislop.studio/en/watcher-of-realms/bosses/the-lord-of-the-grand-necropolis",
+    "https://www.reddit.com/r/WatcherofRealmsGame/comments/1t1vsjm/artifact_raid_23_how_to_kill_boss/",
+    "https://www.youtube.com/watch?v=zjTVtPu-WO8",
+    "https://minislop.studio/en/watcher-of-realms/heroes/king-harz",
+    "https://minislop.studio/en/watcher-of-realms/heroes/oren",
+    "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
+    "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
+    "https://minislop.studio/en/watcher-of-realms/heroes/valara",
+    "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore",
+    "https://minislop.studio/en/watcher-of-realms/heroes/astrael",
+    "https://minislop.studio/en/watcher-of-realms/heroes/meriel",
+    "https://minislop.studio/en/watcher-of-realms/heroes/volka",
+    "https://minislop.studio/en/watcher-of-realms/heroes/talin",
+    "https://minislop.studio/en/watcher-of-realms/gear"
+  ],
+  "limits": "用户确认仅地面部署。数据库108飞行标签及14条空中路线并不等同游戏实际可阻挡/命中规则；塔琳地面形态需确认。首领技能库混合多个变体；未验证实际护盾数值、伤害时刻、精确地图格位及当前版本通关案例。费用仅自然恢复下限；旧视频仅标题及描述，玩家经验为非官方交叉参考。"
+}

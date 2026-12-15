@@ -160,3 +160,7 @@
 ## 2026-12-15 装备副本Ⅱ第22关复核
 
 [发行方公告](https://apps.apple.com/cz/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) · [首领机制](https://minislop.studio/en/watcher-of-realms/bosses/primitive-golem)；非官方数据1.6.54.853.1。完整英雄、套装和历史攻略来源见[装备副本Ⅱ第22关专项攻略](29-gear-raid-2-stage-22.md)，未核实当前版本成功案例。
+
+## 2026-12-15 神器材料副本第23关复核
+
+[发行方公告](https://apps.apple.com/cy/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/the-lord-of-the-grand-necropolis) · [历史玩家破盾经验](https://www.reddit.com/r/WatcherofRealmsGame/comments/1t1vsjm/artifact_raid_23_how_to_kill_boss/)。技能库混合变体；具体波次以数据库为准，正式服适配未证实。完整来源见[神器材料副本第23关专项攻略](30-artifact-material-raid-stage-23.md)。

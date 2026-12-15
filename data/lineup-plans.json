@@ -586,65 +586,120 @@
     "progress": "6关（2026-12-13 用户确认）",
     "status": "候选待实测",
     "lords": [
-      "奥伦",
       "哈尔兹王",
-      "埃索尔德"
+      "菈雅",
+      "埃索尔德",
+      "奥伦"
     ],
     "core": [
-      "孙悟空",
       "奥格拉",
-      "埃索尔德"
+      "哪吒",
+      "范海辛",
+      "艾瑞斯",
+      "喀美特"
     ],
     "support": [
-      "哪吒",
-      "萨拉查",
+      "德洛丽丝",
       "哈洛",
-      "德洛丽丝"
+      "孙悟空"
     ],
     "reserve": [
+      "埃索尔德",
+      "奥伦",
       "艾吉奥",
-      "关羽",
-      "沃尔卡",
-      "阿斯莱特",
-      "梅利尔"
+      "伊薇·弗莱",
+      "弋德莉尔",
+      "艾尔莉丝",
+      "梅利尔",
+      "巴拉隆",
+      "萨拉查"
     ],
-    "mechanic": "旧版公开资料列7–10关有魔法伤害免疫、控制免疫等词条；当前关内确认后以物理输出为起点，不能照搬法师控制流。",
+    "mechanic": "41常规敌人含11飞行、2分身标记；红分身仅受魔法伤害、紫分身仅受物理伤害，错误类型回血；女妖消失时2格爆炸，首领多变体含撤退/阵亡强化及分身60秒爆炸。普通魔免与分裂以关内为准。",
     "setup": [
-      "确认孙悟空、哪吒及其他候选在当前形态的真实伤害类型。",
-      "优先配物理主输出与承伤，核对分裂/死亡触发机制；不靠免疫失效的控制技能。",
-      "哈洛/德洛丽丝是否可部署、是否有效，以地图为准。"
+      "初始50费，奥格拉18+哪吒18首发；2秒后菈雅16费。若首领路线不需要立即承伤，艾瑞斯20+哪吒18首发。",
+      "46秒紫分身、66秒红分身为数据库标记，不当作实际出现时刻；按实际颜色与伤害反馈让物理、魔法各自覆盖，避免错误伤害回血。",
+      "哪吒及范海辛负责普通地面群怪和11只飞行敌人；艾瑞斯、喀美特专责红分身；保持双治疗，优先站场。",
+      "女妖消失2格爆炸，分身未及时击破有爆炸/污染风险；首领可能因阵亡/撤退增强攻击。按实际射程与地块分区，不照搬撤退流。"
     ],
     "test": [
-      "记录伤害免疫提示、分裂后漏怪、BOSS有效伤害、坦克存活。"
+      "检查红紫分身生命变化、普通敌人魔免、女妖爆炸、首领强化与漏怪路线；一次只调整一项。",
+      "首通后同配置复测3次，第8关单独研究。"
     ],
     "gate": "实际确认关卡词条并成功通关7；稳定后逐关调整。",
     "sources": [
       "https://watcher-of-realms.fandom.com/wiki/Gear_Dungeon_II",
-      "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7"
+      "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7",
+      "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+      "https://minislop.studio/en/watcher-of-realms/bosses/frenzied-bloodmistress",
+      "https://www.reddit.com/r/WatcherofRealmsGame/comments/1mzwr6q",
+      "https://www.youtube.com/watch?v=Flo1aP80hcY",
+      "https://minislop.studio/en/watcher-of-realms/heroes/king-harz",
+      "https://minislop.studio/en/watcher-of-realms/heroes/laya",
+      "https://minislop.studio/en/watcher-of-realms/heroes/olague",
+      "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aeris",
+      "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+      "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+      "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
+      "https://minislop.studio/en/watcher-of-realms/gear"
     ],
     "priority": "P1",
     "recommended": {
       "lords": [
-        "奥伦",
-        "埃索尔德"
+        "哈尔兹王",
+        "菈雅"
       ],
       "members": [
-        "奥伦",
-        "埃索尔德",
-        "孙悟空",
+        "哈尔兹王",
+        "菈雅",
         "奥格拉",
         "哪吒",
-        "艾吉奥",
-        "哈洛",
+        "范海辛",
+        "艾瑞斯",
+        "喀美特",
         "德洛丽丝",
-        "沃尔卡",
-        "阿斯莱特"
+        "哈洛",
+        "孙悟空"
       ],
-      "swap": "萨拉查替换一个输出进行对比；若词条限制伤害或部署位置，按机制重组。",
-      "focus": "物理输出首测，先确认实际伤害类型、分裂与承伤机制。",
-      "status": "首测建议，未验证",
+      "swap": "紫分身伤害不足以孙悟空或艾吉奥替换非关键物理位；红分身不足先提高艾瑞斯/喀美特攻击并隔绝物理误伤；对空漏怪试弋德莉尔/伊薇·弗莱；治疗不足试艾尔莉丝，尽量在编队阶段换人而非战中反复撤退。",
+      "focus": "41常规敌人含11飞行、2分身标记；红分身仅受魔法伤害、紫分身仅受物理伤害，错误类型回血；女妖消失时2格爆炸，首领多变体含撤退/阵亡强化及分身60秒爆炸。普通魔免与分裂以关内为准。",
+      "status": "优先首测建议，未验证",
       "limit": "编队名单包含领主，不等于同时部署；以当前游戏编队容量、地图及领主生效规则为准。若超限或不合法，按机制调整。"
-    }
+    },
+    "stage_parameters": {
+      "recommended_power_min": 529362,
+      "recommended_power_max": 705816,
+      "enemy_level": 2000,
+      "enemies": 41,
+      "flying": 11,
+      "waves": 18,
+      "spawn_groups": 16,
+      "replicant_markers": 2,
+      "wave_definition": "16个计数刷新组+2个分身标记，不等于实际连续波次或最终击杀数",
+      "starting_cost": 50,
+      "cost_regen_per_second": 1,
+      "squad_size": 10,
+      "deploy_limit": 8,
+      "core_lives": 3,
+      "ground_routes": 7,
+      "air_routes": 3,
+      "first_boss_seconds": 3,
+      "last_spawn_seconds": 244,
+      "stamina_database": 0
+    },
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-01",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7"
+    },
+    "guide_quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+    "research_as_of": "2026-12-14",
+    "detailed_guide": "docs/32-gear-dungeon-2-stage-7.md"
   },
   {
     "id": "GD3",

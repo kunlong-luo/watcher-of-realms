@@ -378,6 +378,33 @@
       },
       "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7",
       "export_date": "2026-12-01"
+    },
+    {
+      "id": "GD2",
+      "name": "装备地下城Ⅱ第7关",
+      "stage_parameters": {
+        "recommended_power_min": 529362,
+        "recommended_power_max": 705816,
+        "enemy_level": 2000,
+        "enemies": 41,
+        "flying": 11,
+        "waves": 18,
+        "spawn_groups": 16,
+        "replicant_markers": 2,
+        "wave_definition": "16个计数刷新组+2个分身标记，不等于实际连续波次或最终击杀数",
+        "starting_cost": 50,
+        "cost_regen_per_second": 1,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "core_lives": 3,
+        "ground_routes": 7,
+        "air_routes": 3,
+        "first_boss_seconds": 3,
+        "last_spawn_seconds": 244,
+        "stamina_database": 0
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7",
+      "export_date": "2026-12-01"
     }
   ],
   "quality_standard": {
@@ -439,6 +466,12 @@
     "GD1-7": {
       "path": "docs/31-gear-dungeon-1-stage-7.md",
       "data": "data/gd1-stage7-guide.json",
+      "quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+      "researched_at": "2026-12-14"
+    },
+    "GD2-7": {
+      "path": "docs/32-gear-dungeon-2-stage-7.md",
+      "data": "data/gd2-stage7-guide.json",
       "quality": "L2细化；L3/L4部分完成；L5/L6未完成",
       "researched_at": "2026-12-14"
     }

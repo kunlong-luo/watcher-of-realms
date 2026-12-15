@@ -1,0 +1,587 @@
+{
+  "id": "GD2-7",
+  "researched_at": "2026-12-14",
+  "quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "stage_data": "1.6.54.853.1",
+    "stage_export_date": "2026-12-01",
+    "match": "未证实"
+  },
+  "stage": {
+    "recommended_power_min": 529362,
+    "recommended_power_max": 705816,
+    "enemy_level": 2000,
+    "enemies": 41,
+    "flying": 11,
+    "waves": 18,
+    "spawn_groups": 16,
+    "replicant_markers": 2,
+    "wave_definition": "16个计数刷新组+2个分身标记，不等于实际连续波次或最终击杀数",
+    "starting_cost": 50,
+    "cost_regen_per_second": 1,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "core_lives": 3,
+    "ground_routes": 7,
+    "air_routes": 3,
+    "first_boss_seconds": 3,
+    "last_spawn_seconds": 244,
+    "stamina_database": 0
+  },
+  "members": [
+    "哈尔兹王",
+    "菈雅",
+    "奥格拉",
+    "哪吒",
+    "范海辛",
+    "艾瑞斯",
+    "喀美特",
+    "德洛丽丝",
+    "哈洛",
+    "孙悟空"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "哈尔兹王",
+      "faction": "北境王座",
+      "members": [
+        "哈尔兹王",
+        "奥格拉"
+      ],
+      "note": "北境护盾与生存；其他友军盾效果以游戏为准，不预设常驻减伤。"
+    },
+    {
+      "lord": "菈雅",
+      "faction": "守望者小队",
+      "members": [
+        "菈雅",
+        "哪吒",
+        "艾瑞斯",
+        "孙悟空"
+      ],
+      "note": "守望增益与在场范围治疗回怒；非全局治疗。"
+    }
+  ],
+  "costs": [
+    {
+      "name": "哈尔兹王",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "北境领主、备用承伤",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
+    },
+    {
+      "name": "菈雅",
+      "base_cost": 16,
+      "account_cost": 16,
+      "role": "守望领主、群体治疗回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+    },
+    {
+      "name": "奥格拉",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "主坦；终结技停止攻击并减伤",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+    },
+    {
+      "name": "哪吒",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "物理群攻、对空、紫色分身",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha"
+    },
+    {
+      "name": "范海辛",
+      "base_cost": 22,
+      "account_cost": 22,
+      "role": "高台物理群攻、对空",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing"
+    },
+    {
+      "name": "艾瑞斯",
+      "base_cost": 22,
+      "account_cost": 20,
+      "role": "地面魔法输出、红色分身",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+    },
+    {
+      "name": "喀美特",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "高台魔法爆发、红色分身",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/khamet"
+    },
+    {
+      "name": "德洛丽丝",
+      "base_cost": 5,
+      "account_cost": 5,
+      "role": "范围攻击激励",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "name": "哈洛",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "治疗与回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "name": "孙悟空",
+      "base_cost": 15,
+      "account_cost": 15,
+      "role": "备用物理单体，紫色分身补伤",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong"
+    }
+  ],
+  "opening_survival": [
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 36,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "菈雅",
+      "cost": 16,
+      "cumulative": 52,
+      "earliest_seconds": 2
+    },
+    {
+      "name": "艾瑞斯",
+      "cost": 20,
+      "cumulative": 72,
+      "earliest_seconds": 22
+    },
+    {
+      "name": "范海辛",
+      "cost": 22,
+      "cumulative": 94,
+      "earliest_seconds": 44
+    },
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 113,
+      "earliest_seconds": 63
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 118,
+      "earliest_seconds": 68
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 135,
+      "earliest_seconds": 85
+    }
+  ],
+  "opening_magic": [
+    {
+      "name": "艾瑞斯",
+      "cost": 20,
+      "cumulative": 20,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 38,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "菈雅",
+      "cost": 16,
+      "cumulative": 54,
+      "earliest_seconds": 4
+    },
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 73,
+      "earliest_seconds": 23
+    },
+    {
+      "name": "范海辛",
+      "cost": 22,
+      "cumulative": 95,
+      "earliest_seconds": 45
+    },
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 113,
+      "earliest_seconds": 63
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 118,
+      "earliest_seconds": 68
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 135,
+      "earliest_seconds": 85
+    }
+  ],
+  "spawn_groups": [
+    {
+      "wave": 1,
+      "time": 3,
+      "count": 1,
+      "every": 0,
+      "route": 7,
+      "type": "boss",
+      "flying": false
+    },
+    {
+      "wave": 5,
+      "time": 10,
+      "count": 1,
+      "every": 0,
+      "route": 4,
+      "type": "banshee",
+      "flying": false
+    },
+    {
+      "wave": 2,
+      "time": 20,
+      "count": 3,
+      "every": 60,
+      "route": 10,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 3,
+      "time": 22,
+      "count": 3,
+      "every": 60,
+      "route": 6,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 4,
+      "time": 24,
+      "count": 3,
+      "every": 60,
+      "route": 5,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 6,
+      "time": 55,
+      "count": 4,
+      "every": 60,
+      "route": 12,
+      "type": "archer",
+      "flying": true
+    },
+    {
+      "wave": 7,
+      "time": 57,
+      "count": 4,
+      "every": 60,
+      "route": 11,
+      "type": "archer",
+      "flying": true
+    },
+    {
+      "wave": 8,
+      "time": 90,
+      "count": 3,
+      "every": 55,
+      "route": 1,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 9,
+      "time": 90,
+      "count": 3,
+      "every": 55,
+      "route": 1,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 10,
+      "time": 90,
+      "count": 3,
+      "every": 55,
+      "route": 2,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 11,
+      "time": 90,
+      "count": 3,
+      "every": 55,
+      "route": 2,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 12,
+      "time": 100,
+      "count": 3,
+      "every": 55,
+      "route": 3,
+      "type": "archer",
+      "flying": true
+    },
+    {
+      "wave": 13,
+      "time": 200,
+      "count": 2,
+      "every": 40,
+      "route": 10,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 14,
+      "time": 202,
+      "count": 2,
+      "every": 40,
+      "route": 6,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 15,
+      "time": 204,
+      "count": 2,
+      "every": 40,
+      "route": 5,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 16,
+      "time": 220,
+      "count": 1,
+      "every": 0,
+      "route": 4,
+      "type": "banshee",
+      "flying": false
+    }
+  ],
+  "replicant_markers": [
+    {
+      "wave": 18,
+      "time": 46,
+      "route": 4,
+      "type": "Spirit Replicant",
+      "damage_required": "physical",
+      "wrong_damage": "magic"
+    },
+    {
+      "wave": 17,
+      "time": 66,
+      "route": 4,
+      "type": "Flesh Replicant",
+      "damage_required": "magic",
+      "wrong_damage": "physical"
+    }
+  ],
+  "phases": [
+    {
+      "start": 0,
+      "end": 59,
+      "count": 7,
+      "flying": 2,
+      "action": "先阻挡首领路线7，女妖消失爆炸时保护周围；46秒紫色分身标记，55秒起两路对空。"
+    },
+    {
+      "start": 60,
+      "end": 119,
+      "count": 10,
+      "flying": 3,
+      "action": "66秒红色分身标记；魔法与物理分区，不让错误攻击持续回血；90秒地面群怪。"
+    },
+    {
+      "start": 120,
+      "end": 179,
+      "count": 10,
+      "flying": 3,
+      "action": "140–145秒地面密集刷新；两路弓手与路线3对空，保留哪吒/范海辛爆发。"
+    },
+    {
+      "start": 180,
+      "end": 244,
+      "count": 14,
+      "flying": 3,
+      "action": "200–204秒密集地面敌人；220秒第二只女妖；235–244秒最后地面与空中单位，勿提前撤退。"
+    }
+  ],
+  "builds": [
+    {
+      "name": "奥格拉",
+      "two_piece": "Immortal Warrior / Astral Guardian",
+      "three_piece": "Guardian / Tempered Will",
+      "stats": "生命%、防御%、怒气；物理减伤优先",
+      "artifact": "守护者护盾或减伤神器（库存未知）",
+      "note": "A5满技能；终结技停止攻击，可减少误打红色分身，但不假定能阻挡零阻挡成本分身。"
+    },
+    {
+      "name": "哪吒",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / 高属性输出套",
+      "stats": "攻击%、双暴、有效攻速、怒气；适当生命",
+      "artifact": "火尖枪 +10",
+      "note": "攻击18,440，生命20,358；物理群攻且普攻可对空，注意不要给红分身回血。"
+    },
+    {
+      "name": "范海辛",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / Ageless Wrath",
+      "stats": "攻击%、暴伤、暴击、有效攻速",
+      "artifact": "圣血裁决 +13",
+      "note": "攻击14,250、暴伤230%、生命16,949；优先提高物理对空输出，注意爆炸范围。"
+    },
+    {
+      "name": "艾瑞斯",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / 高属性输出套",
+      "stats": "攻击%、双暴、怒气、有效攻速；必要生命",
+      "artifact": "战士魔法输出神器（库存未知）",
+      "note": "A1已解锁，费用20、射程+1；魔法红分身主力，终结技明确允许对空。"
+    },
+    {
+      "name": "喀美特",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Infernal Roar / 高属性输出套",
+      "stats": "攻击%、双暴、有效攻速",
+      "artifact": "法老王之冠 +10",
+      "note": "攻击11,823、暴伤375%；先试攻击替部分暴伤，专责红分身而非普通魔免敌人。"
+    },
+    {
+      "name": "菈雅",
+      "two_piece": "Light's Grace / 高属性辅助散件",
+      "three_piece": "Invigoration / Wings of Grace",
+      "stats": "攻击、治疗效果、怒气、生命",
+      "artifact": "医师回怒/治疗神器（库存未知）",
+      "note": "攻击12,377、治疗230、怒气72%；优先保留；大招只回范围内友军怒气。"
+    },
+    {
+      "name": "哈洛",
+      "two_piece": "Light's Grace / 高属性辅助散件",
+      "three_piece": "Wings of Grace / Invigoration",
+      "stats": "攻击、治疗效果、有效攻速、怒气、生存",
+      "artifact": "医师治疗/回怒神器（库存未知）",
+      "note": "A5满技能，避免死亡或撤退；公开技能页时长显示异常，不录入具体持续时间。"
+    },
+    {
+      "name": "德洛丽丝",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Invigoration",
+      "stats": "攻击%、怒气、生命",
+      "artifact": "医师攻击/回怒神器（库存未知）",
+      "note": "A5满技能；激励覆盖实际红紫分身输出者，不追求双暴。"
+    },
+    {
+      "name": "孙悟空",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Hell's Lament / Soulbound Arcana",
+      "stats": "攻击%、双暴、生命",
+      "artifact": "如意金箍棒 +16",
+      "note": "攻击18,969、生命42,931、暴伤380%；备用物理单体，不默认必须杀首领；不预先强化神器。"
+    },
+    {
+      "name": "哈尔兹王",
+      "two_piece": "Immortal Warrior / Astral Guardian",
+      "three_piece": "Guardian / Tempered Will",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "守护者减伤/护盾神器（库存未知）",
+      "note": "六星A0未满，先留编队；承伤不足可替换为埃索尔德或实际部署。"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "发行方版本公告",
+      "url": "https://apps.apple.com/by/app/watcher-of-realms/id1585948508"
+    },
+    {
+      "kind": "非官方本关刷新与敌人",
+      "url": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7",
+      "version": "1.6.54.853.1",
+      "export_date": "2026-12-01"
+    },
+    {
+      "kind": "非官方首领多变体技能库",
+      "url": "https://minislop.studio/en/watcher-of-realms/bosses/frenzied-bloodmistress"
+    },
+    {
+      "kind": "历史Wiki搜索摘要，原页未能打开",
+      "url": "https://watcher-of-realms.fandom.com/wiki/Gear_Dungeon_II"
+    },
+    {
+      "kind": "历史玩家经验，非最新版本实测",
+      "url": "https://www.reddit.com/r/WatcherofRealmsGame/comments/1mzwr6q"
+    },
+    {
+      "kind": "历史视频标题/描述，未逐帧观看",
+      "url": "https://www.youtube.com/watch?v=Flo1aP80hcY"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/khamet"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong"
+    },
+    {
+      "kind": "非官方套装资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/gear"
+    }
+  ],
+  "limits": "非官方关卡数据和首领技能库；后者包含多变体。分身标记不保证实际出现时刻、数量或仅召唤两次。普通敌人魔免、分裂及控制免疫来自历史搜索摘要；本关女妖明确Death Whisper III，旧Wiki为II，不强行合并。首领是否必须击杀、分身60秒爆炸及污染变体实际触发、格位、伤害阈值未验证。禁止把0体力数据库字段当成当前实际免费挑战。历史玩家颜色说法存在冲突，优先本关敌人条目与游戏内伤害反馈。"
+}

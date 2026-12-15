@@ -168,3 +168,7 @@
 ## 2026-12-14 装备地下城Ⅰ第7关复核
 
 [发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/insatiable-bloodmistress)。本关页面12月1日导出，英雄页面可能12月13日导出，不统一冒充同日。历史Wiki原页未打开，仅检索摘要；视频未观看。完整来源见[装备地下城Ⅰ第7关专项攻略](31-gear-dungeon-1-stage-7.md)。
+
+## 2026-12-14 装备地下城Ⅱ第7关复核
+
+[发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/frenzied-bloodmistress)。本关数据12月1日导出；历史Wiki原页未打开，词条等级有差异，历史颜色说法亦有冲突；采用本关敌人条目及实际伤害反馈。详见[装备地下城Ⅱ第7关专项攻略](32-gear-dungeon-2-stage-7.md)。

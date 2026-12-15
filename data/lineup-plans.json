@@ -311,13 +311,15 @@
       "塔琳",
       "菈雅",
       "劳雷尔",
-      "巴耶克"
+      "巴耶克",
+      "艾尔莉丝"
     ],
     "mechanic": "公开关卡数据：31名敌人均为飞行单位，5波；存在禁疗威胁。分路覆盖、优先处理高威胁飞行敌人。",
     "setup": [
-      "开局优先部署费用允许的对空单位，弋德莉尔覆盖主通道，范海辛、伊薇·弗莱处理高威胁目标。",
-      "按实际路线分配亚琪拉、塔琳、瓦蕾亚；领主计入编队但不要求全部部署。",
-      "德洛丽丝激励对齐爆发；哈洛提供回怒与治疗，禁疗期间优先清除威胁而非堆治疗。"
+      "15初始费用，弋德莉尔11费首发；若首波即时爆发不足，伊薇·弗莱12费先发。范海辛、亚琪拉22费，不作为默认首发。",
+      "按费用与实战生存二选一：输出优先先范海辛，治疗优先先哈洛；领主增益只按所属阵营核对。",
+      "02:50禁疗敌人、02:55–02:59十只范围魔法敌人；保留德洛丽丝激励、群攻与弋德莉尔全图补漏。",
+      "准确站位与朝向须按地图可部署格和射程预览，不编造坐标。"
     ],
     "test": [
       "漏怪先调整射程与站位；禁疗导致死亡先处理施加者。",
@@ -327,7 +329,21 @@
     "sources": [
       "https://watcher-of-realms.fandom.com/wiki/Gear_Raid_III",
       "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22",
-      "https://minislop.studio/en/watcher-of-realms/heroes/valara"
+      "https://minislop.studio/en/watcher-of-realms/heroes/valara",
+      "https://minislop.studio/en/watcher-of-realms/heroes/idril",
+      "https://minislop.studio/en/watcher-of-realms/heroes/evie-frye",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
+      "https://minislop.studio/en/watcher-of-realms/heroes/akira",
+      "https://minislop.studio/en/watcher-of-realms/heroes/talin",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+      "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+      "https://minislop.studio/en/watcher-of-realms/heroes/luneria",
+      "https://minislop.studio/en/watcher-of-realms/heroes/laya",
+      "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+      "https://minislop.studio/en/watcher-of-realms/gear",
+      "https://fastidious.gg/heroes/idril",
+      "https://www.allclash.com/best-build-for-tauriel-in-watcher-of-realms-gear-artifact/",
+      "https://www.youtube.com/watch?v=bdjk4IgrI30"
     ],
     "priority": "P0",
     "recommended": {
@@ -347,12 +363,12 @@
         "哈洛",
         "瓦蕾亚"
       ],
-      "swap": "巴耶克暂替补（暴击率53%）；优先调整漏怪路线的覆盖，必要时换伊莱莎试领主或换回巴耶克。",
-      "focus": "公开关卡数据：31名敌人均为飞行单位，5波；存在禁疗威胁。分路覆盖、优先处理高威胁飞行敌人。",
+      "swap": "首波漏怪切换伊薇·弗莱/弋德莉尔首发或调整射程；禁疗致死优先处理施加者；治疗不足先哈洛或以艾尔莉丝替换非关键辅助；巴耶克暂替补。",
+      "focus": "31名全飞行；15初始费用，弋德莉尔11费/伊薇·弗莱12费开局；02:50–02:59密集波次重点保留激励与群攻。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
-    "research_as_of": "2026-12-14",
+    "research_as_of": "2026-12-15",
     "stage_parameters": {
       "enemies": 31,
       "flying": 31,
@@ -361,17 +377,23 @@
       "squad_size": 10,
       "deploy_limit": 8,
       "recommended_power_min": 675000,
-      "recommended_power_max": 900000
+      "recommended_power_max": 900000,
+      "cost_regen_per_second": 0.8,
+      "core_lives": 3,
+      "stamina": 22,
+      "first_boss_seconds": 45,
+      "last_spawn_seconds": 201
     },
     "stage_version_review": {
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "client_version": "1.6.56.853.1",
       "data_version": "1.6.54.853.1",
       "export_date": "2026-12-13",
       "compatibility": "尚未证实",
       "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22"
     },
-    "guide_quality": "L2初步完成，版本适配及实战待验证"
+    "guide_quality": "L2完成度提高；L3/L4部分完成，L5/L6未完成",
+    "detailed_guide": "docs/27-gear-raid-3-stage-22.md"
   },
   {
     "id": "GD1",

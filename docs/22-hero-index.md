@@ -45,7 +45,7 @@
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | A1 | 未满 | — | GB-DAILY、FACTION、ARENA-ST |
 | 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | FACTION |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
-| 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | GR2、FACTION |
+| 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | GR2、GR3、FACTION |
 | 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
 | 亚洛特 | Knight Arlott | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | FACTION |
 | 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | +13 | — |

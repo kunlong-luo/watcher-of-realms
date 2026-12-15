@@ -268,7 +268,8 @@
     "database_export_date": "2026-12-13",
     "database_official": false,
     "compatibility": "尚未证实",
-    "notes": "官方公告确认多名英雄调整，但未逐关披露机制是否改变；版本差异不等于关卡一定改变。未证实的先行服内容不得当作正式服已开放。"
+    "notes": "官方公告确认多名英雄调整，但未逐关披露机制是否改变；版本差异不等于关卡一定改变。未证实的先行服内容不得当作正式服已开放。",
+    "last_rechecked_at": "2026-12-15"
   },
   "stage_references": [
     {
@@ -312,7 +313,12 @@
         "squad_size": 10,
         "deploy_limit": 8,
         "recommended_power_min": 675000,
-        "recommended_power_max": 900000
+        "recommended_power_max": 900000,
+        "cost_regen_per_second": 0.8,
+        "core_lives": 3,
+        "stamina": 22,
+        "first_boss_seconds": 45,
+        "last_spawn_seconds": 201
       },
       "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22"
     },
@@ -362,5 +368,13 @@
     "current": "L2初步完成；最新正式服适配未证实",
     "target_before_test": "L5（资料允许时）；不足则明确标为首测建议",
     "verified_requires": "L6实际通关复测，不承诺100%通关"
+  },
+  "specialist_guides": {
+    "GR3-22": {
+      "path": "docs/27-gear-raid-3-stage-22.md",
+      "data": "data/gr3-stage22-guide.json",
+      "quality": "L2完成度提高；L3/L4部分完成，L5/L6未完成",
+      "researched_at": "2026-12-15"
+    }
   }
 }

@@ -1,0 +1,327 @@
+{
+  "id": "GR3-22",
+  "researched_at": "2026-12-15",
+  "quality": "L2完成度提高；L3/L4部分完成，L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "database": "1.6.54.853.1",
+    "export_date": "2026-12-13",
+    "match": "未证实"
+  },
+  "stage": {
+    "enemies": 31,
+    "flying": 31,
+    "waves": 5,
+    "starting_cost": 15,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "recommended_power_min": 675000,
+    "recommended_power_max": 900000,
+    "cost_regen_per_second": 0.8,
+    "core_lives": 3,
+    "stamina": 22,
+    "first_boss_seconds": 45,
+    "last_spawn_seconds": 201
+  },
+  "members": [
+    "露娜瑞亚",
+    "菈雅",
+    "范海辛",
+    "伊薇·弗莱",
+    "弋德莉尔",
+    "亚琪拉",
+    "塔琳",
+    "德洛丽丝",
+    "哈洛",
+    "瓦蕾亚"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "露娜瑞亚",
+      "faction": "贯星之箭",
+      "members": [
+        "露娜瑞亚",
+        "范海辛",
+        "伊薇·弗莱",
+        "弋德莉尔",
+        "亚琪拉",
+        "塔琳"
+      ],
+      "effect": "基础属性+10%；普攻射程扩大"
+    },
+    {
+      "lord": "菈雅",
+      "faction": "守望者小队",
+      "members": [
+        "菈雅",
+        "弋德莉尔",
+        "塔琳"
+      ],
+      "effect": "基础属性+15%；周期性伤害与治疗增益；受治疗时伤害增益"
+    }
+  ],
+  "costs": [
+    {
+      "name": "弋德莉尔",
+      "cost": 11,
+      "role": "首发、全图补漏",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/idril"
+    },
+    {
+      "name": "伊薇·弗莱",
+      "cost": 12,
+      "role": "低费爆发、可撤退刷新",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/evie-frye"
+    },
+    {
+      "name": "范海辛",
+      "cost": 22,
+      "role": "中后段多目标输出",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing"
+    },
+    {
+      "name": "亚琪拉",
+      "cost": 22,
+      "role": "密集波次群攻",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/akira"
+    },
+    {
+      "name": "塔琳",
+      "cost": 16,
+      "role": "灵活地形、补漏",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/talin"
+    },
+    {
+      "name": "瓦蕾亚",
+      "cost": 17,
+      "role": "群攻及位置机动",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/valara"
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "role": "攻击激励",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "role": "治疗与回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "name": "露娜瑞亚",
+      "cost": 11,
+      "role": "贯星领主、备用对空",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/luneria"
+    },
+    {
+      "name": "菈雅",
+      "cost": 16,
+      "role": "守望领主、治疗与回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+    }
+  ],
+  "opening": [
+    {
+      "name": "弋德莉尔",
+      "cost": 11,
+      "cumulative": 11,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "伊薇·弗莱",
+      "cost": 12,
+      "cumulative": 23,
+      "earliest_seconds": 10
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 28,
+      "earliest_seconds": 16.25
+    },
+    {
+      "name": "范海辛",
+      "cost": 22,
+      "cumulative": 50,
+      "earliest_seconds": 43.75
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 67,
+      "earliest_seconds": 65
+    }
+  ],
+  "healer_first": [
+    {
+      "name": "弋德莉尔",
+      "cost": 11,
+      "cumulative": 11,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "伊薇·弗莱",
+      "cost": 12,
+      "cumulative": 23,
+      "earliest_seconds": 10
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 28,
+      "earliest_seconds": 16.25
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 45,
+      "earliest_seconds": 37.5
+    },
+    {
+      "name": "范海辛",
+      "cost": 22,
+      "cumulative": 67,
+      "earliest_seconds": 65
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "spawn": "00:00",
+      "count": 4,
+      "threat": "2个多段魔法攻击敌人、2个单体魔法攻击敌人",
+      "action": "弋德莉尔或伊薇·弗莱首发，优先覆盖最先经过核心的路线；另一名费用够后加入"
+    },
+    {
+      "wave": 2,
+      "spawn": "00:30–00:45",
+      "count": 2,
+      "threat": "禁疗敌人、飞行首领",
+      "action": "优先禁疗敌人；范海辛费用够且队伍安全后部署，不能为赶首领盲目省治疗"
+    },
+    {
+      "wave": 3,
+      "spawn": "01:15–01:25",
+      "count": 6,
+      "threat": "5个单体敌人、1个禁疗敌人",
+      "action": "补足不同方向的射程，保留弋德莉尔全图大招处理漏怪"
+    },
+    {
+      "wave": 4,
+      "spawn": "01:55–02:59",
+      "count": 15,
+      "threat": "02:50禁疗，02:55–02:59密集10只范围魔法敌人；另有4只早段敌人",
+      "action": "02:50前准备激励、回怒与群攻；优先禁疗，再处理密集敌群。避免所有大招同时提前耗尽"
+    },
+    {
+      "wave": 5,
+      "spawn": "03:15–03:21",
+      "count": 4,
+      "threat": "3个范围魔法敌人、1个多段魔法敌人",
+      "action": "保留至少一组清场或弋德莉尔补漏；先确认核心安全再撤退"
+    }
+  ],
+  "builds": [
+    {
+      "name": "弋德莉尔",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Infernal Roar；Ageless Wrath备选",
+      "stats": "攻击%、双暴、有效攻速；怒气不足再调",
+      "artifact": "Idril's Gaze / Spirit Siphon（库存未知）",
+      "note": "六星A5满技能；最优普攻射手套优先给她；大招击杀延长"
+    },
+    {
+      "name": "伊薇·弗莱",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Infernal Roar / Cataclysm",
+      "stats": "攻击%优先；暴击率接近100%；保持暴伤及攻速",
+      "artifact": "M1877雷神 +13（已记录）",
+      "note": "攻击11,275、暴伤314%；A0没有A1额外持续及攻速联动，部署触发爆发"
+    },
+    {
+      "name": "范海辛",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / Ageless Wrath",
+      "stats": "攻击%、暴伤、暴击率、有效攻速",
+      "artifact": "圣血裁决 +13（已记录）",
+      "note": "攻击14,250、暴伤230%、生命16,949；在保证存活时优化攻击与暴伤"
+    },
+    {
+      "name": "亚琪拉",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "高属性输出套；先比较 Soulbound Arcana",
+      "stats": "攻击%、双暴、有效攻速；按冰冻实效选",
+      "artifact": "机核 +19（已记录）",
+      "note": "六星A0未满技能；对冰冻或冬咬目标额外伤害，不能假定本关全部可冻"
+    },
+    {
+      "name": "塔琳",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "攻击输出套 / 高属性散件",
+      "stats": "攻击、双暴、有效攻速、怒气；必要时生命",
+      "artifact": "现有适配射手神器（库存未知）",
+      "note": "魔法对空，攻击13,443；地面或高台皆可，不需抢稀缺高台"
+    },
+    {
+      "name": "瓦蕾亚",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "高属性群攻套",
+      "stats": "攻击%、双暴、有效攻速、怒气",
+      "artifact": "现有适配战术大师神器（库存未知）",
+      "note": "攻击22,662、暴击85.5%；优先测试补暴，保留移动与群攻能力"
+    },
+    {
+      "name": "德洛丽丝",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Invigoration 或高攻击散件",
+      "stats": "攻击% > 怒气与生命；不追求双暴",
+      "artifact": "攻击或回怒辅助神器（库存未知）",
+      "note": "A5满技能；激励覆盖范围内的输出，不能当全局增攻"
+    },
+    {
+      "name": "哈洛",
+      "two_piece": "高属性辅助两件套",
+      "three_piece": "Invigoration / 治疗辅助套",
+      "stats": "攻击、治疗效果、怒气、有效攻速、生存",
+      "artifact": "治疗或回怒神器（库存未知）",
+      "note": "A5满技能；持续循环，避免禁疗时浪费治疗"
+    },
+    {
+      "name": "菈雅",
+      "two_piece": "高属性辅助两件套",
+      "three_piece": "Invigoration / 治疗辅助套",
+      "stats": "维持72%怒气恢复、230治疗效果；兼顾攻击和生命",
+      "artifact": "治疗/回怒神器（库存未知）",
+      "note": "按范围治疗和回怒，不默认全队；可视站位替换哈洛或补第二治疗"
+    },
+    {
+      "name": "露娜瑞亚",
+      "two_piece": "剩余可用两件套",
+      "three_piece": "剩余输出或生存套",
+      "stats": "优先保证必要时可部署，不抢主力装备",
+      "artifact": "剩余适配射手神器（库存未知）",
+      "note": "五星A2未满技能；先利用射程领主，不为仅领主席位盲目升星"
+    }
+  ],
+  "sources": [
+    "https://minislop.studio/en/watcher-of-realms/heroes/idril",
+    "https://minislop.studio/en/watcher-of-realms/heroes/evie-frye",
+    "https://minislop.studio/en/watcher-of-realms/heroes/dr-van-helsing",
+    "https://minislop.studio/en/watcher-of-realms/heroes/akira",
+    "https://minislop.studio/en/watcher-of-realms/heroes/talin",
+    "https://minislop.studio/en/watcher-of-realms/heroes/valara",
+    "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+    "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+    "https://minislop.studio/en/watcher-of-realms/heroes/luneria",
+    "https://minislop.studio/en/watcher-of-realms/heroes/laya",
+    "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-3/stage-22",
+    "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+    "https://minislop.studio/en/watcher-of-realms/gear",
+    "https://fastidious.gg/heroes/idril",
+    "https://www.allclash.com/best-build-for-tauriel-in-watcher-of-realms-gear-artifact/",
+    "https://www.youtube.com/watch?v=bdjk4IgrI30"
+  ],
+  "limits": "费用为未考虑减费、击杀、退费及特殊机制的理想自然恢复下限，不是敌人到达或必需部署时刻。领主重叠不直接相加。精确格子、首领路径到达时间、实际伤害倍率与敌方生命防御尚未验证。旧版视频仅为参考，未逐帧验证；不算最新版本成功案例。"
+}

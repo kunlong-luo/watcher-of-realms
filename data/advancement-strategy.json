@@ -305,7 +305,13 @@
         "squad_size": 10,
         "deploy_limit": 8,
         "recommended_power_min": 675000,
-        "recommended_power_max": 900000
+        "recommended_power_max": 900000,
+        "cost_regen_per_second": 1,
+        "core_lives": 3,
+        "stamina": 22,
+        "ground_routes": 5,
+        "first_boss_seconds": 40,
+        "last_spawn_seconds": 213
       },
       "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22"
     },
@@ -386,6 +392,12 @@
     "GR1-22": {
       "path": "docs/28-gear-raid-1-stage-22.md",
       "data": "data/gr1-stage22-guide.json",
+      "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+      "researched_at": "2026-12-15"
+    },
+    "GR2-22": {
+      "path": "docs/29-gear-raid-2-stage-22.md",
+      "data": "data/gr2-stage22-guide.json",
       "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
       "researched_at": "2026-12-15"
     }

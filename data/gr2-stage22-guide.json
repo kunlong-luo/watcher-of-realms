@@ -1,0 +1,386 @@
+{
+  "id": "GR2-22",
+  "researched_at": "2026-12-15",
+  "timezone_note": "沿用仓库北京时间日期",
+  "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "database": "1.6.54.853.1",
+    "export_date": "2026-12-13",
+    "match": "未证实",
+    "official_source": "https://apps.apple.com/cz/app/watcher-of-realms/id1585948508"
+  },
+  "stage": {
+    "enemies": 43,
+    "flying": 0,
+    "waves": 5,
+    "starting_cost": 35,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "recommended_power_min": 675000,
+    "recommended_power_max": 900000,
+    "cost_regen_per_second": 1,
+    "core_lives": 3,
+    "stamina": 22,
+    "ground_routes": 5,
+    "first_boss_seconds": 40,
+    "last_spawn_seconds": 213
+  },
+  "members": [
+    "哈尔兹王",
+    "菈雅",
+    "奥格拉",
+    "埃索尔德",
+    "孙悟空",
+    "哪吒",
+    "沃尔卡",
+    "艾尔莉丝",
+    "哈洛",
+    "劳雷尔"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "哈尔兹王",
+      "faction": "北境王座",
+      "members": [
+        "哈尔兹王",
+        "奥格拉",
+        "埃索尔德",
+        "艾尔莉丝"
+      ],
+      "effect": "北境基础属性+15%；周期护盾北境30%最大生命、其他友军15%；北境有盾时防御+20%。周期受阵营人数影响。"
+    },
+    {
+      "lord": "菈雅",
+      "faction": "守望者小队",
+      "members": [
+        "菈雅",
+        "孙悟空",
+        "哪吒",
+        "艾尔莉丝"
+      ],
+      "effect": "守望基础属性+15%；周期伤害及治疗加成50%，受治疗后伤害+25%持续10秒。重叠英雄不直接相加；以游戏实际显示为准。"
+    }
+  ],
+  "costs": [
+    {
+      "name": "哈尔兹王",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "北境领主，备用坦克",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/king-harz"
+    },
+    {
+      "name": "菈雅",
+      "base_cost": 16,
+      "account_cost": 16,
+      "role": "守望领主，范围治疗、回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+    },
+    {
+      "name": "奥格拉",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "主坦，A5相邻物理减伤",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+    },
+    {
+      "name": "埃索尔德",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "副坦，范围双减伤与护盾",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/isolde"
+    },
+    {
+      "name": "孙悟空",
+      "base_cost": 15,
+      "account_cost": 15,
+      "role": "单体首领爆发、开局分路",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong"
+    },
+    {
+      "name": "哪吒",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "宽范围地面清怪",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha"
+    },
+    {
+      "name": "沃尔卡",
+      "base_cost": 20,
+      "account_cost": 20,
+      "role": "A1再部署缩短，备用输出",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/volka"
+    },
+    {
+      "name": "艾尔莉丝",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "单体治疗、单次致死保护、在场回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/eirlys"
+    },
+    {
+      "name": "哈洛",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "治疗与回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "name": "劳雷尔",
+      "base_cost": 13,
+      "account_cost": 12,
+      "role": "A3减费；晋升5确认后撤退回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laurel"
+    }
+  ],
+  "opening_two_lanes": [
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "孙悟空",
+      "cost": 15,
+      "cumulative": 33,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "艾尔莉丝",
+      "cost": 18,
+      "cumulative": 51,
+      "earliest_seconds": 16
+    },
+    {
+      "name": "埃索尔德",
+      "cost": 18,
+      "cumulative": 69,
+      "earliest_seconds": 34
+    },
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 87,
+      "earliest_seconds": 52
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 104,
+      "earliest_seconds": 69
+    },
+    {
+      "name": "菈雅",
+      "cost": 16,
+      "cumulative": 120,
+      "earliest_seconds": 85
+    }
+  ],
+  "opening_healer": [
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "菈雅",
+      "cost": 16,
+      "cumulative": 34,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "孙悟空",
+      "cost": 15,
+      "cumulative": 49,
+      "earliest_seconds": 14
+    },
+    {
+      "name": "埃索尔德",
+      "cost": 18,
+      "cumulative": 67,
+      "earliest_seconds": 32
+    },
+    {
+      "name": "艾尔莉丝",
+      "cost": 18,
+      "cumulative": 85,
+      "earliest_seconds": 50
+    },
+    {
+      "name": "哪吒",
+      "cost": 18,
+      "cumulative": 103,
+      "earliest_seconds": 68
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 120,
+      "earliest_seconds": 85
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "count": 4,
+      "time": "00:06–00:20",
+      "types": {
+        "smasher": 4
+      },
+      "action": "两条入口22、42各两只；低费输出与坦克先覆盖两路，治疗按实际受伤提前。"
+    },
+    {
+      "wave": 2,
+      "count": 1,
+      "time": "00:40",
+      "types": {
+        "boss": 1
+      },
+      "action": "首领刷新不等于沙暴/地震释放；确认承伤位与护盾，巨石护盾结束后爆发。"
+    },
+    {
+      "wave": 3,
+      "count": 10,
+      "time": "00:45–01:28",
+      "types": {
+        "golden": 2,
+        "smasher": 8
+      },
+      "action": "四条小怪路线开始施压，保留双坦与哪吒宽范围清怪；不要只打首领。"
+    },
+    {
+      "wave": 4,
+      "count": 12,
+      "time": "01:40–02:20",
+      "types": {
+        "golden": 4,
+        "smasher": 6,
+        "giant": 2
+      },
+      "action": "02:20出现首批远程巨型魔像，避免高台与坦克相邻受溅射；错开减伤。"
+    },
+    {
+      "wave": 5,
+      "count": 16,
+      "time": "02:40–03:33",
+      "types": {
+        "golden": 4,
+        "smasher": 4,
+        "giant": 8
+      },
+      "action": "03:00起巨型魔像密集刷新，03:13–03:23为高压段；保留清怪、治疗和减伤至末批结束。"
+    }
+  ],
+  "builds": [
+    {
+      "name": "奥格拉",
+      "two_piece": "Astral Guardian / Immortal Warrior",
+      "three_piece": "Tempered Will / Guardian",
+      "stats": "生命%、防御%、怒气；优先物理减伤",
+      "artifact": "适配守护者减伤/护盾神器（库存未知）",
+      "note": "A5满技能；终结技提供相邻物理减伤，护盾按自身最大生命。"
+    },
+    {
+      "name": "埃索尔德",
+      "two_piece": "Astral Guardian / Immortal Warrior",
+      "three_piece": "Tempered Will / Guardian",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "适配守护者护盾/减伤神器（库存未知）",
+      "note": "A2满技能；护盾与范围减伤交替，A3及以上效果不计。"
+    },
+    {
+      "name": "哈尔兹王",
+      "two_piece": "Astral Guardian / Immortal Warrior",
+      "three_piece": "Guardian / Tempered Will",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "适配守护者生存神器（库存未知）",
+      "note": "A0未满；优先领主席位，必要时替补承伤。"
+    },
+    {
+      "name": "艾尔莉丝",
+      "two_piece": "Light's Grace / Warlord",
+      "three_piece": "Wings of Grace / Guardian",
+      "stats": "攻击%、治疗效果、怒气、生存",
+      "artifact": "医师治疗/生存神器（库存未知）",
+      "note": "攻击20,662、生命22,821、治疗123、怒气60.5%；先保留，单次致死保护非全队无敌。"
+    },
+    {
+      "name": "菈雅",
+      "two_piece": "Light's Grace / Warlord",
+      "three_piece": "Wings of Grace / Invigoration",
+      "stats": "攻击%、治疗效果、怒气、生存",
+      "artifact": "医师治疗/回怒神器（库存未知）",
+      "note": "治疗230、怒气72%、生命26,359，先保留现有装备。"
+    },
+    {
+      "name": "哈洛",
+      "two_piece": "Light's Grace / Warlord",
+      "three_piece": "Wings of Grace / Invigoration",
+      "stats": "攻击%、治疗效果、攻速、怒气、生存",
+      "artifact": "医师回怒/治疗神器（库存未知）",
+      "note": "A5满技能，循环优先。"
+    },
+    {
+      "name": "孙悟空",
+      "two_piece": "Warlord / Wicked Vengeance",
+      "three_piece": "Hell's Lament / Soulbound Arcana",
+      "stats": "攻击%、有效暴击、暴伤；保留生命",
+      "artifact": "如意金箍棒 +16",
+      "note": "攻击18,969、生命42,931、暴击108.7%、暴伤380%；先不大换装，比较护盾结束后的爆发。"
+    },
+    {
+      "name": "哪吒",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / Hell's Lament",
+      "stats": "攻击%、双暴、怒气；生存不足补生命",
+      "artifact": "火尖枪 +10",
+      "note": "攻击18,440、生命20,358；大招结束有范围伤害，留意持续时间与生存。"
+    },
+    {
+      "name": "沃尔卡",
+      "two_piece": "Immortal Warrior / Warlord",
+      "three_piece": "Guardian / Infernal Roar",
+      "stats": "轮换时生命、防御、怒气优先；输出位另配双暴",
+      "artifact": "战士生存神器（库存未知）",
+      "note": "A4满技能；生命23,406、攻速558、怒气46.5%；若仅编队提供A1效果无需换装。"
+    },
+    {
+      "name": "劳雷尔",
+      "two_piece": "Life Force / Wrathful Onslaught",
+      "three_piece": "Guardian / Morale",
+      "stats": "生命、怒气；不抢输出装备",
+      "artifact": "可用法师辅助神器（库存未知）",
+      "note": "A5；晋升5未确认，不依赖未解锁的撤退回怒。"
+    }
+  ],
+  "rotation": {
+    "volka_A1_redeploy_reduction_pct": 25,
+    "base_redeploy_seconds": 60,
+    "reference_redeploy_seconds": 45,
+    "condition": "以游戏实际显示为准；未计其他效果，不假定死亡与主动撤退相同。先验证沃尔卡留编队是否生效；优先局部撤退而不是全队撤退。"
+  },
+  "sources": [
+    "https://apps.apple.com/cz/app/watcher-of-realms/id1585948508",
+    "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22",
+    "https://minislop.studio/en/watcher-of-realms/bosses/primitive-golem",
+    "https://minislop.studio/en/watcher-of-realms/heroes/king-harz",
+    "https://minislop.studio/en/watcher-of-realms/heroes/laya",
+    "https://minislop.studio/en/watcher-of-realms/heroes/olague",
+    "https://minislop.studio/en/watcher-of-realms/heroes/isolde",
+    "https://minislop.studio/en/watcher-of-realms/heroes/sun-wukong",
+    "https://minislop.studio/en/watcher-of-realms/heroes/ne-zha",
+    "https://minislop.studio/en/watcher-of-realms/heroes/volka",
+    "https://minislop.studio/en/watcher-of-realms/heroes/eirlys",
+    "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+    "https://minislop.studio/en/watcher-of-realms/heroes/laurel",
+    "https://minislop.studio/en/watcher-of-realms/gear",
+    "https://watcher-of-realms.fandom.com/wiki/Gear_Raid_II",
+    "https://danheilman.com/content-guides/",
+    "https://www.youtube.com/watch?v=41s49TjhnmI",
+    "https://watcherofrealms.mproject.skystone.games/worcommunity/raids/raidguide?activityId=112642&agent=zgame&appId=112523&clientparam=origin%3Dpromo&raid=2648843"
+  ],
+  "limits": "无当前正式服完整通关案例、真实格位、首领施法秒数、敌方伤害系数及实际装备库存。公开视频仅标题检索，不代表本账号通关。"
+}

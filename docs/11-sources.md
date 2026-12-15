@@ -156,3 +156,7 @@
 ## 2026-12-15 装备副本Ⅰ第22关复核
 
 [发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508)、[关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22)、[首领机制](https://minislop.studio/en/watcher-of-realms/bosses/lord-kukulkan)及英雄技能页；数据版本差异未解决。劳雷尔晋升5回怒交叉核对旧攻略；成功视频仅检索标题/描述。完整来源见[装备副本Ⅰ第22关专项攻略](28-gear-raid-1-stage-22.md)。
+
+## 2026-12-15 装备副本Ⅱ第22关复核
+
+[发行方公告](https://apps.apple.com/cz/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-2/stage-22) · [首领机制](https://minislop.studio/en/watcher-of-realms/bosses/primitive-golem)；非官方数据1.6.54.853.1。完整英雄、套装和历史攻略来源见[装备副本Ⅱ第22关专项攻略](29-gear-raid-2-stage-22.md)，未核实当前版本成功案例。

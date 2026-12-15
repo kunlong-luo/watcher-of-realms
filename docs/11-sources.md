@@ -172,3 +172,7 @@
 ## 2026-12-14 装备地下城Ⅱ第7关复核
 
 [发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-5/stage-7) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/frenzied-bloodmistress)。本关数据12月1日导出；历史Wiki原页未打开，词条等级有差异，历史颜色说法亦有冲突；采用本关敌人条目及实际伤害反馈。详见[装备地下城Ⅱ第7关专项攻略](32-gear-dungeon-2-stage-7.md)。
+
+## 2026-12-15 装备地下城Ⅲ第7关
+
+[关卡及英雄资料、版本差异和技能变体说明](33-gear-dungeon-3-stage-7.md)；非官方数据12月1日导出，历史视频仅检索标题。

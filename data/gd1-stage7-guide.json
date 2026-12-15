@@ -1,0 +1,668 @@
+{
+  "id": "GD1-7",
+  "researched_at": "2026-12-14",
+  "date_basis": "本次会话日期；此前仓库部分记录采用北京时间12月15日",
+  "quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "stage_data": "1.6.54.853.1",
+    "stage_export_date": "2026-12-01",
+    "hero_page_example_export_date": "2026-12-13",
+    "match": "未证实"
+  },
+  "stage": {
+    "recommended_power_min": 529362,
+    "recommended_power_max": 705816,
+    "enemy_level": 2100,
+    "enemies": 61,
+    "flying": 12,
+    "waves": 26,
+    "wave_definition": "数据库26个刷新组，编号不等于连续战斗阶段",
+    "starting_cost": 45,
+    "cost_regen_per_second": 1,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "core_lives": 3,
+    "ground_routes": 11,
+    "air_routes": 3,
+    "first_boss_seconds": 3,
+    "last_spawn_seconds": 225
+  },
+  "members": [
+    "维诺玛",
+    "阿比祖",
+    "艾瑞斯",
+    "喀美特",
+    "维尔娜",
+    "勒席尔",
+    "别西卜",
+    "德洛丽丝",
+    "哈洛",
+    "奥格拉"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "维诺玛",
+      "faction": "秘法会",
+      "members": [
+        "维诺玛",
+        "艾瑞斯",
+        "喀美特"
+      ],
+      "note": "技能循环候选；不将怒气消耗降低当部署减费。"
+    },
+    {
+      "lord": "阿比祖",
+      "faction": "诅咒神教",
+      "members": [
+        "阿比祖",
+        "维尔娜",
+        "勒席尔",
+        "别西卜",
+        "哈洛"
+      ],
+      "note": "控制相关增伤受本关免控限制，不计常驻收益；与菈雅对照实测。"
+    }
+  ],
+  "costs": [
+    {
+      "name": "维诺玛",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "秘法领主、回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
+    },
+    {
+      "name": "阿比祖",
+      "base_cost": 22,
+      "account_cost": 22,
+      "role": "诅咒领主；控制增伤须实际生效",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/abyzou"
+    },
+    {
+      "name": "艾瑞斯",
+      "base_cost": 22,
+      "account_cost": 20,
+      "role": "地面魔法群攻，开大对空",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+    },
+    {
+      "name": "喀美特",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "高台主输出、对空",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/khamet"
+    },
+    {
+      "name": "维尔娜",
+      "base_cost": 20,
+      "account_cost": 20,
+      "role": "残血群体斩杀、对空",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/vierna"
+    },
+    {
+      "name": "勒席尔",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "禁疗核心",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
+    },
+    {
+      "name": "别西卜",
+      "base_cost": 10,
+      "account_cost": 10,
+      "role": "魔法易伤、激励；聚怪遇免控可能无效",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub"
+    },
+    {
+      "name": "德洛丽丝",
+      "base_cost": 5,
+      "account_cost": 5,
+      "role": "范围攻击激励",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "name": "哈洛",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "治疗、回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "name": "奥格拉",
+      "base_cost": 18,
+      "account_cost": 18,
+      "role": "承伤备用，A5物理减伤",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+    }
+  ],
+  "opening_magic": [
+    {
+      "name": "艾瑞斯",
+      "cost": 20,
+      "cumulative": 20,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 39,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 44,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 61,
+      "earliest_seconds": 16
+    },
+    {
+      "name": "勒席尔",
+      "cost": 17,
+      "cumulative": 78,
+      "earliest_seconds": 33
+    },
+    {
+      "name": "维尔娜",
+      "cost": 20,
+      "cumulative": 98,
+      "earliest_seconds": 53
+    },
+    {
+      "name": "别西卜",
+      "cost": 10,
+      "cumulative": 108,
+      "earliest_seconds": 63
+    },
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 126,
+      "earliest_seconds": 81
+    }
+  ],
+  "opening_tank": [
+    {
+      "name": "奥格拉",
+      "cost": 18,
+      "cumulative": 18,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 37,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 42,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 59,
+      "earliest_seconds": 14
+    },
+    {
+      "name": "艾瑞斯",
+      "cost": 20,
+      "cumulative": 79,
+      "earliest_seconds": 34
+    },
+    {
+      "name": "勒席尔",
+      "cost": 17,
+      "cumulative": 96,
+      "earliest_seconds": 51
+    },
+    {
+      "name": "维尔娜",
+      "cost": 20,
+      "cumulative": 116,
+      "earliest_seconds": 71
+    },
+    {
+      "name": "别西卜",
+      "cost": 10,
+      "cumulative": 126,
+      "earliest_seconds": 81
+    }
+  ],
+  "spawn_groups": [
+    {
+      "wave": 1,
+      "time": 3,
+      "count": 1,
+      "every": 0,
+      "route": 3,
+      "type": "boss",
+      "flying": false
+    },
+    {
+      "wave": 10,
+      "time": 8,
+      "count": 2,
+      "every": 6,
+      "route": 6,
+      "type": "archer",
+      "flying": true
+    },
+    {
+      "wave": 2,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 7,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 3,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 8,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 4,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 9,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 5,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 10,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 6,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 11,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 7,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 12,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 8,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 13,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 9,
+      "time": 19,
+      "count": 2,
+      "every": 40,
+      "route": 14,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 11,
+      "time": 80,
+      "count": 3,
+      "every": 45,
+      "route": 1,
+      "type": "banshee",
+      "flying": true
+    },
+    {
+      "wave": 12,
+      "time": 80,
+      "count": 3,
+      "every": 45,
+      "route": 2,
+      "type": "banshee",
+      "flying": true
+    },
+    {
+      "wave": 13,
+      "time": 90,
+      "count": 4,
+      "every": 45,
+      "route": 5,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 14,
+      "time": 90,
+      "count": 4,
+      "every": 45,
+      "route": 5,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 15,
+      "time": 90,
+      "count": 4,
+      "every": 45,
+      "route": 4,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 16,
+      "time": 90,
+      "count": 4,
+      "every": 45,
+      "route": 4,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 17,
+      "time": 113,
+      "count": 2,
+      "every": 3,
+      "route": 6,
+      "type": "archer",
+      "flying": true
+    },
+    {
+      "wave": 19,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 7,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 20,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 8,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 21,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 9,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 22,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 10,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 23,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 11,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 24,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 12,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 25,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 13,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 26,
+      "time": 134,
+      "count": 2,
+      "every": 35,
+      "route": 14,
+      "type": "sycophant",
+      "flying": false
+    },
+    {
+      "wave": 18,
+      "time": 208,
+      "count": 2,
+      "every": 3,
+      "route": 6,
+      "type": "archer",
+      "flying": true
+    }
+  ],
+  "phases": [
+    {
+      "start": 0,
+      "end": 59,
+      "count": 19,
+      "flying": 2,
+      "action": "开局首领与两只弓手；建立魔法对空与地面输出，8路地面怪于19秒与59秒刷新。"
+    },
+    {
+      "start": 80,
+      "end": 116,
+      "count": 8,
+      "flying": 4,
+      "action": "隐身女妖首批；90秒4只地面怪、113/116秒弓手，确认隐身可命中方式。"
+    },
+    {
+      "start": 125,
+      "end": 135,
+      "count": 14,
+      "flying": 2,
+      "action": "125秒女妖，134秒8地面、135秒4地面；禁疗与主要群攻对齐。"
+    },
+    {
+      "start": 169,
+      "end": 180,
+      "count": 14,
+      "flying": 2,
+      "action": "169秒8地面、170秒最后女妖、180秒4地面；保留第二轮爆发。"
+    },
+    {
+      "start": 208,
+      "end": 225,
+      "count": 6,
+      "flying": 2,
+      "action": "208/211秒弓手，225秒最后4地面；不要提前撤掉对空。"
+    }
+  ],
+  "builds": [
+    {
+      "name": "艾瑞斯",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Soulbound Arcana / Ageless Wrath",
+      "stats": "攻击%、双暴、有效攻速及怒气；生命不足补生命%",
+      "artifact": "适配战士魔法输出神器（库存未知）",
+      "note": "A1射程+1、费用-2、金色区域减伤；大招才明确可对空，勿当全程对空。"
+    },
+    {
+      "name": "喀美特",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Infernal Roar / 高属性输出套",
+      "stats": "优先攻击%，再双暴与有效攻速",
+      "artifact": "法老王之冠 +10",
+      "note": "攻击11,823、暴伤375%，先测试提高攻击而非继续堆暴伤。"
+    },
+    {
+      "name": "维尔娜",
+      "two_piece": "Calamity / Warlord",
+      "three_piece": "Hell's Lament / Soulbound Arcana",
+      "stats": "攻击%、双暴、怒气；不专堆攻速",
+      "artifact": "恶灵王冠 +13",
+      "note": "未满技能；基础斩杀25%，技能3级+10个百分点，专属额外阈值需核实当前+13效果，不假定满级。"
+    },
+    {
+      "name": "勒席尔",
+      "two_piece": "高怒气与生存两件套",
+      "three_piece": "Mana Spring / 高怒气散件",
+      "stats": "怒气、生命、有效攻速",
+      "artifact": "适配法师回怒神器（库存未知）",
+      "note": "五星A0，终结技3级禁疗延长5秒，5级降100消耗；先试现有技能。"
+    },
+    {
+      "name": "别西卜",
+      "two_piece": "Warlord / 高属性散件",
+      "three_piece": "Mana Spring / Invigoration",
+      "stats": "怒气、攻击%、生命",
+      "artifact": "适配法师辅助神器（库存未知）",
+      "note": "怒气0%、暴击50%；优先魔法易伤循环，不为免控敌人堆控制。"
+    },
+    {
+      "name": "德洛丽丝",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Invigoration",
+      "stats": "攻击%、怒气、生命",
+      "artifact": "适配医师攻击/回怒神器（库存未知）",
+      "note": "A5满技能；与别西卜同名激励不预设相加。"
+    },
+    {
+      "name": "哈洛",
+      "two_piece": "Light's Grace / 高治疗散件",
+      "three_piece": "Wings of Grace / Invigoration",
+      "stats": "攻击、治疗效果、攻速、怒气、生存",
+      "artifact": "适配医师回怒/治疗神器（库存未知）",
+      "note": "A5满技能；首领减怒变体存在，治疗回怒范围优先。"
+    },
+    {
+      "name": "奥格拉",
+      "two_piece": "Immortal Warrior / 高生命散件",
+      "three_piece": "Guardian / Tempered Will",
+      "stats": "生命%、防御%、怒气",
+      "artifact": "适配守护者减伤神器（库存未知）",
+      "note": "A5满技能；物理免疫下只承担阻挡和保护，不计算其输出。"
+    },
+    {
+      "name": "维诺玛",
+      "two_piece": "剩余可用攻击装",
+      "three_piece": "剩余输出套",
+      "stats": "攻击与生存",
+      "artifact": "剩余适配神器",
+      "note": "五星未满，领主席位不抢主力资源。"
+    },
+    {
+      "name": "阿比祖",
+      "two_piece": "剩余可用攻击装",
+      "three_piece": "剩余输出套",
+      "stats": "攻击与生存",
+      "artifact": "剩余适配神器",
+      "note": "五星A0，先比较领主实际收益；免控时不预设增伤。"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "发行方版本",
+      "url": "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+      "version": "1.6.56.853.1"
+    },
+    {
+      "kind": "非官方关卡",
+      "url": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7",
+      "version": "1.6.54.853.1",
+      "export_date": "2026-12-01"
+    },
+    {
+      "kind": "非官方首领技能库",
+      "url": "https://minislop.studio/en/watcher-of-realms/bosses/insatiable-bloodmistress"
+    },
+    {
+      "kind": "历史词条搜索摘要（原页面未成功打开）",
+      "url": "https://watcher-of-realms.fandom.com/wiki/Gear_Dungeon_I"
+    },
+    {
+      "kind": "历史同关玩家经验",
+      "url": "https://www.reddit.com/r/WatcherofRealmsGame/comments/1lhfp0v"
+    },
+    {
+      "kind": "历史第13关视频标题/描述，未观看",
+      "url": "https://www.youtube.com/watch?v=M8GDZsKguZ8"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/abyzou"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/khamet"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/vierna"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "kind": "非官方英雄资料",
+      "url": "https://minislop.studio/en/watcher-of-realms/heroes/olague"
+    },
+    {
+      "kind": "维尔娜专属满级资料，非账号+13数值",
+      "url": "https://worindex.com/hero.php?h=vierna&m=artifact-material-raid%2Carena-aoe-dps%2Carena-single-target-dps%2Cerisdelle-of-dawn%2Ctitanic-ruins-matrix-i-bulwark-form"
+    }
+  ],
+  "limits": "当前正式服词条未直接验证。关卡页可核48只地面怪免控、6只女妖隐身；物理免疫与强化恢复来自历史Wiki搜索摘要及玩家讨论，原Wiki页面未成功打开。不能假定所有敌人全部同词条、所有隐身必然受范围攻击、控制增伤必然有效。首领技能库含多变体，具体技能时刻与数值未实测。精确坐标、伤害阈值、最新正式服同关三星案例待验证。"
+}

@@ -354,6 +354,30 @@
         "last_spawn_seconds": 394
       },
       "source": "https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23"
+    },
+    {
+      "id": "GD1",
+      "name": "装备地下城Ⅰ第7关",
+      "stage_parameters": {
+        "recommended_power_min": 529362,
+        "recommended_power_max": 705816,
+        "enemy_level": 2100,
+        "enemies": 61,
+        "flying": 12,
+        "waves": 26,
+        "wave_definition": "数据库26个刷新组，编号不等于连续战斗阶段",
+        "starting_cost": 45,
+        "cost_regen_per_second": 1,
+        "squad_size": 10,
+        "deploy_limit": 8,
+        "core_lives": 3,
+        "ground_routes": 11,
+        "air_routes": 3,
+        "first_boss_seconds": 3,
+        "last_spawn_seconds": 225
+      },
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7",
+      "export_date": "2026-12-01"
     }
   ],
   "quality_standard": {
@@ -411,6 +435,12 @@
       "data": "data/amr-stage23-guide.json",
       "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
       "researched_at": "2026-12-15"
+    },
+    "GD1-7": {
+      "path": "docs/31-gear-dungeon-1-stage-7.md",
+      "data": "data/gd1-stage7-guide.json",
+      "quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+      "researched_at": "2026-12-14"
     }
   }
 }

@@ -43,20 +43,20 @@
 | 刻耳柏洛斯 | Cerberus | 高置信候选 | 战士 | 5 | 50 | A0 | 未满 | — | FACTION |
 | 马尔里克 | Malrik | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | FACTION |
 | 托罗多 | Torodor | 高置信候选 | 守护者 | 6 | 60 | A1 | 未满 | — | GB-DAILY、FACTION、ARENA-ST |
-| 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | FACTION |
+| 艾瑞斯 | Aeris | 高置信候选 | 战士 | 6 | 60 | A1 | 未满 | — | GD1、FACTION |
 | 哈尔兹王 | King Harz | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、GR3、GD2、GD3、FACTION、ARENA-AA |
 | 艾尔莉丝 | Eirlys | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | GR2、GR3、FACTION |
 | 骷洛维兹 | Clavicus | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | FACTION |
 | 亚洛特 | Knight Arlott | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | — | FACTION |
-| 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | +13 | — |
+| 雷古拉斯 | Regulus | 高置信候选 | 守护者 | 6 | 60 | A0 | 未满 | +13 | GD1 |
 | 弋德莉尔 | Idril | 高置信候选 | 射手 | 6 | 60 | A5 | 满级 | — | GR3、GD3、FACTION、ARENA-AA |
 | 德洛丽丝 | Dolores | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-ST、ARENA-AOE、ARENA-AA |
 | 哈洛 | Hollow | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
-| 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | GR2、GD2、GD3、FACTION |
+| 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | GR2、GD1、GD2、GD3、FACTION |
 | 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | 60 | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 梅利尔 | Meriel | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 巴拉隆 | Baron | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | — |
-| 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1、FACTION |
+| 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1、GD1、FACTION |
 | 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION |
 | 马尔丽 | Marri | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GD1、ARENA-AOE |
 | 艾 | Ai | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | FACTION |
@@ -71,7 +71,7 @@
 | 暴食 | Gluttony | 高置信候选 | 战士 | 5 | 50 | A3 | 满级 | — | — |
 | 暴怒 | Wrath | 高置信候选 | 战士 | 5 | 50 | A2 | 未满 | — | — |
 | 伊欧娜 | Eona | 高置信候选 | 法师 | 5 | 50 | A2 | 未满 | — | — |
-| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、FACTION |
+| 阿比祖 | Abyzou | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | GR1、GD1、FACTION |
 | 派洛斯 | Pyros | 高置信候选 | 法师 | 1 | 1 | A0 | 未满 | — | FACTION |
 | 莉莉 | Lili | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 迪奥温 | Theowin | 高置信候选 | 射手 | 5 | 50 | A5 | 满级 | — | — |

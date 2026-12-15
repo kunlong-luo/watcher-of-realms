@@ -164,3 +164,7 @@
 ## 2026-12-15 神器材料副本第23关复核
 
 [发行方公告](https://apps.apple.com/cy/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/artifact-raid-1/stage-23) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/the-lord-of-the-grand-necropolis) · [历史玩家破盾经验](https://www.reddit.com/r/WatcherofRealmsGame/comments/1t1vsjm/artifact_raid_23_how_to_kill_boss/)。技能库混合变体；具体波次以数据库为准，正式服适配未证实。完整来源见[神器材料副本第23关专项攻略](30-artifact-material-raid-stage-23.md)。
+
+## 2026-12-14 装备地下城Ⅰ第7关复核
+
+[发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508) · [关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7) · [首领技能库](https://minislop.studio/en/watcher-of-realms/bosses/insatiable-bloodmistress)。本关页面12月1日导出，英雄页面可能12月13日导出，不统一冒充同日。历史Wiki原页未打开，仅检索摘要；视频未观看。完整来源见[装备地下城Ⅰ第7关专项攻略](31-gear-dungeon-1-stage-7.md)。

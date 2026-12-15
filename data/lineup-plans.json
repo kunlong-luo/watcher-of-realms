@@ -471,60 +471,113 @@
     "status": "候选待实测",
     "lords": [
       "维诺玛",
+      "阿比祖",
       "菈雅"
     ],
     "core": [
-      "婕努斯",
+      "艾瑞斯",
       "喀美特",
-      "维尔娜"
+      "维尔娜",
+      "勒席尔"
     ],
     "support": [
-      "伊希尔卓拉",
+      "别西卜",
       "德洛丽丝",
-      "哈洛"
+      "哈洛",
+      "奥格拉"
     ],
     "reserve": [
-      "勒席尔",
-      "别西卜",
       "马尔丽",
-      "劳雷尔"
+      "劳雷尔",
+      "婕努斯",
+      "伊希尔卓拉",
+      "雷古拉斯",
+      "菈雅",
+      "贪婪"
     ],
-    "mechanic": "第7关公开地图有独立BOSS及波次，不等同装备副本Ⅰ。实际特殊状态、伤害限制和路线须先核对游戏内。",
+    "mechanic": "61敌人含12飞行；首领攻击吸血机制、隐身女妖与48只免控地面怪；历史词条含物理免疫和强化恢复，当前适配待核。",
     "setup": [
-      "先读第7关BOSS及词条，再以魔法群攻候选测试；禁疗仅在存在可禁疗回血时投入。",
-      "治疗覆盖与BOSS处理优先于直接复制装备副本Ⅰ阵容。",
-      "若目标伤害免疫或特定位置无效，重新分配输出类型。"
+      "优先艾瑞斯A1 20费、喀美特19费、德洛丽丝5费，合计44费；首领3秒刷新不等于立即抵达。若先死则奥格拉18费替代艾瑞斯首发。",
+      "勒席尔禁疗覆盖吸血目标后，别西卜魔法易伤或德洛丽丝激励配合喀美特爆发、维尔娜收尾；艾瑞斯地面魔法群攻，终结技对空。",
+      "02:14–02:15集中12只地面怪，01:20/02:05/02:50刷新隐身女妖；保留对空及禁疗，不能机械依赖聚怪。",
+      "减少无效阻挡，必要时才上奥格拉；保留哈洛回怒与治疗。"
     ],
     "test": [
-      "记录BOSS血量、失败路线、特殊词条与有效输出英雄。"
+      "记录敌人回血、物理免疫提示、隐身能否命中、首领减怒与失败路线；单次只改一项。",
+      "第7关首通后同配置连续3次复测，再独立核对第8关。"
     ],
     "gate": "先稳定7关，再查看8关独立词条；不预设最高关数。",
     "sources": [
-      "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7"
+      "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7",
+      "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+      "https://minislop.studio/en/watcher-of-realms/bosses/insatiable-bloodmistress",
+      "https://watcher-of-realms.fandom.com/wiki/Gear_Dungeon_I",
+      "https://www.reddit.com/r/WatcherofRealmsGame/comments/1lhfp0v",
+      "https://www.youtube.com/watch?v=M8GDZsKguZ8",
+      "https://minislop.studio/en/watcher-of-realms/heroes/venoma",
+      "https://minislop.studio/en/watcher-of-realms/heroes/abyzou",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aeris",
+      "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
+      "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
+      "https://minislop.studio/en/watcher-of-realms/heroes/laseer",
+      "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+      "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+      "https://minislop.studio/en/watcher-of-realms/heroes/olague",
+      "https://worindex.com/hero.php?h=vierna&m=artifact-material-raid%2Carena-aoe-dps%2Carena-single-target-dps%2Cerisdelle-of-dawn%2Ctitanic-ruins-matrix-i-bulwark-form"
     ],
     "priority": "P0",
     "recommended": {
       "lords": [
-        "菈雅",
-        "维诺玛"
+        "维诺玛",
+        "阿比祖"
       ],
       "members": [
-        "菈雅",
         "维诺玛",
-        "婕努斯",
+        "阿比祖",
+        "艾瑞斯",
         "喀美特",
         "维尔娜",
-        "伊希尔卓拉",
+        "勒席尔",
+        "别西卜",
         "德洛丽丝",
         "哈洛",
-        "勒席尔",
-        "劳雷尔"
+        "奥格拉"
       ],
-      "swap": "若词条或机制使禁疗无效，以别西卜替换勒席尔；若伤害类型受限则重新组队。",
-      "focus": "先阅读第7关独立词条；不把装备副本Ⅰ打法直接当作地下城通关方案。",
-      "status": "首测建议，未验证",
+      "swap": "首领承伤不足用奥格拉或雷古拉斯；治疗不足以菈雅替阿比祖；循环不足以劳雷尔替别西卜或非必要坦克（晋升5确认）；免控时不依赖聚怪。隐身漏怪先确认可命中规则。",
+      "focus": "61敌人含12飞行；首领攻击吸血机制、隐身女妖与48只免控地面怪；历史词条含物理免疫和强化恢复，当前适配待核。",
+      "status": "优先首测建议，未验证",
       "limit": "编队名单包含领主，不等于同时部署；以当前游戏编队容量、地图及领主生效规则为准。若超限或不合法，按机制调整。"
-    }
+    },
+    "stage_parameters": {
+      "recommended_power_min": 529362,
+      "recommended_power_max": 705816,
+      "enemy_level": 2100,
+      "enemies": 61,
+      "flying": 12,
+      "waves": 26,
+      "wave_definition": "数据库26个刷新组，编号不等于连续战斗阶段",
+      "starting_cost": 45,
+      "cost_regen_per_second": 1,
+      "squad_size": 10,
+      "deploy_limit": 8,
+      "core_lives": 3,
+      "ground_routes": 11,
+      "air_routes": 3,
+      "first_boss_seconds": 3,
+      "last_spawn_seconds": 225
+    },
+    "stage_version_review": {
+      "checked_at": "2026-12-14",
+      "client_version": "1.6.56.853.1",
+      "data_version": "1.6.54.853.1",
+      "export_date": "2026-12-01",
+      "compatibility": "尚未证实",
+      "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-4/stage-7"
+    },
+    "guide_quality": "L2细化；L3/L4部分完成；L5/L6未完成",
+    "research_as_of": "2026-12-14",
+    "detailed_guide": "docs/31-gear-dungeon-1-stage-7.md"
   },
   {
     "id": "GD2",

@@ -16,4 +16,4 @@
 
 以实际副本突破为主，不要求用户补齐所有装备面板。
 
-已完成专项初版：[装备副本Ⅲ第22关](27-gear-raid-3-stage-22.md) · [装备副本Ⅰ第22关](28-gear-raid-1-stage-22.md) · [装备副本Ⅱ第22关](29-gear-raid-2-stage-22.md) · [神器材料副本第23关](30-artifact-material-raid-stage-23.md) · [装备地下城Ⅰ第7关](31-gear-dungeon-1-stage-7.md) · [装备地下城Ⅱ第7关专项攻略](32-gear-dungeon-2-stage-7.md)；下一项：装备地下城Ⅲ第7关，核查深渊首领、护盾、敌方强化与伤害限制。六项均未实测，L5/L6待完成。
+已完成专项初版：[装备副本Ⅲ第22关](27-gear-raid-3-stage-22.md) · [装备副本Ⅰ第22关](28-gear-raid-1-stage-22.md) · [装备副本Ⅱ第22关](29-gear-raid-2-stage-22.md) · [神器材料副本第23关](30-artifact-material-raid-stage-23.md) · [装备地下城Ⅰ第7关](31-gear-dungeon-1-stage-7.md) · [装备地下城Ⅱ第7关专项攻略](32-gear-dungeon-2-stage-7.md) · [装备地下城Ⅲ第7关](33-gear-dungeon-3-stage-7.md)；下一项：巨龙遗迹深渊专项，核对奖励门槛、首领机制与账号阵容。七项均未实测，L5/L6待完成。

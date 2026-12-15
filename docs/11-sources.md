@@ -152,3 +152,7 @@
 ## 2026-12-15 装备副本Ⅲ第22关复核
 
 发行方版本仍为1.6.56.853.1；非官方数据1.6.54.853.1。关卡、英雄、套装和历史视频链接见[第22关详细专项攻略](27-gear-raid-3-stage-22.md)。旧视频不作当前正式服通关证明。
+
+## 2026-12-15 装备副本Ⅰ第22关复核
+
+[发行方公告](https://apps.apple.com/by/app/watcher-of-realms/id1585948508)、[关卡数据](https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22)、[首领机制](https://minislop.studio/en/watcher-of-realms/bosses/lord-kukulkan)及英雄技能页；数据版本差异未解决。劳雷尔晋升5回怒交叉核对旧攻略；成功视频仅检索标题/描述。完整来源见[装备副本Ⅰ第22关专项攻略](28-gear-raid-1-stage-22.md)。

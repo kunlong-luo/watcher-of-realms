@@ -110,14 +110,17 @@
     "core": [
       "喀美特",
       "维尔娜",
-      "婕努斯"
+      "勒席尔",
+      "别西卜"
     ],
     "support": [
       "勒席尔",
       "德洛丽丝",
       "哈洛",
       "劳雷尔",
-      "伊希尔卓拉"
+      "伊希尔卓拉",
+      "婕努斯",
+      "别西卜"
     ],
     "reserve": [
       "伊希尔卓拉",
@@ -130,10 +133,10 @@
     ],
     "mechanic": "公开数据库记录63名敌人（26名飞行）、5波；首领范围回血。兼顾禁疗、范围魔法输出及对空覆盖。",
     "setup": [
-      "勒席尔先以现有五星测试禁疗覆盖；无需为领主席位盲目升星。",
-      "婕努斯满技能作为基线；喀美特优先试提高攻击、适当让出暴伤，维尔娜依固定攻击间隔机制配装。",
-      "德洛丽丝激励与范围输出终结技对齐，劳雷尔在所需晋升效果已解锁时用于撤退回怒。",
-      "第2、4、5波有飞行敌人（数据库波次）；先确认法师实际对空与射程，必要时范海辛替换劳雷尔，保留禁疗及范围输出。"
+      "喀美特19费与别西卜10费开局；若首领回血过早，则勒席尔17费与别西卜10费开局。",
+      "勒席尔禁疗覆盖回血目标，别西卜聚怪与魔法易伤、德洛丽丝激励、喀美特群攻配合；维尔娜残血收尾。",
+      "婕努斯不作为常规范围法师，至少两只凤凰时再开持续爆发；劳雷尔确认晋升5后才依赖撤退回怒。",
+      "02:44–03:49持续地面与飞行压力，保留最后对空技能。精确地图坐标未验证。"
     ],
     "test": [
       "记录回血前后血量和防线崩溃原因；每次只调整一处。",
@@ -144,7 +147,24 @@
     "sources": [
       "https://watcher-of-realms.fandom.com/wiki/Gear_Raid_I",
       "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22",
-      "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
+      "https://minislop.studio/en/watcher-of-realms/heroes/laseer",
+      "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+      "https://minislop.studio/en/watcher-of-realms/bosses/lord-kukulkan",
+      "https://minislop.studio/en/watcher-of-realms/heroes/venoma",
+      "https://minislop.studio/en/watcher-of-realms/heroes/abyzou",
+      "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
+      "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
+      "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub",
+      "https://minislop.studio/en/watcher-of-realms/heroes/janus-grismore",
+      "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+      "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+      "https://minislop.studio/en/watcher-of-realms/heroes/laurel",
+      "https://minislop.studio/en/watcher-of-realms/heroes/ysildra",
+      "https://minislop.studio/en/watcher-of-realms/gear",
+      "https://fastidious.gg/heroes/laurel",
+      "https://watcher-of-realms.fandom.com/wiki/Beginner%27s_Guide",
+      "https://www.youtube.com/watch?v=OrHg5JJq-_A",
+      "https://www.youtube.com/watch?v=yKSNeZ4xFVI"
     ],
     "priority": "P0",
     "recommended": {
@@ -159,17 +179,17 @@
         "喀美特",
         "维尔娜",
         "勒席尔",
-        "伊希尔卓拉",
+        "别西卜",
         "德洛丽丝",
         "哈洛",
         "劳雷尔"
       ],
-      "swap": "禁疗覆盖不足优先调整勒席尔；若输出不足比较别西卜替换伊希尔卓拉；如阿比祖领主增益覆盖不足比较菈雅。 若飞行敌人漏怪，优先检查法师对空覆盖；必要时范海辛替换劳雷尔。",
-      "focus": "公开数据库记录63名敌人（26名飞行）、5波；首领范围回血。兼顾禁疗、范围魔法输出及对空覆盖。",
+      "swap": "禁疗不够先优化勒席尔；控制不足用伊希尔卓拉替换婕努斯；别西卜辅助收益不足换回伊希尔卓拉；飞行漏怪先调整射程，必要时范海辛替换劳雷尔；不预先消耗稀缺材料。",
+      "focus": "63敌人含26飞行；30初始费用，喀美特19费+别西卜10费开局，禁疗与聚怪易伤对齐群攻；03:49最后一批飞行敌人。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
     },
-    "research_as_of": "2026-12-14",
+    "research_as_of": "2026-12-15",
     "stage_parameters": {
       "enemies": 63,
       "flying": 26,
@@ -178,17 +198,25 @@
       "squad_size": 10,
       "deploy_limit": 8,
       "recommended_power_min": 675000,
-      "recommended_power_max": 900000
+      "recommended_power_max": 900000,
+      "cost_regen_per_second": 1,
+      "core_lives": 3,
+      "stamina": 22,
+      "last_spawn_seconds": 229,
+      "first_boss_seconds": 20,
+      "ground_routes": 13,
+      "air_routes": 4
     },
     "stage_version_review": {
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "client_version": "1.6.56.853.1",
       "data_version": "1.6.54.853.1",
       "export_date": "2026-12-13",
       "compatibility": "尚未证实",
       "source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22"
     },
-    "guide_quality": "L2初步完成，版本适配及实战待验证"
+    "guide_quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+    "detailed_guide": "docs/28-gear-raid-1-stage-22.md"
   },
   {
     "id": "GR2",

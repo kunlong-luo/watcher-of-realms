@@ -1,0 +1,404 @@
+{
+  "id": "GR1-22",
+  "researched_at": "2026-12-15",
+  "quality": "L2已细化；L3/L4部分完成；L5/L6未完成",
+  "version": {
+    "client": "1.6.56.853.1",
+    "database": "1.6.54.853.1",
+    "export_date": "2026-12-13",
+    "match": "未证实",
+    "official_source": "https://apps.apple.com/by/app/watcher-of-realms/id1585948508"
+  },
+  "stage": {
+    "enemies": 63,
+    "flying": 26,
+    "waves": 5,
+    "starting_cost": 30,
+    "squad_size": 10,
+    "deploy_limit": 8,
+    "recommended_power_min": 675000,
+    "recommended_power_max": 900000,
+    "cost_regen_per_second": 1,
+    "core_lives": 3,
+    "stamina": 22,
+    "last_spawn_seconds": 229,
+    "first_boss_seconds": 20,
+    "ground_routes": 13,
+    "air_routes": 4
+  },
+  "members": [
+    "维诺玛",
+    "阿比祖",
+    "婕努斯",
+    "喀美特",
+    "维尔娜",
+    "勒席尔",
+    "别西卜",
+    "德洛丽丝",
+    "哈洛",
+    "劳雷尔"
+  ],
+  "lord_coverage": [
+    {
+      "lord": "维诺玛",
+      "faction": "秘法会",
+      "members": [
+        "维诺玛",
+        "喀美特",
+        "劳雷尔"
+      ],
+      "effect": "公开技能：所属阵营基础属性+15%、技能怒气消耗-25%；友军首次部署回怒30%。不减少部署费用；实际作用范围以游戏为准。"
+    },
+    {
+      "lord": "阿比祖",
+      "faction": "诅咒神教",
+      "members": [
+        "阿比祖",
+        "维尔娜",
+        "勒席尔",
+        "别西卜",
+        "哈洛"
+      ],
+      "effect": "基础属性+10%；对受控制敌人伤害+20%；不是常驻全队增伤。首领仅可减速，控制收益须以实际效果为准。"
+    }
+  ],
+  "costs": [
+    {
+      "name": "维诺玛",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "领主，优先留编队",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
+    },
+    {
+      "name": "阿比祖",
+      "base_cost": 22,
+      "account_cost": 22,
+      "role": "领主，优先留编队",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/abyzou"
+    },
+    {
+      "name": "喀美特",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "范围主输出",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/khamet"
+    },
+    {
+      "name": "维尔娜",
+      "base_cost": 20,
+      "account_cost": 20,
+      "role": "群攻、残血斩杀",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/vierna"
+    },
+    {
+      "name": "别西卜",
+      "base_cost": 10,
+      "account_cost": 10,
+      "role": "低费聚怪、魔法易伤、激励",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub"
+    },
+    {
+      "name": "勒席尔",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "禁疗",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laseer"
+    },
+    {
+      "name": "婕努斯",
+      "base_cost": 19,
+      "account_cost": 19,
+      "role": "凤凰、首领及补漏",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/janus-grismore"
+    },
+    {
+      "name": "德洛丽丝",
+      "base_cost": 5,
+      "account_cost": 5,
+      "role": "攻击激励",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/dolores"
+    },
+    {
+      "name": "哈洛",
+      "base_cost": 17,
+      "account_cost": 17,
+      "role": "治疗、回怒",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/hollow"
+    },
+    {
+      "name": "劳雷尔",
+      "base_cost": 13,
+      "account_cost": 12,
+      "role": "A3减1费，撤退回怒需晋升5",
+      "source": "https://minislop.studio/en/watcher-of-realms/heroes/laurel"
+    }
+  ],
+  "opening_damage": [
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 19,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "别西卜",
+      "cost": 10,
+      "cumulative": 29,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "勒席尔",
+      "cost": 17,
+      "cumulative": 46,
+      "earliest_seconds": 16
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 51,
+      "earliest_seconds": 21
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 68,
+      "earliest_seconds": 38
+    },
+    {
+      "name": "维尔娜",
+      "cost": 20,
+      "cumulative": 88,
+      "earliest_seconds": 58
+    },
+    {
+      "name": "婕努斯",
+      "cost": 19,
+      "cumulative": 107,
+      "earliest_seconds": 77
+    },
+    {
+      "name": "劳雷尔",
+      "cost": 12,
+      "cumulative": 119,
+      "earliest_seconds": 89
+    }
+  ],
+  "opening_antiheal": [
+    {
+      "name": "勒席尔",
+      "cost": 17,
+      "cumulative": 17,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "别西卜",
+      "cost": 10,
+      "cumulative": 27,
+      "earliest_seconds": 0
+    },
+    {
+      "name": "喀美特",
+      "cost": 19,
+      "cumulative": 46,
+      "earliest_seconds": 16
+    },
+    {
+      "name": "德洛丽丝",
+      "cost": 5,
+      "cumulative": 51,
+      "earliest_seconds": 21
+    },
+    {
+      "name": "哈洛",
+      "cost": 17,
+      "cumulative": 68,
+      "earliest_seconds": 38
+    },
+    {
+      "name": "维尔娜",
+      "cost": 20,
+      "cumulative": 88,
+      "earliest_seconds": 58
+    },
+    {
+      "name": "婕努斯",
+      "cost": 19,
+      "cumulative": 107,
+      "earliest_seconds": 77
+    },
+    {
+      "name": "劳雷尔",
+      "cost": 12,
+      "cumulative": 119,
+      "earliest_seconds": 89
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "count": 13,
+      "flying": 0,
+      "spawns": [
+        "00:06–00:08：12地面",
+        "00:20：首领"
+      ],
+      "action": "喀美特、别西卜先发；尽早补勒席尔，观察首领首次治疗，不将首领刷新时间当作治疗时间。"
+    },
+    {
+      "wave": 2,
+      "count": 6,
+      "flying": 6,
+      "spawns": [
+        "01:00–01:04：6飞行"
+      ],
+      "action": "至少一名魔法输出覆盖飞行路线14–17；别西卜的聚怪能否拉动飞行目标须实测。"
+    },
+    {
+      "wave": 3,
+      "count": 12,
+      "flying": 0,
+      "spawns": [
+        "01:20–01:22：12地面"
+      ],
+      "action": "别西卜易伤和聚怪、勒席尔禁疗、德洛丽丝激励、喀美特持续群攻；维尔娜残血收尾。"
+    },
+    {
+      "wave": 4,
+      "count": 12,
+      "flying": 12,
+      "spawns": [
+        "02:14–02:18：6飞行",
+        "03:45–03:49：6飞行"
+      ],
+      "action": "第4波分两批，最后一批晚于第5波；保留对空输出和一组爆发至03:49以后。"
+    },
+    {
+      "wave": 5,
+      "count": 20,
+      "flying": 8,
+      "spawns": [
+        "02:44–02:48：12地面",
+        "03:10–03:14：8飞行"
+      ],
+      "action": "主压力窗口。禁疗覆盖回血目标，群攻对齐地面密集敌群；留一组可对空输出接续末段飞行敌人。"
+    }
+  ],
+  "builds": [
+    {
+      "name": "喀美特",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Infernal Roar / Ageless Wrath",
+      "stats": "攻击%优先，暴击95–100%，暴伤与有效攻速",
+      "artifact": "法老王之冠 +10",
+      "note": "当前攻击11,823、暴伤375%；试把部分暴伤主属性换攻击%，比较相同禁疗窗口伤害。"
+    },
+    {
+      "name": "维尔娜",
+      "two_piece": "Calamity / Wicked Vengeance",
+      "three_piece": "Hell's Lament / Soulbound Arcana",
+      "stats": "攻击%、双暴、怒气；不专门堆攻速",
+      "artifact": "恶灵王冠 +13",
+      "note": "普攻固定间隔不受攻速加成；终结技斩杀不适用于首领或精英。"
+    },
+    {
+      "name": "别西卜",
+      "two_piece": "Warlord / Calamity",
+      "three_piece": "Wings of Grace / Invigoration（确认触发对象）",
+      "stats": "攻击%、怒气、生命；辅助优先，不硬凑双暴",
+      "artifact": "适配法师回怒或生存神器（库存未知）",
+      "note": "当前攻击10,158、暴击50%、怒气恢复0%；先试循环和辅助，不盲目投资暴击。"
+    },
+    {
+      "name": "勒席尔",
+      "two_piece": "Wrathful Onslaught / Light's Grace 或生存散件",
+      "three_piece": "Mana Spring / 高怒气散件",
+      "stats": "怒气恢复、生命%、有效攻速；再考虑攻击和双暴",
+      "artifact": "适配法师回怒神器（库存未知）",
+      "note": "五星A0未满；先保证禁疗覆盖，终结技3级增加5秒禁疗，5级降低100怒气需求。"
+    },
+    {
+      "name": "婕努斯",
+      "two_piece": "Warlord / Drakefire（若拥有）",
+      "three_piece": "高属性输出套 / Soulbound Arcana",
+      "stats": "攻击%、双暴、有效攻速；兼顾召唤与怒气",
+      "artifact": "适配法师输出神器（库存未知）",
+      "note": "攻击18,875、暴击90.5%、暴伤279.5%；A0没有A2开场三凤凰；至少两只凤凰才进入持续爆发。"
+    },
+    {
+      "name": "德洛丽丝",
+      "two_piece": "Calamity / Warlord",
+      "three_piece": "Invigoration / Wings of Grace",
+      "stats": "攻击%主属性，怒气、生存；不硬凑双暴",
+      "artifact": "攻击或回怒神器（库存未知）",
+      "note": "A5满技能；和别西卜激励不直接相加，以实测最高有效增益为准。"
+    },
+    {
+      "name": "哈洛",
+      "two_piece": "Light's Grace / 高治疗散件",
+      "three_piece": "Wings of Grace / Mana Spring",
+      "stats": "攻击、治疗效果、怒气、有效攻速、生存",
+      "artifact": "治疗或回怒神器（库存未知）",
+      "note": "A5满技能；范围内回怒，优先早部署以支持禁疗循环。"
+    },
+    {
+      "name": "劳雷尔",
+      "two_piece": "生命/怒气散件",
+      "three_piece": "Morale / Invigoration（确认增益目标）",
+      "stats": "生存、怒气；不抢主力装备",
+      "artifact": "可用辅助神器（库存未知）",
+      "note": "五星A5满技能，晋升未知；晋升5解锁撤退/死亡相邻回怒50%，先在技能页确认，不需升六星。"
+    },
+    {
+      "name": "维诺玛",
+      "two_piece": "剩余攻击或生存装备",
+      "three_piece": "剩余可用输出套",
+      "stats": "不抢核心装备；实际部署才追求面板",
+      "artifact": "剩余适配神器（库存未知）",
+      "note": "五星A0未满，暂以领主用途为主。"
+    },
+    {
+      "name": "阿比祖",
+      "two_piece": "剩余攻击或生存装备",
+      "three_piece": "剩余可用输出套",
+      "stats": "不为仅领主席位升星",
+      "artifact": "剩余适配神器（库存未知）",
+      "note": "五星A0未满；不计A3魔抗降低，地面持续效果对飞行伤害减半。"
+    }
+  ],
+  "combo": [
+    "勒席尔禁疗覆盖回血目标",
+    "别西卜聚怪及魔法易伤命中后再爆发",
+    "德洛丽丝激励覆盖主输出；不与同名激励机械相加",
+    "喀美特持续群攻",
+    "维尔娜等敌人残血后斩杀；不对首领使用斩杀逻辑",
+    "婕努斯依据凤凰数量选爆发/孵化；A0无A2开场凤凰",
+    "劳雷尔晋升5确认后在邻格撤退回怒，保留第4波晚段技能"
+  ],
+  "sources": [
+    "https://apps.apple.com/by/app/watcher-of-realms/id1585948508",
+    "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22",
+    "https://minislop.studio/en/watcher-of-realms/bosses/lord-kukulkan",
+    "https://minislop.studio/en/watcher-of-realms/heroes/venoma",
+    "https://minislop.studio/en/watcher-of-realms/heroes/abyzou",
+    "https://minislop.studio/en/watcher-of-realms/heroes/khamet",
+    "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
+    "https://minislop.studio/en/watcher-of-realms/heroes/beelzebub",
+    "https://minislop.studio/en/watcher-of-realms/heroes/laseer",
+    "https://minislop.studio/en/watcher-of-realms/heroes/janus-grismore",
+    "https://minislop.studio/en/watcher-of-realms/heroes/dolores",
+    "https://minislop.studio/en/watcher-of-realms/heroes/hollow",
+    "https://minislop.studio/en/watcher-of-realms/heroes/laurel",
+    "https://minislop.studio/en/watcher-of-realms/heroes/ysildra",
+    "https://minislop.studio/en/watcher-of-realms/gear",
+    "https://fastidious.gg/heroes/laurel",
+    "https://watcher-of-realms.fandom.com/wiki/Beginner%27s_Guide",
+    "https://www.youtube.com/watch?v=OrHg5JJq-_A",
+    "https://www.youtube.com/watch?v=yKSNeZ4xFVI"
+  ],
+  "historical_clear_references": [
+    "https://www.youtube.com/watch?v=OrHg5JJq-_A",
+    "https://www.youtube.com/watch?v=yKSNeZ4xFVI"
+  ],
+  "limits": "未验证真实站位、到达时间、图腾是否可攻击、敌方防御/生命/治疗具体数值及同名激励叠加。费用表仅自然恢复下限，未计额外产费、减费、返还。旧视频仅检索到标题/描述，未观看完整战斗，不算当前正式服L5证据。"
+}

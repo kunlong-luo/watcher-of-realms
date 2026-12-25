@@ -47,7 +47,7 @@
       "lord": 8.8,
       "records": 21,
       "ranked_members": 21,
-      "six_star_records": 11,
+      "six_star_records": 13,
       "roles": [
         "守护者",
         "医师",
@@ -117,9 +117,35 @@
       "best_lord": "露娜瑞亚"
     },
     {
+      "faction": "秘法会",
+      "score": 78.2,
+      "rank": 5,
+      "core": 52.2,
+      "depth": 12.5,
+      "coverage": 6.7,
+      "lord": 6.8,
+      "records": 11,
+      "ranked_members": 11,
+      "six_star_records": 5,
+      "roles": [
+        "战士",
+        "法师",
+        "医师",
+        "战术大师"
+      ],
+      "top_five": [
+        "喀美特",
+        "哪吒",
+        "劳雷尔",
+        "莉莉",
+        "瓦蕾亚"
+      ],
+      "best_lord": "维诺玛"
+    },
+    {
       "faction": "诅咒神教",
       "score": 75.7,
-      "rank": 5,
+      "rank": 6,
       "core": 49.2,
       "depth": 12.5,
       "coverage": 6.7,
@@ -141,32 +167,6 @@
         "贪婪"
       ],
       "best_lord": "阿比祖"
-    },
-    {
-      "faction": "秘法会",
-      "score": 75.7,
-      "rank": 6,
-      "core": 52.2,
-      "depth": 10,
-      "coverage": 6.7,
-      "lord": 6.8,
-      "records": 11,
-      "ranked_members": 11,
-      "six_star_records": 4,
-      "roles": [
-        "战士",
-        "法师",
-        "医师",
-        "战术大师"
-      ],
-      "top_five": [
-        "喀美特",
-        "哪吒",
-        "劳雷尔",
-        "莉莉",
-        "瓦蕾亚"
-      ],
-      "best_lord": "维诺玛"
     },
     {
       "faction": "炼狱爆破",

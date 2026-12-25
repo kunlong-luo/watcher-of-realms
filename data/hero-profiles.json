@@ -1203,7 +1203,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "已满技能；优先复用控制装备",
+    "priority": "六星60级A5满技能；升星与技能培养完成，优先复用控制装备",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -1226,7 +1226,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "已满技能；优先复用控制装备",
+    "priority": "六星60级A5满技能；升星与技能培养完成，优先复用控制装备",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",

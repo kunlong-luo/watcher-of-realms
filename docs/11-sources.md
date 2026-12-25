@@ -176,3 +176,5 @@
 ## 2026-12-15 装备地下城Ⅲ第7关
 
 [关卡及英雄资料、版本差异和技能变体说明](33-gear-dungeon-3-stage-7.md)；非官方数据12月1日导出，历史视频仅检索标题。
+
+2026-12-25 厄铎安（Aedrin）：[官方中文英雄档案](https://www.taptap.cn/moment/764066303861326062)、[英文英雄介绍](https://www.reddit.com/r/WatcherofRealmsGame/comments/1pv3ywk)、[技能数据库](https://minislop.studio/en/watcher-of-realms/heroes/aedrin)及[独立图鉴](https://woroptimiser.hellhades.com/heroes/2323)。名称高置信匹配；数据库仅用于公开机制及分类，不证明觉醒、专属或通关。

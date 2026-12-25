@@ -1138,5 +1138,20 @@
     "notes": "天空女王（Elysia）；中文名由用户逐字确认，与官方 App Store 更新说明一致。五星50级，技能未满，A0已确认",
     "classification_evidence": "用户确认持有和领主；公开图鉴核实紫卡战士、至高仲裁者",
     "ownership_evidence": "现有档案记录"
+  },
+  {
+    "name": "厄铎安",
+    "rarity": "传说",
+    "stars": "6",
+    "level": "60",
+    "awakening": "—",
+    "skills": "未满",
+    "exclusive_artifact": "—",
+    "role": "战士",
+    "factions": "北境王座",
+    "lord_of": "—",
+    "notes": "2026-12-25 用户确认新抽取金卡战士（口述厄易安）、60级、技能未满；60级按既有六星规则记录；觉醒、专属未确认。公开资料高置信匹配寒陨霜冠·厄铎安 Aedrin。",
+    "classification_evidence": "用户确认品质及职业；官方中文英雄档案及国际服图鉴核对北境王座、非领主；名称为高置信匹配",
+    "ownership_evidence": "现有档案记录"
   }
 ]

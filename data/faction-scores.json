@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-25",
   "method": {
     "core": "前5名英雄评分之和÷5×60%；不足5名按缺位0分",
     "depth": "六星档案数÷8×20，上限20",
@@ -45,9 +45,9 @@
       "depth": 20,
       "coverage": 10,
       "lord": 8.8,
-      "records": 20,
-      "ranked_members": 20,
-      "six_star_records": 10,
+      "records": 21,
+      "ranked_members": 21,
+      "six_star_records": 11,
       "roles": [
         "守护者",
         "医师",

@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-25",
   "platform": "iOS 国际服",
-  "level": 69,
+  "level": 71,
   "progress": [
     {
       "mode": "经验副本",
@@ -154,5 +154,6 @@
       "name": "噩梦试炼",
       "stars": 34
     }
-  ]
+  ],
+  "level_as_of": "2026-12-25"
 }

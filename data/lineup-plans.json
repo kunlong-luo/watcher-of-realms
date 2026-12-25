@@ -30,7 +30,8 @@
       "奥伦",
       "哪吒",
       "关羽",
-      "埃索尔德"
+      "埃索尔德",
+      "厄铎安"
     ],
     "mechanic": "115敌人（数据库108飞行标签）、7波；死亡爆炸41只、毒素6只，首领限时护盾失败可能回血及不可阻挡；实际机制需游戏验证。",
     "setup": [
@@ -60,7 +61,8 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/ezio-auditore",
       "https://minislop.studio/en/watcher-of-realms/heroes/volka",
       "https://minislop.studio/en/watcher-of-realms/heroes/talin",
-      "https://minislop.studio/en/watcher-of-realms/gear"
+      "https://minislop.studio/en/watcher-of-realms/gear",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aedrin"
     ],
     "priority": "P1",
     "recommended": {
@@ -80,7 +82,7 @@
         "沃尔卡",
         "塔琳"
       ],
-      "swap": "首领破盾不足先对齐奥伦/沃尔卡易伤与孙悟空大招，必要时艾吉奥替换非关键位；生存不足优先阿斯莱特与梅利尔循环，仍不足则埃索尔德替换非关键输出；漏怪先核对对空与地面形态。",
+      "swap": "首领破盾不足先对齐奥伦/沃尔卡易伤与孙悟空大招，必要时艾吉奥替换非关键位；生存不足优先阿斯莱特与梅利尔循环，仍不足则埃索尔德替换非关键输出；漏怪先核对对空与地面形态。 若地面群怪溢出或非关键输出易死，厄铎安可替换一个非对空输出位测试；保留孙悟空、关键保护、破盾及必要对空，不作治疗者或对空替代。",
       "focus": "115敌人（数据库108飞行标签）、7波；死亡爆炸41只、毒素6只，首领限时护盾失败可能回血及不可阻挡；实际机制需游戏验证。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
@@ -265,7 +267,8 @@
       "关羽",
       "梅利尔",
       "劳雷尔",
-      "德洛丽丝"
+      "德洛丽丝",
+      "厄铎安"
     ],
     "mechanic": "43名全地面物理敌人；沙暴按最大生命百分比持续伤害，地震三次全场物理伤害，巨石护盾大幅减伤及免疫负面状态。",
     "setup": [
@@ -297,7 +300,8 @@
       "https://minislop.studio/en/watcher-of-realms/gear",
       "https://danheilman.com/content-guides/",
       "https://www.youtube.com/watch?v=41s49TjhnmI",
-      "https://watcherofrealms.mproject.skystone.games/worcommunity/raids/raidguide?activityId=112642&agent=zgame&appId=112523&clientparam=origin%3Dpromo&raid=2648843"
+      "https://watcherofrealms.mproject.skystone.games/worcommunity/raids/raidguide?activityId=112642&agent=zgame&appId=112523&clientparam=origin%3Dpromo&raid=2648843",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aedrin"
     ],
     "priority": "P0",
     "recommended": {
@@ -317,7 +321,7 @@
         "哈洛",
         "劳雷尔"
       ],
-      "swap": "首波漏怪先调整两路阻挡；持续治疗不足优先菈雅、哈洛、艾尔莉丝；超时用德洛丽丝替换劳雷尔；沙暴地震致死先试减伤，再用沃尔卡A1局部撤退。",
+      "swap": "首波漏怪先调整两路阻挡；持续治疗不足优先菈雅、哈洛、艾尔莉丝；超时用德洛丽丝替换劳雷尔；沙暴地震致死先试减伤，再用沃尔卡A1局部撤退。 厄铎安可在群怪堆积时替补非核心地面输出；保持两路阻挡与减伤/治疗，先确认20费预算。",
       "focus": "43名全地面物理敌人；沙暴按最大生命百分比持续伤害，地震三次全场物理伤害，巨石护盾大幅减伤及免疫负面状态。；奥格拉A5、埃索尔德范围减伤错开，沃尔卡A1缩短再部署。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"
@@ -864,7 +868,8 @@
       "婕努斯",
       "沃尔卡",
       "奥格拉",
-      "梅利尔"
+      "梅利尔",
+      "厄铎安"
     ],
     "mechanic": "各阵营独立限制英雄资格；下方阵营储备为旧分类候选，绝不是混合跨阵营上场阵容。",
     "setup": [
@@ -877,7 +882,8 @@
     ],
     "gate": "每次增加实际星数或解锁新关即记录，不预填完成值。",
     "sources": [
-      "https://minislop.studio/en/watcher-of-realms/modes"
+      "https://minislop.studio/en/watcher-of-realms/modes",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aedrin"
     ],
     "priority": "P2",
     "recommended": {
@@ -915,7 +921,7 @@
             "伊希尔卓拉",
             "关羽"
           ],
-          "limit": "仅同阵营候选；按试炼实际容量及资格选择，不跨阵营补位。"
+          "limit": "仅同阵营候选；按试炼实际容量及资格选择，不跨阵营补位。 厄铎安为北境地面群伤替补，可按关卡限制换入。"
         },
         {
           "faction": "噩梦议会",

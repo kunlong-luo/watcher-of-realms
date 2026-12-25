@@ -1712,5 +1712,29 @@
       "https://apps.apple.com/cn/app/id6484164228",
       "https://cp.chinac.com/guide/32885.html"
     ]
+  },
+  {
+    "name": "厄铎安",
+    "english_name": "Aedrin",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "护盾/生命型地面群体物理输出",
+    "mechanism": "护盾提高生命与穿透；终结技累计护盾，结束消耗护盾造成群伤；自身受伤转盾，不对空；参考部署20费、阻挡2。",
+    "modes": "神器材料副本第23关、装备副本Ⅱ第22关、北境试炼；需实际测试",
+    "gear": {
+      "main": "生命%为主；可比较三生命%与双生命%+暴伤",
+      "sub": "暴击率接近100%、暴伤、生命%、有效攻速、怒气；按存活与护盾消耗收益选择",
+      "sets": "Soulbound Arcana / Undying Savage 等适配输出套，实际面板优先",
+      "artifact": "Frost Devourer（公开专属；未确认持有）或适配生命/群伤战士神器"
+    },
+    "artifact": "专属持有与等级未知；公开名称 Frost Devourer",
+    "priority": "已六星60级；先用现有装备测试护盾与清怪，未满技能按实测收益投入",
+    "sources": [
+      "https://www.taptap.cn/moment/764066303861326062",
+      "https://www.reddit.com/r/WatcherofRealmsGame/comments/1pv3ywk",
+      "https://minislop.studio/en/watcher-of-realms/heroes/aedrin",
+      "https://woroptimiser.hellhades.com/heroes/2323"
+    ]
   }
 ]

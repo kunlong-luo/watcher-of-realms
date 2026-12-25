@@ -188,3 +188,5 @@
 ### 2026-12-25 全账号五星候选复核
 
 非官方公开英雄数据：[摩尔](https://minislop.studio/en/watcher-of-realms/heroes/maul)、[布蕾妮](https://minislop.studio/en/watcher-of-realms/heroes/brienne)、[爱莉希雅](https://minislop.studio/en/watcher-of-realms/heroes/elysia)、[迪奥温](https://minislop.studio/en/watcher-of-realms/heroes/theowin)、[阿特洛克斯](https://minislop.studio/en/watcher-of-realms/heroes/atrox)、[马尔丽](https://minislop.studio/en/watcher-of-realms/heroes/marri)、[艾](https://minislop.studio/en/watcher-of-realms/heroes/ai)、[劳雷尔](https://minislop.studio/en/watcher-of-realms/heroes/laurel)。劳雷尔晋升解锁撤退回怒以游戏内天赋为准。角色技能与关卡实测分开；不能据此确定通关或当前最高收益阵容。
+
+2026-12-25（法师及领主复核）：[维尔娜技能](https://minislop.studio/en/watcher-of-realms/heroes/vierna)、[恶灵王冠](https://minislop.studio/en/watcher-of-realms/artifacts/crown-of-souls)、[奥伦领主](https://minislop.studio/en/watcher-of-realms/heroes/oren)、[爱莉希雅领主](https://minislop.studio/en/watcher-of-realms/heroes/elysia)。公开英雄机制，不等于账号实战结果。

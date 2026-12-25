@@ -515,11 +515,13 @@
       "artifact": "专属或魔法伤害类；不以普攻加速为主要依据"
     },
     "artifact": "恶灵王冠 +13；汲魂不耗灵魂",
-    "priority": "技能未满，优先补",
+    "priority": "别西卜剩3点结束后优先补满技能；专属+13，群伤与普通怪斩杀提升；固定普攻间隔，不堆攻速。计划尚未完成",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
-      "https://fastidious.gg/heroes/vierna"
+      "https://fastidious.gg/heroes/vierna",
+      "https://minislop.studio/en/watcher-of-realms/heroes/vierna",
+      "https://minislop.studio/en/watcher-of-realms/artifacts/crown-of-souls"
     ]
   },
   {
@@ -1382,7 +1384,7 @@
       "artifact": "同职业适配神器"
     },
     "artifact": "未记录专属",
-    "priority": "五星A3满技能；当前非治疗升星首选，拟实测装备副本Ⅲ第22关群体对空；未实际升星",
+    "priority": "保留五星A3满技能；仅GR3已有六星射手群伤不足、五星试打获益时升六星，非刚需",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/maul",
       "https://minislop.studio/en/watcher-of-realms/factions/north-throne"
@@ -1575,7 +1577,7 @@
       "artifact": "同职业适配神器"
     },
     "artifact": "未记录专属",
-    "priority": "满技能，不再投入技能材料；先实测",
+    "priority": "五星A3满技能，暂不升星；已有六星低费射手，只有实际侧路/费用缺口才重评",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/brienne"
     ]
@@ -1705,12 +1707,13 @@
       "artifact": "同职业输出或循环神器"
     },
     "artifact": "未记录专属",
-    "priority": "五星50级；先比较奥伦领主与自身地面输出，不盲目投入材料",
+    "priority": "先五星测试神器23地面魔法对空、附加真伤；已有奥伦15%领主基础属性增益，比她10%高，不单为领主升星",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/elysia",
       "https://watcher-of-realms.fandom.com/wiki/Elysia",
       "https://apps.apple.com/cn/app/id6484164228",
-      "https://cp.chinac.com/guide/32885.html"
+      "https://cp.chinac.com/guide/32885.html",
+      "https://minislop.studio/en/watcher-of-realms/heroes/oren"
     ]
   },
   {

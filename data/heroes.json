@@ -722,15 +722,15 @@
   {
     "name": "梅利尔",
     "rarity": "史诗",
-    "stars": "5",
-    "level": "50",
+    "stars": "6",
+    "level": "60",
     "awakening": "A5",
     "skills": "满级",
     "exclusive_artifact": "—",
     "role": "守护者",
     "factions": "守望者小队",
     "lord_of": "—",
-    "notes": "Meriel 公开图鉴交叉匹配，阵营据公开图鉴补录",
+    "notes": "Meriel 公开图鉴交叉匹配，阵营据公开图鉴补录；2026-12-25 用户更正已六星（依既有规则记录60级），A5满技能不变",
     "classification_evidence": "公开图鉴职业、品质及阵营交叉匹配",
     "ownership_evidence": "现有档案记录"
   },

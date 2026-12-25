@@ -54,7 +54,7 @@
 | 哈洛 | Hollow | 高置信候选 | 医师 | 6 | 60 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 奥格拉 | Olague | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | GR2、GD1、GD2、GD3、FACTION |
 | 埃索尔德 | Isolde | 高置信候选 | 守护者 | 6 | 60 | A2 | 满级 | — | AMR23、GR2、GD2、FACTION |
-| 梅利尔 | Meriel | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
+| 梅利尔 | Meriel | 高置信候选 | 守护者 | 6 | 60 | A5 | 满级 | — | AMR23、GR2、GD2、FACTION |
 | 巴拉隆 | Baron | 高置信候选 | 守护者 | 5 | 50 | A5 | 满级 | — | GD2 |
 | 贪婪 | Greed | 高置信候选 | 法师 | 5 | 50 | A4 | 满级 | — | GR1、GD1、FACTION |
 | 劳雷尔 | Laurel | 高置信候选 | 法师 | 5 | 50 | A5 | 满级 | — | GR1、GR2、GR3、GD1、GD3、GB-DAILY、FACTION |
@@ -66,7 +66,7 @@
 | 米丹 | Midan | 高置信候选 | 医师 | 5 | 50 | A5 | 满级 | — | FACTION |
 | 莱特洛克 | Lightlocke | 高置信候选 | 医师 | 5 | 50 | A4 | 满级 | — | — |
 | 埃斯特丽德 | Estrid | 高置信候选 | 战士 | 5 | 50 | A1 | 未满 | — | — |
-| 摩尔 | Maul | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | — |
+| 摩尔 | Maul | 高置信候选 | 射手 | 5 | 50 | A3 | 满级 | — | GR3 |
 | 涡流 | Vortex | 高置信候选 | 医师 | 5 | 50 | A1 | 未满 | — | — |
 | 暴食 | Gluttony | 高置信候选 | 战士 | 5 | 50 | A3 | 满级 | — | — |
 | 暴怒 | Wrath | 高置信候选 | 战士 | 5 | 50 | A2 | 未满 | — | — |

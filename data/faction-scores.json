@@ -11,15 +11,15 @@
   "factions": [
     {
       "faction": "守望者小队",
-      "score": 94.2,
+      "score": 94.6,
       "rank": 1,
-      "core": 55.4,
+      "core": 55.8,
       "depth": 20,
       "coverage": 10,
       "lord": 8.8,
       "records": 16,
       "ranked_members": 16,
-      "six_star_records": 10,
+      "six_star_records": 11,
       "roles": [
         "战术大师",
         "战士",

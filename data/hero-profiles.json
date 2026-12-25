@@ -629,7 +629,7 @@
       "artifact": "魔法输出或循环类；确保能覆盖关键治疗窗口"
     },
     "artifact": "同职业循环或魔法输出神器",
-    "priority": "先验证禁疗覆盖，再决定六星",
+    "priority": "在贪婪、巴拉隆、勒席尔三者中先培养：装备副本Ⅰ第22关先测禁疗，50级能稳定覆盖则不急升六星",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -1100,7 +1100,7 @@
     "profile_status": "有专项资料",
     "role_snapshot": "守护者",
     "build_type": "防御治疗",
-    "mechanism": "防御倍率治疗；A5附近友军恢复，不等于全局主治疗",
+    "mechanism": "治疗技能以攻击为倍率；A3防御转攻击，A5按3名相邻目标自身最大生命恢复；不等于全局主治疗",
     "modes": "神器材料副本第23关地面辅助、阵营试炼",
     "gear": {
       "main": "防御% + 生命% + 生命%为可测试起点",
@@ -1109,7 +1109,7 @@
       "artifact": "Bastion Ring 或适用防御、护盾类"
     },
     "artifact": "Bastion Ring（堡垒戒指历史+16，核对是否在库）或其他防护件",
-    "priority": "五星A5满技能；仅生存不足时升六星",
+    "priority": "六星60级A5满技能；升星已完成，实测地面保护与治疗",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -1133,7 +1133,7 @@
       "artifact": "同职业减伤、护盾、生命或防御类"
     },
     "artifact": "同职业减伤、护盾、生命或防御类",
-    "priority": "暂不追加稀缺资源；先核实实际技能与需求",
+    "priority": "五星A5满技能，现有六星守护者储备充足；仅装备副本Ⅱ或地下城承伤/免死确有缺口才升六星",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -1156,7 +1156,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "五星50级A4满技能；按实测决定升星，优先A5",
+    "priority": "五星A4满技能；长期群攻、双阵营，若作为主输出实测有收益可升六星；A5按资源机会补",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"
@@ -1316,7 +1316,7 @@
       "artifact": "同职业适配神器"
     },
     "artifact": "未记录专属",
-    "priority": "先实测后投入稀缺资源",
+    "priority": "用户确认治疗储备充足，暂缓升星；只有群体驱散或生存确为卡点时再评估",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/midan",
       "https://minislop.studio/en/watcher-of-realms/factions/north-throne"
@@ -1374,7 +1374,7 @@
     "role_snapshot": "射手",
     "build_type": "DPS",
     "mechanism": "群体物伤、击退、减防",
-    "modes": "北境试炼候选；按关卡实测",
+    "modes": "装备副本Ⅲ第22关群体对空替补、北境试炼；是否换入按实战",
     "gear": {
       "main": "攻击%或暴伤",
       "sub": "双暴、攻击%、有效攻速",
@@ -1382,7 +1382,7 @@
       "artifact": "同职业适配神器"
     },
     "artifact": "未记录专属",
-    "priority": "先实测后投入稀缺资源",
+    "priority": "五星A3满技能；当前非治疗升星首选，拟实测装备副本Ⅲ第22关群体对空；未实际升星",
     "sources": [
       "https://minislop.studio/en/watcher-of-realms/heroes/maul",
       "https://minislop.studio/en/watcher-of-realms/factions/north-throne"

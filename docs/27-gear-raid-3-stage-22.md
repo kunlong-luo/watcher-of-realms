@@ -108,3 +108,5 @@
 - [来源14](https://fastidious.gg/heroes/idril)
 - [来源15](https://www.allclash.com/best-build-for-tauriel-in-watcher-of-realms-gear-artifact/)
 - [来源16](https://www.youtube.com/watch?v=bdjk4IgrI30)
+
+2026-12-25 新增备选：摩尔（Maul）A3满技能，22费，群攻、减防与减速，适合测试密集飞行波次；不假定击退适用于飞行、不忽略领主覆盖与费用，保留原首发。英雄图鉴已更新至1.6.62.865.1（12月24日导出），所见关卡缓存仍旧版本；未验证实际新版本波次。

@@ -384,7 +384,8 @@
       "菈雅",
       "劳雷尔",
       "巴耶克",
-      "艾尔莉丝"
+      "艾尔莉丝",
+      "摩尔"
     ],
     "mechanic": "公开关卡数据：31名敌人均为飞行单位，5波；存在禁疗威胁。分路覆盖、优先处理高威胁飞行敌人。",
     "setup": [
@@ -415,7 +416,8 @@
       "https://minislop.studio/en/watcher-of-realms/gear",
       "https://fastidious.gg/heroes/idril",
       "https://www.allclash.com/best-build-for-tauriel-in-watcher-of-realms-gear-artifact/",
-      "https://www.youtube.com/watch?v=bdjk4IgrI30"
+      "https://www.youtube.com/watch?v=bdjk4IgrI30",
+      "https://minislop.studio/en/watcher-of-realms/heroes/maul"
     ],
     "priority": "P0",
     "recommended": {
@@ -435,7 +437,7 @@
         "哈洛",
         "瓦蕾亚"
       ],
-      "swap": "首波漏怪切换伊薇·弗莱/弋德莉尔首发或调整射程；禁疗致死优先处理施加者；治疗不足先哈洛或以艾尔莉丝替换非关键辅助；巴耶克暂替补。",
+      "swap": "首波漏怪切换伊薇·弗莱/弋德莉尔首发或调整射程；禁疗致死优先处理施加者；治疗不足先哈洛或以艾尔莉丝替换非关键辅助；巴耶克暂替补。 若密集飞行波次群伤不足，摩尔A3满技能可作同位置输出替补；22费，需复核费用、非贯星阵营增益及空中控制免疫。",
       "focus": "31名全飞行；15初始费用，弋德莉尔11费/伊薇·弗莱12费开局；02:50–02:59密集波次重点保留激励与群攻。",
       "status": "优先首测建议，未验证",
       "limit": "领主计入10人编队；实际阵营增益、地图及部署限制以游戏为准。"

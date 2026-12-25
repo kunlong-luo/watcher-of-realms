@@ -183,3 +183,8 @@
 ### 2026-12-25 三名升星候选机制核验
 
 公开非官方图鉴，核对技能而非实际拥有/通关： [勒席尔](https://minislop.studio/en/watcher-of-realms/heroes/laseer) 大招范围禁疗（技能升级延时和减怒气消耗）；[克莉娅](https://minislop.studio/en/watcher-of-realms/heroes/kria) A1乌鸦攻击25%概率禁疗，A3大招魔法易伤；[贪婪](https://minislop.studio/en/watcher-of-realms/heroes/greed) 普攻降魔抗；[瓦蕾亚](https://minislop.studio/en/watcher-of-realms/heroes/valara) 降魔抗；[别西卜](https://minislop.studio/en/watcher-of-realms/heroes/beelzebub) 魔法易伤（不同于降魔抗）；[巴拉隆](https://minislop.studio/en/watcher-of-realms/heroes/baron) A5保命结束恢复50%生命。公开机制与游戏内显示不符时以实际正式服为准。
+
+
+### 2026-12-25 全账号五星候选复核
+
+非官方公开英雄数据：[摩尔](https://minislop.studio/en/watcher-of-realms/heroes/maul)、[布蕾妮](https://minislop.studio/en/watcher-of-realms/heroes/brienne)、[爱莉希雅](https://minislop.studio/en/watcher-of-realms/heroes/elysia)、[迪奥温](https://minislop.studio/en/watcher-of-realms/heroes/theowin)、[阿特洛克斯](https://minislop.studio/en/watcher-of-realms/heroes/atrox)、[马尔丽](https://minislop.studio/en/watcher-of-realms/heroes/marri)、[艾](https://minislop.studio/en/watcher-of-realms/heroes/ai)、[劳雷尔](https://minislop.studio/en/watcher-of-realms/heroes/laurel)。劳雷尔晋升解锁撤退回怒以游戏内天赋为准。角色技能与关卡实测分开；不能据此确定通关或当前最高收益阵容。

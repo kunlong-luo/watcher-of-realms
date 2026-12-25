@@ -178,3 +178,8 @@
 [关卡及英雄资料、版本差异和技能变体说明](33-gear-dungeon-3-stage-7.md)；非官方数据12月1日导出，历史视频仅检索标题。
 
 2026-12-25 厄铎安（Aedrin）：[官方中文英雄档案](https://www.taptap.cn/moment/764066303861326062)、[英文英雄介绍](https://www.reddit.com/r/WatcherofRealmsGame/comments/1pv3ywk)、[技能数据库](https://minislop.studio/en/watcher-of-realms/heroes/aedrin)及[独立图鉴](https://woroptimiser.hellhades.com/heroes/2323)。名称高置信匹配；数据库仅用于公开机制及分类，不证明觉醒、专属或通关。
+
+
+### 2026-12-25 三名升星候选机制核验
+
+公开非官方图鉴，核对技能而非实际拥有/通关： [勒席尔](https://minislop.studio/en/watcher-of-realms/heroes/laseer) 大招范围禁疗（技能升级延时和减怒气消耗）；[克莉娅](https://minislop.studio/en/watcher-of-realms/heroes/kria) A1乌鸦攻击25%概率禁疗，A3大招魔法易伤；[贪婪](https://minislop.studio/en/watcher-of-realms/heroes/greed) 普攻降魔抗；[瓦蕾亚](https://minislop.studio/en/watcher-of-realms/heroes/valara) 降魔抗；[别西卜](https://minislop.studio/en/watcher-of-realms/heroes/beelzebub) 魔法易伤（不同于降魔抗）；[巴拉隆](https://minislop.studio/en/watcher-of-realms/heroes/baron) A5保命结束恢复50%生命。公开机制与游戏内显示不符时以实际正式服为准。

@@ -741,7 +741,7 @@
       "special_skill": "乌鸦召唤物强化，攻击附减速",
       "exclusive_name": null,
       "exclusive_effect": "",
-      "key_awakening": "",
+      "key_awakening": "A1 乌鸦攻击间隔缩短1秒，攻击25%概率禁疗；A3 终结技命中施加魔法易伤",
       "sources": [
         "https://minislop.studio/en/watcher-of-realms/heroes/kria",
         "https://minislop.studio/en/watcher-of-realms/heroes"
@@ -750,7 +750,7 @@
       "display": {
         "skill": "乌鸦召唤、减速",
         "exclusive": "",
-        "awakening": ""
+        "awakening": "A1 乌鸦概率禁疗；A3 魔法易伤"
       }
     },
     {

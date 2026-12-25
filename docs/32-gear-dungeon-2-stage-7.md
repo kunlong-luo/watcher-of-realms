@@ -91,7 +91,7 @@
 | 菈雅 | Light's Grace / 高属性辅助散件 | Invigoration / Wings of Grace | 攻击、治疗效果、怒气、生命 | 医师回怒/治疗神器（库存未知） | 攻击12,377、治疗230、怒气72%；优先保留；大招只回范围内友军怒气。 |
 | 哈洛 | Light's Grace / 高属性辅助散件 | Wings of Grace / Invigoration | 攻击、治疗效果、有效攻速、怒气、生存 | 医师治疗/回怒神器（库存未知） | A5满技能，避免死亡或撤退；公开技能页时长显示异常，不录入具体持续时间。 |
 | 德洛丽丝 | Warlord / Calamity | Invigoration | 攻击%、怒气、生命 | 医师攻击/回怒神器（库存未知） | A5满技能；激励覆盖实际红紫分身输出者，不追求双暴。 |
-| 孙悟空 | Warlord / Calamity | Hell's Lament / Soulbound Arcana | 攻击%、双暴、生命 | 如意金箍棒 +16 | 攻击18,969、生命42,931、暴伤380%；备用物理单体，不默认必须杀首领；不预先强化神器。 |
+| 孙悟空 | Warlord / Calamity | Hell's Lament / Soulbound Arcana | 攻击%、双暴、生命 | 如意金箍棒 +25 | 攻击18,969、生命42,931、暴伤380%；备用物理单体，不默认必须杀首领；不预先强化神器。 |
 | 哈尔兹王 | Immortal Warrior / Astral Guardian | Guardian / Tempered Will | 生命%、防御%、怒气 | 守护者减伤/护盾神器（库存未知） | 六星A0未满，先留编队；承伤不足可替换为埃索尔德或实际部署。 |
 
 库存未核定，优先已有套装；喀美特提高攻击、范海辛提高有效输出、奥格拉生存，不盲目升星或强化专属。套装是比较候选非唯一最优。

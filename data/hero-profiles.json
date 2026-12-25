@@ -14,7 +14,7 @@
       "sets": "Warlord / Calamity；Soulbound Arcana、Infernal Roar 等按技能适配比较",
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
-    "artifact": "如意金箍棒（Golden Cudgel 候选英文名）+16；用户确认专属及强化",
+    "artifact": "如意金箍棒（Golden Cudgel 候选英文名）+25；用户确认专属及强化",
     "priority": "维持主力，先解决23关生存",
     "sources": [
       "https://worindex.com/",
@@ -142,7 +142,7 @@
     "profile_status": "有专项资料",
     "role_snapshot": "战士",
     "build_type": "DPS",
-    "mechanism": "地面战士；可考虑撤退流，具体觉醒及缩短复活条件需核实",
+    "mechanism": "地面战士；A1缩短友军再部署25%，A3开大回血翻倍，A4全伤减免8%，A5对负面敌人增伤及终结技期间强化攻击耗层降低（公开机制；以实际为准）",
     "modes": "神器材料副本第23关、地面阵容",
     "gear": {
       "main": "攻击%为起点；按面板选择暴伤主属性",
@@ -151,7 +151,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "Cruel Fate 专属（持有未知），或伤害类",
-    "priority": "技能已满；A4已确认",
+    "priority": "A5满觉醒、技能已满；先实测神器第23关与装备副本Ⅱ",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -470,7 +470,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "已记录专属+10；Pharaoh's Pschent，备选 Tear of Twilight",
-    "priority": "技能未满，优先补",
+    "priority": "技能已满；不再投技能材料，换装并测试装备副本Ⅰ第22关",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -561,7 +561,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较",
-    "priority": "与主力法师对比后投资",
+    "priority": "技能未满，剩3个技能点；优先完成后测试装备副本Ⅰ第22关聚怪易伤",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes"

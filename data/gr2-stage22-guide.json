@@ -328,7 +328,7 @@
       "two_piece": "Warlord / Wicked Vengeance",
       "three_piece": "Hell's Lament / Soulbound Arcana",
       "stats": "攻击%、有效暴击、暴伤；保留生命",
-      "artifact": "如意金箍棒 +16",
+      "artifact": "如意金箍棒 +25",
       "note": "攻击18,969、生命42,931、暴击108.7%、暴伤380%；先不大换装，比较护盾结束后的爆发。"
     },
     {
@@ -345,7 +345,7 @@
       "three_piece": "Guardian / Infernal Roar",
       "stats": "轮换时生命、防御、怒气优先；输出位另配双暴",
       "artifact": "战士生存神器（库存未知）",
-      "note": "A4满技能；生命23,406、攻速558、怒气46.5%；若仅编队提供A1效果无需换装。"
+      "note": "A5满技能；生命23,406（旧装备快照）、攻速558、怒气46.5%；若仅编队提供A1效果无需换装。"
     },
     {
       "name": "劳雷尔",

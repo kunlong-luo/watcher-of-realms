@@ -6,13 +6,13 @@
 
 | 中文名 | 英文名 | 身份状态 | 职业 | 星级 | 等级 | 觉醒 | 技能 | 专属 | 候选玩法 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +16 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
+| 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 6 | 60 | A2 | 满级 | +25 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 哪吒 | Ne Zha | 高置信候选 | 战士 | 6 | 60 | A1 | 满级 | +10 | AMR23、GR2、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 奥伦 | Oren | 高置信候选 | 战士 | 6 | 60 | A0 | 满级 | — | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 瓦蕾亚 | Valara | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR3、GB-DAILY、FACTION、ARENA-ST |
 | 艾吉奥 | Ezio Auditore | 高置信候选 | 战术大师 | 6 | 60 | A2 | 满级 | +25 | AMR23、GD2、GB-DAILY、FACTION、ARENA-ST |
 | 关羽 | Guan Yu | 高置信候选 | 战术大师 | 6 | 60 | A0 | 满级 | — | AMR23、GR2、FACTION、ARENA-ST、ARENA-AOE |
-| 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A4 | 满级 | — | AMR23、GR2、GB-DAILY、FACTION |
+| 沃尔卡 | Volka | 高置信候选 | 战士 | 6 | 60 | A5 | 满级 | — | AMR23、GR2、GB-DAILY、FACTION |
 | 塔琳 | Talin | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | — | AMR23、GR3、GD3、FACTION、ARENA-AA |
 | 菈雅 | Laya | 高置信候选 | 医师 | 6 | 60 | A0 | 满级 | — | AMR23、GR1、GR2、GR3、GD1、GD2、GD3、GB-DAILY、FACTION、ARENA-AOE、ARENA-AA |
 | 阿斯莱特 | Astrael | 高置信候选 | 战术大师 | 6 | 60 | A0 | 未满 | — | AMR23、GR2、FACTION、ARENA-ST |
@@ -26,7 +26,7 @@
 | 伊薇·弗莱 | Evie Frye | 高置信候选 | 射手 | 6 | 60 | A0 | 满级 | +13 | GR3、GD2、GD3、FACTION、ARENA-AA |
 | 亚琪拉 | Akira | 高置信候选 | 射手 | 6 | 60 | A0 | 未满 | +19 | GR3、GD3、FACTION、ARENA-AA |
 | 婕努斯 | Janus Grismore | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | — | GR1、GD1、FACTION、ARENA-AOE |
-| 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +10 | GR1、GD1、GD2、FACTION、ARENA-AOE |
+| 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | +10 | GR1、GD1、GD2、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1 |
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | +13 | GR1、GD1、FACTION、ARENA-AOE |
 | 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、FACTION、ARENA-AOE |

@@ -97,7 +97,7 @@
 | 喀美特 | Warlord / Calamity | Infernal Roar / Ageless Wrath | 攻击%优先，暴击95–100%，暴伤与有效攻速 | 法老王之冠 +10 | 当前攻击11,823、暴伤375%；试把部分暴伤主属性换攻击%，比较相同禁疗窗口伤害。 |
 | 维尔娜 | Calamity / Wicked Vengeance | Hell's Lament / Soulbound Arcana | 攻击%、双暴、怒气；不专门堆攻速 | 恶灵王冠 +13 | 普攻固定间隔不受攻速加成；终结技斩杀不适用于首领或精英。 |
 | 别西卜 | Warlord / Calamity | Wings of Grace / Invigoration（确认触发对象） | 攻击%、怒气、生命；辅助优先，不硬凑双暴 | 适配法师回怒或生存神器（库存未知） | 当前攻击10,158、暴击50%、怒气恢复0%；先试循环和辅助，不盲目投资暴击。 |
-| 勒席尔 | Wrathful Onslaught / Light's Grace 或生存散件 | Mana Spring / 高怒气散件 | 怒气恢复、生命%、有效攻速；再考虑攻击和双暴 | 适配法师回怒神器（库存未知） | 五星A0未满；先保证禁疗覆盖，终结技3级增加5秒禁疗，5级降低100怒气需求。 |
+| 勒席尔 | Wrathful Onslaught / Light's Grace 或生存散件 | Mana Spring / 高怒气散件 | 怒气恢复、生命%、有效攻速；再考虑攻击和双暴 | 适配法师回怒神器（库存未知） | 六星60级A0未满；先保证禁疗覆盖，终结技3级增加5秒禁疗，5级降低100怒气需求。 |
 | 婕努斯 | Warlord / Drakefire（若拥有） | 高属性输出套 / Soulbound Arcana | 攻击%、双暴、有效攻速；兼顾召唤与怒气 | 适配法师输出神器（库存未知） | 攻击18,875、暴击90.5%、暴伤279.5%；A0没有A2开场三凤凰；至少两只凤凰才进入持续爆发。 |
 | 德洛丽丝 | Calamity / Warlord | Invigoration / Wings of Grace | 攻击%主属性，怒气、生存；不硬凑双暴 | 攻击或回怒神器（库存未知） | A5满技能；和别西卜激励不直接相加，以实测最高有效增益为准。 |
 | 哈洛 | Light's Grace / 高治疗散件 | Wings of Grace / Mana Spring | 攻击、治疗效果、怒气、有效攻速、生存 | 治疗或回怒神器（库存未知） | A5满技能；范围内回怒，优先早部署以支持禁疗循环。 |

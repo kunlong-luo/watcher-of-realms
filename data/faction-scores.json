@@ -119,9 +119,35 @@
       "best_lord": "维诺玛"
     },
     {
+      "faction": "诅咒神教",
+      "score": 80.1,
+      "rank": 5,
+      "core": 51.1,
+      "depth": 15.0,
+      "coverage": 6.7,
+      "lord": 7.3,
+      "records": 13,
+      "ranked_members": 13,
+      "six_star_records": 6,
+      "roles": [
+        "战士",
+        "法师",
+        "守护者",
+        "医师"
+      ],
+      "top_five": [
+        "哈洛",
+        "维尔娜",
+        "别西卜",
+        "罗莎莉娅",
+        "贪婪"
+      ],
+      "best_lord": "阿比祖"
+    },
+    {
       "faction": "贯星之箭",
       "score": 79.2,
-      "rank": 5,
+      "rank": 6,
       "core": 53.0,
       "depth": 15.0,
       "coverage": 3.3,
@@ -141,32 +167,6 @@
         "莉莉"
       ],
       "best_lord": "露娜瑞亚"
-    },
-    {
-      "faction": "诅咒神教",
-      "score": 77.6,
-      "rank": 6,
-      "core": 51.1,
-      "depth": 12.5,
-      "coverage": 6.7,
-      "lord": 7.3,
-      "records": 13,
-      "ranked_members": 13,
-      "six_star_records": 5,
-      "roles": [
-        "战士",
-        "法师",
-        "守护者",
-        "医师"
-      ],
-      "top_five": [
-        "哈洛",
-        "维尔娜",
-        "别西卜",
-        "罗莎莉娅",
-        "贪婪"
-      ],
-      "best_lord": "阿比祖"
     },
     {
       "faction": "炼狱爆破",

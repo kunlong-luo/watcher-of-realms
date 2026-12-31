@@ -540,7 +540,7 @@
       "artifact": "优先核对本英雄专属；否则同职业伤害类，按实战比较"
     },
     "artifact": "无暇 +16（用户确认中文名）；不盲目替换",
-    "priority": "技能未满；与其他范围法师实测对比",
+    "priority": "六星20级，先补英雄等级；技能未满，用户原话还差2颗星，不换算为技能材料数量",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",
@@ -631,7 +631,7 @@
       "artifact": "魔法输出或循环类；确保能覆盖关键治疗窗口"
     },
     "artifact": "同职业循环或魔法输出神器",
-    "priority": "在贪婪、巴拉隆、勒席尔三者中先培养：装备副本Ⅰ第22关先测禁疗，50级能稳定覆盖则不急升六星",
+    "priority": "已六星60级，移出升星与经验名单；先测禁疗覆盖，再按循环缺口投入技能或回怒",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",

@@ -1243,5 +1243,20 @@
     "notes": "2026-12-31 用户确认新增治疗英雄尤糯米亚，六星60级；官方中文名尤诺米娅（Eunomia，神圣治愈者）；技能、觉醒和专属未确认。",
     "classification_evidence": "国服官方活动公告核名，国际服公开图鉴交叉核对传说医师、双阵营、非领主",
     "ownership_evidence": "用户确认持有六星60级"
+  },
+  {
+    "name": "伊欧沃",
+    "rarity": "传说",
+    "stars": "—",
+    "level": "—",
+    "awakening": "—",
+    "skills": "—",
+    "exclusive_artifact": "—",
+    "role": "射手",
+    "factions": "贯星之箭",
+    "lord_of": "贯星之箭",
+    "notes": "2027-01-01 用户确认昨日获得贯星领主射手“剑圣”，高置信匹配森林哨兵·伊欧沃（Iovar）；尚未六星60级，具体星级、等级、技能、觉醒及专属均未确认。",
+    "classification_evidence": "公开图鉴核实职业、阵营及领主；2027-01-01 高置信中文映射",
+    "ownership_evidence": "现有档案记录"
   }
 ]

@@ -4,10 +4,10 @@
     "importance_max": 60,
     "training_max": 40,
     "importance_method": "按当前副本推进、跨玩法及稀缺机制主观评估1–5分×12",
-    "training_method": "等级10、星级8、技能12（满12/未满4）、觉醒5、专属5；未知不加分，不表示未培养；星级、等级已确认；新英雄技能与觉醒按实际记录",
+    "training_method": "等级10、星级8、技能12（满12/未满4）、觉醒5、专属5；未知不加分，不表示未培养；新英雄未知星级、等级不加分；新英雄技能与觉醒按实际记录",
     "tiers": "S 前15，A 16–35，B 其余；身份或持有不明不排名",
     "tie_break": "重要性、练度、主名录顺序",
-    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；原76名英雄觉醒均经用户确认；厄铎安、玛格达、尤诺米娅及四名绿野仙踪英雄觉醒未知，A0表示未觉醒；现有83名英雄，81名技能状态已确认，玛格达、尤诺米娅技能未知，非满级不展示技能特性；当前专属记录16条，其中4条强化等级未知，未记录专属不等于无专属。；中英文映射按公开资料高置信匹配，不表示已登录游戏核验；后续资料更新由维护者主动查证。"
+    "note": "排名为账号使用价值，不是材料优先级；技能与关键觉醒为公开图鉴摘要，候选身份不代表确认，ACCOUNT.md 觉醒列仅显示记录等级及已达到等级的关键效果；原76名英雄觉醒均经用户确认；厄铎安、玛格达、尤诺米娅及四名绿野仙踪英雄及伊欧沃觉醒未知，A0表示未觉醒；现有84名英雄，81名技能状态已确认，玛格达、尤诺米娅、伊欧沃技能未知，非满级不展示技能特性；当前专属记录16条，其中4条强化等级未知，未记录专属不等于无专属。；中英文映射按公开资料高置信匹配，不表示已登录游戏核验；后续资料更新由维护者主动查证。"
   },
   "heroes": [
     {
@@ -562,7 +562,7 @@
       "importance": 39.6,
       "training": 19,
       "score": 58.6,
-      "rank": 77,
+      "rank": 78,
       "tier": "B",
       "special_skill": "积蓄秘焰，大招三层齐发；强化攻击附诅咒",
       "exclusive_name": null,
@@ -672,7 +672,7 @@
       "importance": 37.2,
       "training": 19,
       "score": 56.2,
-      "rank": 81,
+      "rank": 82,
       "tier": "B",
       "special_skill": "大招群体击退；击中多个敌人加快护盾充能",
       "exclusive_name": null,
@@ -693,7 +693,7 @@
       "importance": 37.2,
       "training": 19,
       "score": 56.2,
-      "rank": 82,
+      "rank": 83,
       "tier": "B",
       "special_skill": "击退叠加伤害，标记敌人移动时追加伤害",
       "exclusive_name": null,
@@ -715,7 +715,7 @@
       "importance": 39.6,
       "training": 19,
       "score": 58.6,
-      "rank": 78,
+      "rank": 79,
       "tier": "B",
       "special_skill": "寒冬标记/冻结目标额外伤害；冻域与追击联动",
       "exclusive_name": null,
@@ -736,7 +736,7 @@
       "importance": 37.2,
       "training": 19,
       "score": 56.2,
-      "rank": 83,
+      "rank": 84,
       "tier": "B",
       "special_skill": "乌鸦召唤物强化，攻击附减速",
       "exclusive_name": null,
@@ -758,7 +758,7 @@
       "importance": 38.4,
       "training": 19,
       "score": 57.4,
-      "rank": 80,
+      "rank": 81,
       "tier": "B",
       "special_skill": "首次部署减费，首次阵亡为法师减费；死亡留下持续伤害地块",
       "exclusive_name": null,
@@ -779,7 +779,7 @@
       "importance": 39.6,
       "training": 19,
       "score": 58.6,
-      "rank": 79,
+      "rank": 80,
       "tier": "B",
       "special_skill": "火球/暴雪双形态；持续同形态攻击触发额外元素技能",
       "exclusive_name": null,
@@ -1452,7 +1452,7 @@
       "importance": 54,
       "training": 5.5,
       "score": 59.5,
-      "rank": 76,
+      "rank": 77,
       "tier": "B",
       "special_skill": "炼狱领主；毁灭指令使阵营队员集火并获得穿透提升",
       "exclusive_name": null,
@@ -1825,6 +1825,28 @@
       "identity_status": "高置信候选",
       "display": {
         "skill": "弹射治疗、驱散、二次大招永久攻速增益",
+        "exclusive": "",
+        "awakening": ""
+      }
+    },
+    {
+      "name": "伊欧沃",
+      "importance": 60,
+      "training": 0,
+      "score": 60,
+      "rank": 76,
+      "tier": "B",
+      "special_skill": "贯星领主扩射程、随部署时间叠增伤；友军射手开大触发飞剑与防御穿透协同",
+      "exclusive_name": null,
+      "exclusive_effect": "",
+      "key_awakening": "",
+      "sources": [
+        "https://minislop.studio/en/watcher-of-realms/heroes/iovar",
+        "https://fastidious.gg/heroes/iovar"
+      ],
+      "identity_status": "高置信候选",
+      "display": {
+        "skill": "",
         "exclusive": "",
         "awakening": ""
       }

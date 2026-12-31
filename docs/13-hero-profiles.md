@@ -4,6 +4,7 @@
 
 | 英雄 | 英文名 | 映射状态 | 职业 | 档案状态 |
 | --- | --- | --- | --- | --- |
+| 伊欧沃 | Iovar | 高置信候选 | 射手 | 有专项资料 |
 | 孙悟空 | Sun Wukong | 高置信候选 | 战士 | 有专项资料 |
 | 哪吒 | Ne Zha | 高置信候选 | 战士 | 职业模板待个体核验 |
 | 奥伦 | Oren | 高置信候选 | 战士 | 职业模板待个体核验 |
@@ -438,3 +439,7 @@
 - 配装：攻击%、有效攻速、怒气恢复、治疗效果，缺生存时补生命%；不要求双暴。
 - 测试：对比哈洛、艾尔莉丝、米丹，优先长时间站场开两次终结技的关卡或公会首领。不默认替换现有满技能治疗。
 - 来源：[中文公告](https://www.taptap.cn/moment/656429526909191440)、[公开图鉴](https://minislop.studio/en/watcher-of-realms/heroes/eunomia)、[Fastidious](https://fastidious.gg/heroes/eunomia)。
+
+### 伊欧沃（Iovar）
+
+伊欧沃（Iovar）为新获传说贯星射手领主，优先补至六星60级并投入技能，优先于重复射手及非刚需坦克；装备副本Ⅲ、贯星试炼先对照紫卡领主。其他传说技能材料默认保留，勒席尔、维诺玛不投。 多段物理、贯星射程与伤害增益；配装优先攻击%、接近100%暴击率、暴伤、有效攻速。实际装备和技能状态未知。来源：https://minislop.studio/en/watcher-of-realms/heroes/iovar、https://fastidious.gg/heroes/iovar

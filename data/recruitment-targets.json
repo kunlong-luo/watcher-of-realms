@@ -77,24 +77,6 @@
       ]
     },
     {
-      "id": "H05",
-      "english_name": "Iovar",
-      "chinese_search_alias": "伊奥瓦尔（译名待核实）",
-      "ownership_status": "未记录拥有，待游戏内确认",
-      "priority": "S",
-      "gap_ids": [
-        "G03"
-      ],
-      "role": "射手·贯星领主",
-      "mechanism": "阵营射程增益、单体爆发及射手协同",
-      "limitation": "领主收益依赖阵营和队伍；不假定对所有成员相同",
-      "when": "露娜瑞亚或伊莱莎提供射程后仍无法稳定通关，或需要更强领主与输出时",
-      "sources": [
-        "https://fastidious.gg/heroes/iovar",
-        "https://watcher-of-realms.fandom.com/wiki/Iovar"
-      ]
-    },
-    {
       "id": "H06",
       "english_name": "Aracha",
       "chinese_search_alias": "阿拉查（译名待核实）",
@@ -105,8 +87,8 @@
       ],
       "role": "战士·贯星领主",
       "mechanism": "贯星射程及阵营增益，自身远程战斗",
-      "limitation": "与伊奥瓦尔（Iovar，中文译名待核）有功能重叠；不等同射手型主输出",
-      "when": "紫卡贯星领主实测不足，且需要地面贯星领主时",
+      "limitation": "与已拥有的伊欧沃（Iovar）有功能重叠；不等同射手主输出",
+      "when": "伊欧沃培养后仍有地面贯星领主机制缺口才复评",
       "sources": [
         "https://fastidious.gg/heroes/aracha",
         "https://watcher-of-realms.fandom.com/wiki/Aracha"
@@ -258,7 +240,7 @@
     }
   ],
   "priority_counts": {
-    "S": 4,
+    "S": 3,
     "A": 6,
     "B": 3
   }

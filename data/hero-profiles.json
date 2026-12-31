@@ -1873,5 +1873,27 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/eunomia",
       "https://fastidious.gg/heroes/eunomia"
     ]
+  },
+  {
+    "name": "伊欧沃",
+    "english_name": "Iovar",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "射手",
+    "build_type": "领主/多段物理输出",
+    "mechanism": "贯星基础属性、普攻射程和随部署时间叠加伤害；友方射手终结技触发飞剑与防御穿透协同",
+    "modes": "装备副本Ⅲ、贯星试炼、对空竞技场优先测试；非所有首领战必选",
+    "gear": {
+      "main": "攻击%、暴伤（视双暴与攻击取舍）",
+      "sub": "暴击率接近100%、攻击%、暴伤、有效攻速",
+      "sets": "先用优质现有装备，对比灾变/灵魂束缚等适配输出套装（以游戏内套装效果为准）",
+      "artifact": "适配射手的现有输出神器，专属持有未知"
+    },
+    "artifact": "—",
+    "priority": "优先六星60级、技能；先测试取代紫卡贯星领主的收益",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/iovar",
+      "https://fastidious.gg/heroes/iovar"
+    ]
   }
 ]

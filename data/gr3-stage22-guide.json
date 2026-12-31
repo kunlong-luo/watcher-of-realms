@@ -323,5 +323,16 @@
     "https://www.allclash.com/best-build-for-tauriel-in-watcher-of-realms-gear-artifact/",
     "https://www.youtube.com/watch?v=bdjk4IgrI30"
   ],
-  "limits": "费用为未考虑减费、击杀、退费及特殊机制的理想自然恢复下限，不是敌人到达或必需部署时刻。领主重叠不直接相加。精确格子、首领路径到达时间、实际伤害倍率与敌方生命防御尚未验证。旧版视频仅为参考，未逐帧验证；不算最新版本成功案例。"
+  "limits": "费用为未考虑减费、击杀、退费及特殊机制的理想自然恢复下限，不是敌人到达或必需部署时刻。领主重叠不直接相加。精确格子、首领路径到达时间、实际伤害倍率与敌方生命防御尚未验证。旧版视频仅为参考，未逐帧验证；不算最新版本成功案例。",
+  "iovar_update": {
+    "as_of": "2027-01-01",
+    "status": "新拥有；未六星60级；培养后候选未实测",
+    "candidate": "伊欧沃",
+    "replace": "露娜瑞亚（领主席位对照；非已通关阵容）",
+    "notes": "若部署伊欧沃需重新计算费用、治疗时机和分路；原首测预算保持不变。",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/iovar",
+      "https://fastidious.gg/heroes/iovar"
+    ]
+  }
 }

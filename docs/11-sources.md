@@ -71,7 +71,7 @@
 | 卡德格里姆（Khadgrim，中文译名待核） | [1](https://fastidious.gg/heroes/khadgrim) / [2](https://wardsage.com/en/heroes/khadgrim) | 自身护盾、自我恢复/复活、相邻友军护盾与减伤 |
 | 康斯坦丝（Constance，中文译名待核） | [1](https://fastidious.gg/heroes/constance) / [2](https://wardsage.com/en/heroes/constance) | 地面治疗与范围攻击激励 |
 | 艾洛温（Elowyn，中文译名待核） | [1](https://fastidious.gg/heroes/elowyn) / [2](https://wardsage.com/en/heroes/elowyn) | 群体治疗、友方净化、场上友军回怒辅助 |
-| 伊奥瓦尔（Iovar，中文译名待核） | [1](https://fastidious.gg/heroes/iovar) / [2](https://watcher-of-realms.fandom.com/wiki/Iovar) | 阵营射程增益、单体爆发及射手协同 |
+| 伊欧沃（Iovar；已获，中文高置信映射） | [1](https://fastidious.gg/heroes/iovar) / [2](https://watcher-of-realms.fandom.com/wiki/Iovar) | 阵营射程增益、单体爆发及射手协同 |
 | 阿拉查（Aracha，中文译名待核） | [1](https://fastidious.gg/heroes/aracha) / [2](https://watcher-of-realms.fandom.com/wiki/Aracha) | 贯星射程及阵营增益，自身远程战斗 |
 | 英格丽德（Ingrid，中文译名待核） | [1](https://fastidious.gg/heroes/ingrid) / [2](https://minislop.studio/en/watcher-of-realms/heroes/ingrid) | 单体/群体模式切换、远距离输出、守望领主与仲裁阵营身份 |
 | 普雷图斯（Praetus，中文译名待核） | [1](https://fastidious.gg/heroes/praetus) / [2](https://watcher-of-realms.fandom.com/wiki/Praetus) | 仲裁领主及真伤机制 |

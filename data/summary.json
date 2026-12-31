@@ -1,20 +1,22 @@
 {
-  "records": 83,
+  "records": 84,
   "rarity": {
-    "传说": 50,
+    "传说": 51,
     "史诗": 33
   },
   "stars": {
     "6": 48,
     "5": 33,
     "1": 1,
-    "4": 1
+    "4": 1,
+    "—": 1
   },
   "level": {
     "60": 48,
     "50": 33,
     "1": 1,
-    "40": 1
+    "40": 1,
+    "—": 1
   },
   "awakening": {
     "A2": 7,
@@ -23,12 +25,12 @@
     "A5": 16,
     "A4": 3,
     "A3": 3,
-    "—": 7
+    "—": 8
   },
   "skills": {
     "满级": 41,
     "未满": 40,
-    "—": 2
+    "—": 3
   },
   "role_rows": [
     [
@@ -49,8 +51,8 @@
     ],
     [
       "射手",
-      14,
-      6,
+      15,
+      7,
       8,
       6,
       7
@@ -113,9 +115,9 @@
     ],
     [
       "贯星之箭",
-      12,
-      "露娜瑞亚、伊莱莎",
-      "塔琳、范海辛、巴耶克、伊薇·弗莱、亚琪拉、弋德莉尔、莉莉、迪奥温、布蕾妮、瓦格斯、露娜瑞亚、伊莱莎"
+      13,
+      "露娜瑞亚、伊莱莎、伊欧沃",
+      "塔琳、范海辛、巴耶克、伊薇·弗莱、亚琪拉、弋德莉尔、莉莉、迪奥温、布蕾妮、瓦格斯、露娜瑞亚、伊莱莎、伊欧沃"
     ],
     [
       "秘法会",
@@ -144,7 +146,7 @@
   ],
   "exclusive_current": 16,
   "exclusive_historical": 0,
-  "lord_records": 15,
+  "lord_records": 16,
   "ownership_review": {
     "historical": [],
     "possible_duplicate": []
@@ -153,25 +155,25 @@
     "stars": {
       "current": 83,
       "historical": 0,
-      "unknown": 0,
+      "unknown": 1,
       "approximate": 0
     },
     "level": {
       "current": 83,
       "historical": 0,
-      "unknown": 0,
+      "unknown": 1,
       "approximate": 0
     },
     "awakening": {
       "current": 76,
       "historical": 0,
-      "unknown": 7,
+      "unknown": 8,
       "approximate": 0
     },
     "skills": {
       "current": 81,
       "historical": 0,
-      "unknown": 2,
+      "unknown": 3,
       "approximate": 0
     }
   }

@@ -1,10 +1,35 @@
 # 装备筛选与管理
 
+## 当前推荐筛选码（2026-12-31核查）
+
+| 代码 | Fastidious 原始定位（2026-12-23更新） | 本账号建议 |
+| --- | --- | --- |
+| `OTkxNDY=` | Mid to Late-Game | **当前首选**：装备三本均21，准备22–24 |
+| `OTkxNDU=` | Late to End-Game | 库存成型再试 |
+| `OTkxMzc=` | 作者个人 End-Game | 暂不采用为出售标准 |
+
+来源：[Fastidious Gear Codes](https://fastidious.gg/gear-codes)。游戏 Gear Recommendation → Import，保留末尾等号。筛选码为第三方通用配置，非本账号自建，未实际导入或逐条验证规则。先关闭自动出售。
+
+### 角色专用保留原则
+
+| 英雄或类型 | 优先保留与配装 |
+| --- | --- |
+| 厄铎安（生命/护盾输出） | 生命%主属性、双暴、有效攻速/怒气；按实测调整攻击与生命 |
+| 锡樵夫、雷古拉斯（承伤与保护） | 生命%、防御%、怒气；不要求双暴；护盾覆盖按实测 |
+| 维尔娜（固定攻击间隔） | 攻击%、双暴、怒气；不因无攻速而出售 |
+| 喀美特、婕努斯（群体魔法）、多萝西（单体魔法） | 攻击%、双暴、适配攻速/怒气；暴击率接近100%而不溢出 |
+| 伊希尔卓拉（控场/群伤） | 攻击%、双暴；控制循环优先有效攻速、怒气，生存不足补生命% |
+| 勒席尔（禁疗）、马尔丽、艾（控制） | 优先有效攻速/怒气与存活；禁疗覆盖或控制循环优先于面板双暴 |
+| 别西卜（魔法易伤/聚怪） | 怒气、存活；作为输出时再提高攻击与双暴 |
+| 德洛丽丝、阿斯莱特、哈洛 | 核实增益/治疗/护盾倍率，保留攻击%、怒气、适用攻速与生存；不强制双暴 |
+
+以上是手动保留原则，并非已核验的导入码内部规则。不提供未经游戏生成的职业专属导入码。厄铎安护盾与额外伤害参考[英雄技能](https://minislop.studio/en/watcher-of-realms/heroes/aedrin)；伊希尔卓拉与勒席尔机制参考[伊希尔卓拉](https://minislop.studio/en/watcher-of-realms/heroes/ysildra)、[勒席尔](https://minislop.studio/en/watcher-of-realms/heroes/laseer)。
+
 ## 历史筛选码（来源已复核，未在账号实测）
 
 | 代码 | 原作者定位 | 当前建议 |
 | --- | --- | --- |
-| `ODE2MzU=` | Slate Level 2，装备副本第19–21关 | 当前21关阶段优先试用 |
+| `ODE2MzU=` | Slate Level 2，装备副本第19–21关 | 历史备选 |
 | `ODE2Mzk=` | Slate Level 3，装备副本第22–24关 | 突破后再评估，避免过早严格过滤 |
 
 来源：Slate《Updated Gear Recommendation Settings: What Gear Is Actually Worth Keeping》https://www.youtube.com/watch?v=eck0bji1K0M 。历史会话12月7日曾推荐两码，后因进度20关改荐 Level 2。原18类具体规则未恢复，以下仅为新增保留原则，不等于代码原始配置。

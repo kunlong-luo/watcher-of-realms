@@ -29,7 +29,7 @@
 | 喀美特 | Khamet | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | +10 | GR1、GD1、GD2、FACTION、ARENA-AOE |
 | 索拉利斯 | Solaris Skyre | 高置信候选 | 法师 | 6 | 60 | A0 | 未满 | — | GR1 |
 | 维尔娜 | Vierna | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | +13 | GR1、GD1、FACTION、ARENA-AOE |
-| 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 20 | A1 | 未满 | +16 | GR1、GD1、FACTION、ARENA-AOE |
+| 伊希尔卓拉 | Ysildra | 高置信候选 | 法师 | 6 | 60 | A1 | 未满 | +16 | GR1、GD1、FACTION、ARENA-AOE |
 | 别西卜 | Beelzebub | 高置信候选 | 法师 | 6 | 60 | A0 | 满级 | — | GR1、GD1、FACTION |
 | 塞雷菲娜 | Serephina | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | — | — |
 | 诺克图恩 | Nocturne | 高置信候选 | 法师 | 5 | 50 | A0 | 未满 | +10 | GB-DAILY、FACTION |

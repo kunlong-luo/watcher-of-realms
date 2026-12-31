@@ -15,17 +15,17 @@
       "rank": 1,
       "core": 55.8,
       "depth": 20,
-      "coverage": 10,
+      "coverage": 10.0,
       "lord": 8.8,
       "records": 16,
       "ranked_members": 16,
       "six_star_records": 11,
       "roles": [
-        "战术大师",
         "战士",
+        "战术大师",
         "射手",
-        "守护者",
         "医师",
+        "守护者",
         "法师"
       ],
       "top_five": [
@@ -43,18 +43,18 @@
       "rank": 2,
       "core": 52.1,
       "depth": 20,
-      "coverage": 10,
+      "coverage": 10.0,
       "lord": 8.8,
       "records": 21,
       "ranked_members": 21,
       "six_star_records": 13,
       "roles": [
-        "守护者",
-        "医师",
+        "战术大师",
         "射手",
         "法师",
-        "战术大师",
-        "战士"
+        "战士",
+        "守护者",
+        "医师"
       ],
       "top_five": [
         "奥格拉",
@@ -73,15 +73,15 @@
       "depth": 20,
       "coverage": 8.3,
       "lord": 7.6,
-      "records": 14,
-      "ranked_members": 14,
-      "six_star_records": 9,
+      "records": 16,
+      "ranked_members": 16,
+      "six_star_records": 11,
       "roles": [
         "战士",
-        "射手",
         "战术大师",
-        "法师",
-        "守护者"
+        "射手",
+        "守护者",
+        "法师"
       ],
       "top_five": [
         "孙悟空",
@@ -93,11 +93,37 @@
       "best_lord": "托罗多"
     },
     {
+      "faction": "秘法会",
+      "score": 80.7,
+      "rank": 4,
+      "core": 52.2,
+      "depth": 15.0,
+      "coverage": 6.7,
+      "lord": 6.8,
+      "records": 12,
+      "ranked_members": 12,
+      "six_star_records": 6,
+      "roles": [
+        "战士",
+        "战术大师",
+        "法师",
+        "医师"
+      ],
+      "top_five": [
+        "喀美特",
+        "哪吒",
+        "劳雷尔",
+        "莉莉",
+        "瓦蕾亚"
+      ],
+      "best_lord": "维诺玛"
+    },
+    {
       "faction": "贯星之箭",
       "score": 79.2,
-      "rank": 4,
-      "core": 53,
-      "depth": 15,
+      "rank": 5,
+      "core": 53.0,
+      "depth": 15.0,
       "coverage": 3.3,
       "lord": 7.9,
       "records": 12,
@@ -117,32 +143,6 @@
       "best_lord": "露娜瑞亚"
     },
     {
-      "faction": "秘法会",
-      "score": 78.2,
-      "rank": 5,
-      "core": 52.2,
-      "depth": 12.5,
-      "coverage": 6.7,
-      "lord": 6.8,
-      "records": 11,
-      "ranked_members": 11,
-      "six_star_records": 5,
-      "roles": [
-        "战士",
-        "法师",
-        "医师",
-        "战术大师"
-      ],
-      "top_five": [
-        "喀美特",
-        "哪吒",
-        "劳雷尔",
-        "莉莉",
-        "瓦蕾亚"
-      ],
-      "best_lord": "维诺玛"
-    },
-    {
       "faction": "诅咒神教",
       "score": 77.6,
       "rank": 6,
@@ -154,10 +154,10 @@
       "ranked_members": 13,
       "six_star_records": 5,
       "roles": [
-        "医师",
-        "法师",
         "战士",
-        "守护者"
+        "法师",
+        "守护者",
+        "医师"
       ],
       "top_five": [
         "哈洛",
@@ -170,27 +170,27 @@
     },
     {
       "faction": "炼狱爆破",
-      "score": 68.6,
+      "score": 73.2,
       "rank": 7,
-      "core": 45.9,
-      "depth": 10,
+      "core": 48.0,
+      "depth": 12.5,
       "coverage": 6.7,
       "lord": 6,
-      "records": 7,
-      "ranked_members": 7,
-      "six_star_records": 4,
+      "records": 8,
+      "ranked_members": 8,
+      "six_star_records": 5,
       "roles": [
-        "医师",
-        "法师",
         "战士",
-        "守护者"
+        "法师",
+        "守护者",
+        "医师"
       ],
       "top_five": [
         "德洛丽丝",
         "婕努斯",
+        "多萝西·盖尔",
         "葛雷琴",
-        "诺克图恩",
-        "亚洛特"
+        "诺克图恩"
       ],
       "best_lord": "派洛斯"
     },
@@ -206,8 +206,8 @@
       "ranked_members": 4,
       "six_star_records": 3,
       "roles": [
-        "战术大师",
-        "战士"
+        "战士",
+        "战术大师"
       ],
       "top_five": [
         "艾吉奥",
@@ -219,25 +219,26 @@
     },
     {
       "faction": "混沌征服者",
-      "score": 51.6,
+      "score": 58.3,
       "rank": 9,
-      "core": 39.3,
-      "depth": 2.5,
-      "coverage": 3.3,
+      "core": 41.8,
+      "depth": 5.0,
+      "coverage": 5.0,
       "lord": 6.5,
-      "records": 5,
-      "ranked_members": 5,
-      "six_star_records": 1,
+      "records": 6,
+      "ranked_members": 6,
+      "six_star_records": 2,
       "roles": [
         "战士",
-        "射手"
+        "射手",
+        "法师"
       ],
       "top_five": [
+        "多萝西·盖尔",
         "葛雷琴",
         "阿特洛克斯",
         "弗拉多夫",
-        "瓦格斯",
-        "刻耳柏洛斯"
+        "瓦格斯"
       ],
       "best_lord": "弗拉多夫"
     },
@@ -246,7 +247,7 @@
       "score": 17.8,
       "rank": 10,
       "core": 8.8,
-      "depth": 0,
+      "depth": 0.0,
       "coverage": 1.7,
       "lord": 7.3,
       "records": 1,

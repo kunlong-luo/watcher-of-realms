@@ -190,3 +190,8 @@
 非官方公开英雄数据：[摩尔](https://minislop.studio/en/watcher-of-realms/heroes/maul)、[布蕾妮](https://minislop.studio/en/watcher-of-realms/heroes/brienne)、[爱莉希雅](https://minislop.studio/en/watcher-of-realms/heroes/elysia)、[迪奥温](https://minislop.studio/en/watcher-of-realms/heroes/theowin)、[阿特洛克斯](https://minislop.studio/en/watcher-of-realms/heroes/atrox)、[马尔丽](https://minislop.studio/en/watcher-of-realms/heroes/marri)、[艾](https://minislop.studio/en/watcher-of-realms/heroes/ai)、[劳雷尔](https://minislop.studio/en/watcher-of-realms/heroes/laurel)。劳雷尔晋升解锁撤退回怒以游戏内天赋为准。角色技能与关卡实测分开；不能据此确定通关或当前最高收益阵容。
 
 2026-12-25（法师及领主复核）：[维尔娜技能](https://minislop.studio/en/watcher-of-realms/heroes/vierna)、[恶灵王冠](https://minislop.studio/en/watcher-of-realms/artifacts/crown-of-souls)、[奥伦领主](https://minislop.studio/en/watcher-of-realms/heroes/oren)、[爱莉希雅领主](https://minislop.studio/en/watcher-of-realms/heroes/elysia)。公开英雄机制，不等于账号实战结果。
+
+
+### 2026-12-31 绿野仙踪角色匹配及技能资料
+
+官方中文名：[官方联动前瞻（国服，仅用于名称）](https://news.17173.com/content/12252026/104155122.shtml)。国际服公开非官方图鉴：[多萝西·盖尔](https://minislop.studio/en/watcher-of-realms/heroes/dorothy-gale)、[稻草人](https://minislop.studio/en/watcher-of-realms/heroes/scarecrow)、[胆小狮](https://minislop.studio/en/watcher-of-realms/heroes/cowardly-lion)、[锡樵夫](https://minislop.studio/en/watcher-of-realms/heroes/tin-woodman)。Fastidious.gg同名图鉴交叉核对职业与天赋。资料截至本次读取；部分数据出现HeroName占位及初始怒气冲突，不视为完整正式服技能证据。国服活动日期与福利不套用于国际服；用户个人培养以明确口述为准，四名身份依活动及职业组合高置信匹配，觉醒与专属强化等级保持未知。

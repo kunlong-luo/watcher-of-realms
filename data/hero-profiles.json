@@ -1739,5 +1739,93 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/aedrin",
       "https://woroptimiser.hellhades.com/heroes/2323"
     ]
+  },
+  {
+    "name": "多萝西·盖尔",
+    "english_name": "Dorothy Gale",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "法师",
+    "build_type": "DPS",
+    "mechanism": "单体魔法输出、契约触发与友军增益；高台部署",
+    "modes": "先测试单体竞技场、首领或单体魔法缺口；四名中新技能材料优先候选；不直接替换喀美特群伤位",
+    "gear": {
+      "main": "攻击%与暴伤组合，按实际面板调整",
+      "sub": "暴击率、暴伤、攻击%、攻速；按怒气循环补充怒气",
+      "sets": "先复用现有装备，同关卡比较",
+      "artifact": "Silver Shoes；已拥有，等级待确认，不推断强化效果"
+    },
+    "artifact": "Silver Shoes；已拥有，等级待确认，不推断强化效果",
+    "priority": "先测试单体竞技场、首领或单体魔法缺口；四名中新技能材料优先候选；不直接替换喀美特群伤位",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/dorothy-gale",
+      "https://fastidious.gg/heroes/dorothy-gale"
+    ]
+  },
+  {
+    "name": "稻草人",
+    "english_name": "Scarecrow",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "地面单体魔法、毒层与毒爆；普攻可对空",
+    "modes": "公会首领或地面魔法对空缺口时优先；与现有物理战士用途有区别",
+    "gear": {
+      "main": "攻击%与暴伤组合，按实际面板调整",
+      "sub": "暴击率、暴伤、攻击%、攻速；按怒气循环补充怒气",
+      "sets": "先复用现有装备，同关卡比较",
+      "artifact": "Watcher’s Staff；已拥有，等级待确认，不推断强化效果"
+    },
+    "artifact": "Watcher’s Staff；已拥有，等级待确认，不推断强化效果",
+    "priority": "公会首领或地面魔法对空缺口时优先；与现有物理战士用途有区别",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/scarecrow",
+      "https://fastidious.gg/heroes/scarecrow"
+    ]
+  },
+  {
+    "name": "胆小狮",
+    "english_name": "Cowardly Lion",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "勇气叠层增加阻挡与普攻目标、物理群伤",
+    "modes": "已有孙悟空、哪吒、艾吉奥等，地面物理群伤不足再投技能",
+    "gear": {
+      "main": "攻击%与暴伤组合，按实际面板调整",
+      "sub": "暴击率、暴伤、攻击%、攻速；按怒气循环补充怒气",
+      "sets": "先复用现有装备，同关卡比较",
+      "artifact": "Broken Crown；已拥有，等级待确认，不推断强化效果"
+    },
+    "artifact": "Broken Crown；已拥有，等级待确认，不推断强化效果",
+    "priority": "已有孙悟空、哪吒、艾吉奥等，地面物理群伤不足再投技能",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/cowardly-lion",
+      "https://fastidious.gg/heroes/cowardly-lion"
+    ]
+  },
+  {
+    "name": "锡樵夫",
+    "english_name": "Tin Woodman",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "守护者",
+    "build_type": "坦克",
+    "mechanism": "高生命承伤、自愈、邻近友军护盾与保命；A1邻近群伤减免需实际觉醒",
+    "modes": "神器材料副本第23关先测保护；护盾覆盖不足时可提至优先，觉醒未知不视为A1",
+    "gear": {
+      "main": "生命%、防御%、怒气，先测保护覆盖",
+      "sub": "生存、怒气、攻速按技能循环比较",
+      "sets": "先复用现有装备，同关卡比较",
+      "artifact": "Red Ribbon；已拥有，等级待确认，不推断强化效果"
+    },
+    "artifact": "Red Ribbon；已拥有，等级待确认，不推断强化效果",
+    "priority": "神器材料副本第23关先测保护；护盾覆盖不足时可提至优先，觉醒未知不视为A1",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/tin-woodman",
+      "https://fastidious.gg/heroes/tin-woodman"
+    ]
   }
 ]

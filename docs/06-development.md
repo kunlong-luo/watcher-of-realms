@@ -48,3 +48,7 @@
 伊希尔卓拉已满；厄铎安优先试测，玛格达、稻草人以现有装备测试地面输出或对空，再择一投入；勒席尔仅保留现有禁疗技能，不投入技能材料（玛格达、尤诺米娅技能未知）；锡樵夫与阿斯莱特仅当保护不足优先。多萝西单体、胆小狮物理群伤按独立需求投资。升星材料暂留，爱莉希雅五星先测地面对空、摩尔/布蕾妮按群伤或费用缺口选择。详见[装备筛选与管理](07-equipment.md)。
 
 尤诺米娅六星60级：先借用攻击、有效攻速、怒气/生命装备，测试弹射治疗、驱散及两次终结技后的攻速增益；若显著提高存活及长战输出，再确认技能状态后投入，暂不挤占主坦装备资源。
+
+**高性价比补充（2027-01-01）：** 玛格达先核对技能状态，若未满且范围增伤/穿透有实际收益，可优先；艾瑞斯A1六星未满，适合地面魔法及大招对空、敌方减伤；特薇拉A1六星未满，适合长战首领；托罗多A1先用领主与装备，实际复活/承伤不足再投技能。维诺玛、露娜瑞亚优先零额外技能成本测试领主；派洛斯一星先试领主，逐步使用紫卡资源提高实战集火/易伤；劳雷尔A5满技能保留五星回怒用途。勒席尔不投入技能。以上为实测候选，非通关记录。
+
+机制参考：[玛格达](https://minislop.studio/en/watcher-of-realms/heroes/magda)、[艾瑞斯](https://minislop.studio/en/watcher-of-realms/heroes/aeris)、[特薇拉](https://minislop.studio/en/watcher-of-realms/heroes/twyla)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)、[维诺玛](https://minislop.studio/en/watcher-of-realms/heroes/venoma)、[露娜瑞亚](https://minislop.studio/en/watcher-of-realms/heroes/luneria)、[派洛斯](https://minislop.studio/en/watcher-of-realms/heroes/pyros)。

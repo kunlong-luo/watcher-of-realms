@@ -278,3 +278,7 @@
 装备码：Fastidious 2026-12-23版 `OTkxNDY=` 当前首选，`OTkxNDU=`、`OTkxMzc=` 暂缓。见[筛选与角色保留规则](07-equipment.md)。未实测；生命、防御及特殊辅助装备手动保留，关闭自动出售。
 
 2027-01-01 最新决策：用户明确不培养勒席尔技能，保持现有未满技能，仅利用禁疗。奥格拉/埃索尔德/梅利尔优先装备；厄铎安为非坦克技能首测候选，地面对空不足则稻草人，防护缺口仍存在则锡樵夫。此为按当前账号推导的条件式建议，尚无通关实测。
+
+**高性价比补充（2027-01-01）：** 玛格达先核对技能状态，若未满且范围增伤/穿透有实际收益，可优先；艾瑞斯A1六星未满，适合地面魔法及大招对空、敌方减伤；特薇拉A1六星未满，适合长战首领；托罗多A1先用领主与装备，实际复活/承伤不足再投技能。维诺玛、露娜瑞亚优先零额外技能成本测试领主；派洛斯一星先试领主，逐步使用紫卡资源提高实战集火/易伤；劳雷尔A5满技能保留五星回怒用途。勒席尔不投入技能。以上为实测候选，非通关记录。
+
+机制参考：[玛格达](https://minislop.studio/en/watcher-of-realms/heroes/magda)、[艾瑞斯](https://minislop.studio/en/watcher-of-realms/heroes/aeris)、[特薇拉](https://minislop.studio/en/watcher-of-realms/heroes/twyla)、[托罗多](https://minislop.studio/en/watcher-of-realms/heroes/torodor)、[维诺玛](https://minislop.studio/en/watcher-of-realms/heroes/venoma)、[露娜瑞亚](https://minislop.studio/en/watcher-of-realms/heroes/luneria)、[派洛斯](https://minislop.studio/en/watcher-of-realms/heroes/pyros)。

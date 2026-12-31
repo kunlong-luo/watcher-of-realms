@@ -537,7 +537,56 @@
       "eunomia": "六星60级，技能、觉醒、专属未知；先试弹射治疗、驱散、二次终结技后攻速永久化；优先攻击、适用攻速/怒气、治疗和生存，长战对比现有治疗，不默认投入金卡水晶。",
       "user_excluded_skill_investment": "用户明确不培养勒席尔技能；保留六星60级及现有未满技能，禁疗仅通过装备和释放时机优化。"
     },
-    "latest_skill_update": "2027-01-01 用户确认冰女技能满了，结合此前伊希尔卓拉剩2颗星按伊希尔卓拉满技能入档；满技能41、未满40、未知2。"
+    "latest_skill_update": "2027-01-01 用户确认冰女技能满了，结合此前伊希尔卓拉剩2颗星按伊希尔卓拉满技能入档；满技能41、未满40、未知2。",
+    "value_candidates_review": {
+      "date": "2027-01-01",
+      "basis": "账号83英雄、48六星、41满技能；非通用排名，未经本账号实测",
+      "legendary_skill_candidates": [
+        {
+          "hero": "玛格达",
+          "condition": "技能状态未知；若未满且范围增伤、穿透实测有效，优先于单纯新增输出",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/magda"
+        },
+        {
+          "hero": "艾瑞斯",
+          "condition": "六星A1未满；神器23地面魔法/大招对空与减伤，和稻草人对比",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/aeris"
+        },
+        {
+          "hero": "特薇拉",
+          "condition": "六星A1未满；长时间首领战单体输出与穿透",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/twyla"
+        },
+        {
+          "hero": "托罗多",
+          "condition": "六星A1未满；优先用领主与装备，实际复活/承伤需求再补技能",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/torodor"
+        }
+      ],
+      "low_cost": [
+        {
+          "hero": "维诺玛",
+          "condition": "五星50级A0；先试领主席位，秘法技能消耗降低25%、全体首次部署怒气增加30%；不为领主效果升级技能",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/venoma"
+        },
+        {
+          "hero": "露娜瑞亚",
+          "condition": "五星50级A2；领主扩射程，装备III先试，不为领主升星",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/luneria"
+        },
+        {
+          "hero": "派洛斯",
+          "condition": "一星1级A0；先试领主，需部署释放终结技发挥集火易伤及阵营穿透；仅按实际效果用紫卡资源逐步升级",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/pyros"
+        },
+        {
+          "hero": "劳雷尔",
+          "condition": "五星50级A5满技能；核对晋升5后撤退回怒，现有技能与装备优先",
+          "source": "https://minislop.studio/en/watcher-of-realms/heroes/laurel"
+        }
+      ],
+      "limits": "玛格达技能未知，不视为未满；艾瑞斯仅大招期间对空；勒席尔技能明确不投资；厄铎安仍为非坦克首测候选，按实际卡点与玛格达、艾瑞斯比较，不预设唯一最佳。"
+    }
   },
   "next_promotion": {
     "priority": "暂保留升星材料；神器23地面对空不足则优先测试爱莉希雅；GR1禁疗不足则优先测试勒席尔；摩尔仅GR3群伤缺口实测获益才升",

@@ -93,9 +93,35 @@
       "best_lord": "托罗多"
     },
     {
+      "faction": "诅咒神教",
+      "score": 82.6,
+      "rank": 4,
+      "core": 51.1,
+      "depth": 17.5,
+      "coverage": 6.7,
+      "lord": 7.3,
+      "records": 14,
+      "ranked_members": 14,
+      "six_star_records": 7,
+      "roles": [
+        "战士",
+        "法师",
+        "守护者",
+        "医师"
+      ],
+      "top_five": [
+        "哈洛",
+        "维尔娜",
+        "别西卜",
+        "罗莎莉娅",
+        "贪婪"
+      ],
+      "best_lord": "阿比祖"
+    },
+    {
       "faction": "秘法会",
       "score": 80.7,
-      "rank": 4,
+      "rank": 5,
       "core": 52.2,
       "depth": 15.0,
       "coverage": 6.7,
@@ -117,32 +143,6 @@
         "瓦蕾亚"
       ],
       "best_lord": "维诺玛"
-    },
-    {
-      "faction": "诅咒神教",
-      "score": 80.1,
-      "rank": 5,
-      "core": 51.1,
-      "depth": 15.0,
-      "coverage": 6.7,
-      "lord": 7.3,
-      "records": 13,
-      "ranked_members": 13,
-      "six_star_records": 6,
-      "roles": [
-        "战士",
-        "法师",
-        "守护者",
-        "医师"
-      ],
-      "top_five": [
-        "哈洛",
-        "维尔娜",
-        "别西卜",
-        "罗莎莉娅",
-        "贪婪"
-      ],
-      "best_lord": "阿比祖"
     },
     {
       "faction": "贯星之箭",

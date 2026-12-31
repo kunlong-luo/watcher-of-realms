@@ -87,5 +87,6 @@
 | 稻草人 | Scarecrow | 高置信候选 | 战士 | 6 | 60 | — | 未满 | 已拥有（等级待确认） | — |
 | 胆小狮 | Cowardly Lion | 高置信候选 | 战士 | 6 | 60 | — | 未满 | 已拥有（等级待确认） | — |
 | 锡樵夫 | Tin Woodman | 高置信候选 | 守护者 | 6 | 60 | — | 未满 | 已拥有（等级待确认） | — |
+| 玛格达 | Magda | 高置信候选 | 战士 | 6 | 60 | — | — | — | — |
 
 [主名录](02-heroes.md) · [专项攻略](13-hero-profiles.md) · [副本攻略](16-raid-progression.md) · [其他玩法](17-guild-faction-arena.md)

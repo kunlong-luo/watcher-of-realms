@@ -195,3 +195,6 @@
 ### 2026-12-31 绿野仙踪角色匹配及技能资料
 
 官方中文名：[官方联动前瞻（国服，仅用于名称）](https://news.17173.com/content/12252026/104155122.shtml)。国际服公开非官方图鉴：[多萝西·盖尔](https://minislop.studio/en/watcher-of-realms/heroes/dorothy-gale)、[稻草人](https://minislop.studio/en/watcher-of-realms/heroes/scarecrow)、[胆小狮](https://minislop.studio/en/watcher-of-realms/heroes/cowardly-lion)、[锡樵夫](https://minislop.studio/en/watcher-of-realms/heroes/tin-woodman)。Fastidious.gg同名图鉴交叉核对职业与天赋。资料截至本次读取；部分数据出现HeroName占位及初始怒气冲突，不视为完整正式服技能证据。国服活动日期与福利不套用于国际服；用户个人培养以明确口述为准，四名身份依活动及职业组合高置信匹配，觉醒与专属强化等级保持未知。
+
+
+2026-12-31 玛格达新增：用户确认持有六星60级；[官方公告中文名](https://news.17173.com/content/11142026/154106588.shtml)、[国际服公开图鉴](https://minislop.studio/en/watcher-of-realms/heroes/magda)、[Fastidious](https://fastidious.gg/heroes/magda)核对Magda、传说诅咒战士；公开技能不作为用户已满技能、觉醒或专属持有证据。

@@ -1827,5 +1827,28 @@
       "https://minislop.studio/en/watcher-of-realms/heroes/tin-woodman",
       "https://fastidious.gg/heroes/tin-woodman"
     ]
+  },
+  {
+    "name": "玛格达",
+    "english_name": "Magda",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "战士",
+    "build_type": "DPS",
+    "mechanism": "地面魔法群伤、多段普攻、击退；自身、相邻及攻击范围内友军增伤与穿透，实际数值以技能页为准；不默认对空",
+    "modes": "装备副本Ⅰ、需地面魔法群伤或辅助增伤的候选；未实测",
+    "gear": {
+      "main": "攻击%与暴伤组合，按实际面板比较",
+      "sub": "暴击率、暴伤、攻击%、攻速；按技能循环补怒气，生存不足补生命",
+      "sets": "先复用现有输出装备，同关卡比较",
+      "artifact": "专属拥有情况未确认；使用现有适配战士神器"
+    },
+    "artifact": "专属未确认",
+    "priority": "已六星60级，不投升星和经验；先用现有装备测试地面魔法群伤及辅助收益，技能状态未确认前不计入满技能或未满名单",
+    "sources": [
+      "https://minislop.studio/en/watcher-of-realms/heroes/magda",
+      "https://fastidious.gg/heroes/magda",
+      "https://news.17173.com/content/11142026/154106588.shtml"
+    ]
   }
 ]

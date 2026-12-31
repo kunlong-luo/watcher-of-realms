@@ -121,3 +121,5 @@
 - [非官方英雄资料](https://minislop.studio/en/watcher-of-realms/heroes/hollow)
 - [非官方英雄资料](https://minislop.studio/en/watcher-of-realms/heroes/olague)
 - [维尔娜专属满级资料，非账号+13数值](https://worindex.com/hero.php?h=vierna&m=artifact-material-raid%2Carena-aoe-dps%2Carena-single-target-dps%2Cerisdelle-of-dawn%2Ctitanic-ruins-matrix-i-bulwark-form)
+
+2027-01-01 用户决策：勒席尔不投入技能材料；仅用现有技能、回怒装备和释放时机验证禁疗覆盖。

@@ -631,7 +631,7 @@
       "artifact": "魔法输出或循环类；确保能覆盖关键治疗窗口"
     },
     "artifact": "同职业循环或魔法输出神器",
-    "priority": "已六星60级，移出升星与经验名单；先测禁疗覆盖，再按循环缺口投入技能或回怒",
+    "priority": "六星60级；用户明确不培养技能，保持未满状态；现有禁疗技能配回怒装备和释放时机。",
     "sources": [
       "https://worindex.com/",
       "https://fastidious.gg/heroes",

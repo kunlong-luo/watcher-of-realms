@@ -140,3 +140,5 @@
 - [来源17](https://watcher-of-realms.fandom.com/wiki/Beginner%27s_Guide)
 - [来源18](https://www.youtube.com/watch?v=OrHg5JJq-_A)
 - [来源19](https://www.youtube.com/watch?v=yKSNeZ4xFVI)
+
+2027-01-01 用户决策：勒席尔不投入技能材料；仅用现有技能、回怒装备和释放时机验证禁疗覆盖。

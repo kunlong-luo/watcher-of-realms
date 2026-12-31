@@ -1850,5 +1850,28 @@
       "https://fastidious.gg/heroes/magda",
       "https://news.17173.com/content/11142026/154106588.shtml"
     ]
+  },
+  {
+    "name": "尤诺米娅",
+    "english_name": "Eunomia",
+    "identity_status": "高置信候选",
+    "profile_status": "有专项资料",
+    "role_snapshot": "医师",
+    "build_type": "辅助",
+    "mechanism": "攻击倍率治疗、弹射治疗；周期驱散，终结技扩大驱散覆盖、缩短间隔；范围友军攻速增益，第二次终结技后永久化（以实际技能状态为准）",
+    "modes": "装备副本Ⅱ、装备地下城、巨龙遗迹或其他能持续站场开两次终结技的场景；对比哈洛、艾尔莉丝、米丹，未实测",
+    "gear": {
+      "main": "攻击%与攻击%/生命%组合，优先存活和治疗",
+      "sub": "有效攻速、怒气恢复、治疗效果、攻击%、生命%；不要求双暴",
+      "sets": "治疗、回怒或生存套；先复用现有装备",
+      "artifact": "专属未确认；采用现有适配医师神器"
+    },
+    "artifact": "专属未确认",
+    "priority": "六星60级，无需升星或经验；先用现有技能试治疗、驱散与攻速增益，确认技能状态再分配金卡水晶",
+    "sources": [
+      "https://www.taptap.cn/moment/656429526909191440",
+      "https://minislop.studio/en/watcher-of-realms/heroes/eunomia",
+      "https://fastidious.gg/heroes/eunomia"
+    ]
   }
 ]

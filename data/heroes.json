@@ -1228,5 +1228,20 @@
     "notes": "2026-12-31 用户新增马格达，六星60级；依官方中文名统一为玛格达 Magda（复仇之魂）；技能、觉醒及专属未确认，不沿用原英雄未满或A0约定",
     "classification_evidence": "官方中文公告及国际服公开图鉴交叉核对：传说战士、诅咒神教、魔法群伤，非领主",
     "ownership_evidence": "现有档案记录"
+  },
+  {
+    "name": "尤诺米娅",
+    "rarity": "传说",
+    "stars": "6",
+    "level": "60",
+    "awakening": "—",
+    "skills": "—",
+    "exclusive_artifact": "—",
+    "role": "医师",
+    "factions": "至高仲裁者、守望者小队",
+    "lord_of": "—",
+    "notes": "2026-12-31 用户确认新增治疗英雄尤糯米亚，六星60级；官方中文名尤诺米娅（Eunomia，神圣治愈者）；技能、觉醒和专属未确认。",
+    "classification_evidence": "国服官方活动公告核名，国际服公开图鉴交叉核对传说医师、双阵营、非领主",
+    "ownership_evidence": "用户确认持有六星60级"
   }
 ]

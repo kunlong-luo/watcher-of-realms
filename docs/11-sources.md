@@ -198,3 +198,5 @@
 
 
 2026-12-31 玛格达新增：用户确认持有六星60级；[官方公告中文名](https://news.17173.com/content/11142026/154106588.shtml)、[国际服公开图鉴](https://minislop.studio/en/watcher-of-realms/heroes/magda)、[Fastidious](https://fastidious.gg/heroes/magda)核对Magda、传说诅咒战士；公开技能不作为用户已满技能、觉醒或专属持有证据。
+
+2026-12-31 尤诺米娅新增：[官方中文公告](https://www.taptap.cn/moment/656429526909191440)、[国际服图鉴](https://minislop.studio/en/watcher-of-realms/heroes/eunomia)、[Fastidious](https://fastidious.gg/heroes/eunomia)，用户确认六星60级；未确认技能、觉醒、专属，公开机制不作为实际培养证据。

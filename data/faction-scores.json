@@ -17,9 +17,9 @@
       "depth": 20,
       "coverage": 10.0,
       "lord": 8.8,
-      "records": 16,
-      "ranked_members": 16,
-      "six_star_records": 11,
+      "records": 17,
+      "ranked_members": 17,
+      "six_star_records": 12,
       "roles": [
         "战士",
         "战术大师",
@@ -196,24 +196,26 @@
     },
     {
       "faction": "至高仲裁者",
-      "score": 60.1,
+      "score": 72.9,
       "rank": 8,
-      "core": 40.7,
-      "depth": 7.5,
-      "coverage": 3.3,
+      "core": 49.3,
+      "depth": 10.0,
+      "coverage": 5.0,
       "lord": 8.6,
-      "records": 4,
-      "ranked_members": 4,
-      "six_star_records": 3,
+      "records": 5,
+      "ranked_members": 5,
+      "six_star_records": 4,
       "roles": [
         "战士",
-        "战术大师"
+        "战术大师",
+        "医师"
       ],
       "top_five": [
         "艾吉奥",
         "奥伦",
         "瓦蕾亚",
-        "爱莉希雅"
+        "爱莉希雅",
+        "尤诺米娅"
       ],
       "best_lord": "奥伦"
     },

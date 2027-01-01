@@ -438,5 +438,12 @@
     ],
     "replacement": "菈雅替换劳雷尔，保留两名领主与其余六名实战成员；实际站位治疗范围游戏内核对",
     "source": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
+  },
+  "game_observation": {
+    "as_of": "2027-01-01",
+    "user_confirmed": "本关没有飞行敌人",
+    "database_discrepancy": "原数据库26个 Airborne 标签、4条 Air 路线保留为来源字段，不能作为实战飞行/对空要求",
+    "recommendation": "不配置专门对空射手；双治疗、魔法群攻、控场、禁疗优先；若小怪推进过快，伊希尔卓拉对照婕努斯",
+    "status": "未通关，具体失败原因未知"
   }
 }

@@ -473,5 +473,13 @@
       "natural_rage": 14,
       "status": "已达到建议试测区间，优先实战；未通关验证"
     }
+  },
+  "retest_after_gear": {
+    "as_of": "2027-01-01",
+    "reported_result": "仍未通关",
+    "failure_detail": "具体波次及血量变化未知",
+    "condition": "队友存活且伤害不足才用贪婪替换菈雅；否则保留双治疗",
+    "new_candidate": "贪婪",
+    "status": "未实测"
   }
 }

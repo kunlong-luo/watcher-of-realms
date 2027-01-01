@@ -414,5 +414,29 @@
     ],
     "app_source": "https://apps.apple.com/us/app/watcher-of-realms-us/id6741674823",
     "stage_source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22"
+  },
+  "followup_trial": {
+    "as_of": "2027-01-01",
+    "reported_result": "原方案未通关",
+    "failure_detail": "未知",
+    "status": "双治疗候选未实测",
+    "members": [
+      "维诺玛",
+      "阿比祖",
+      "婕努斯",
+      "喀美特",
+      "维尔娜",
+      "勒席尔",
+      "别西卜",
+      "德洛丽丝",
+      "哈洛",
+      "菈雅"
+    ],
+    "active_healers": [
+      "哈洛",
+      "菈雅"
+    ],
+    "replacement": "菈雅替换劳雷尔，保留两名领主与其余六名实战成员；实际站位治疗范围游戏内核对",
+    "source": "https://minislop.studio/en/watcher-of-realms/heroes/laya"
   }
 }

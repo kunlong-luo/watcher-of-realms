@@ -445,5 +445,19 @@
     "database_discrepancy": "原数据库26个 Airborne 标签、4条 Air 路线保留为来源字段，不能作为实战飞行/对空要求",
     "recommendation": "不配置专门对空射手；双治疗、魔法群攻、控场、禁疗优先；若小怪推进过快，伊希尔卓拉对照婕努斯",
     "status": "未通关，具体失败原因未知"
+  },
+  "gear_diagnosis": {
+    "as_of": "2027-01-01",
+    "user_report": "怪物打不死，装备均一键配置",
+    "prior_panel": {
+      "as_of": "2026-12-14",
+      "name": "喀美特",
+      "attack": 11823,
+      "crit_rate_pct": 95.5,
+      "crit_damage_pct": 375
+    },
+    "test": "优先手动交换喀美特2–3件攻击%主属性饰品；尝试16000–18000攻击、95–100%暴击、250%+暴伤，非硬门槛；保持其余阵容与技能时机，记录同关伤害、漏怪、回血。",
+    "limits": "当前装备面板未知，伤害计算公式及怪物魔抗未核实，不能保证通关。",
+    "source": "https://fastidious.gg/heroes/khamet"
   }
 }

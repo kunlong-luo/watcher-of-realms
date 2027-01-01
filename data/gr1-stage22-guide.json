@@ -400,5 +400,19 @@
     "https://www.youtube.com/watch?v=OrHg5JJq-_A",
     "https://www.youtube.com/watch?v=yKSNeZ4xFVI"
   ],
-  "limits": "未验证真实站位、到达时间、图腾是否可攻击、敌方防御/生命/治疗具体数值及同名激励叠加。费用表仅自然恢复下限，未计额外产费、减费、返还。旧视频仅检索到标题/描述，未观看完整战斗，不算当前正式服L5证据。"
+  "limits": "未验证真实站位、到达时间、图腾是否可攻击、敌方防御/生命/治疗具体数值及同名激励叠加。费用表仅自然恢复下限，未计额外产费、减费、返还。旧视频仅检索到标题/描述，未观看完整战斗，不算当前正式服L5证据。",
+  "version_recheck": {
+    "as_of": "2027-01-01",
+    "application_version": "1.6.62.865.1",
+    "release_date": "2026-12-22",
+    "stage_data_version": "1.6.62.865.1",
+    "export_date": "2026-12-24",
+    "match": "版本号一致；关卡数据库非官方，未登录用户游戏核验，未实测",
+    "confirmed": [
+      "63敌人（26飞行）、30初始费、+1/s、10人编队、8人部署",
+      "首领00:20刷新；最终飞行敌人03:49刷新；首领治疗周围敌人"
+    ],
+    "app_source": "https://apps.apple.com/us/app/watcher-of-realms-us/id6741674823",
+    "stage_source": "https://minislop.studio/en/watcher-of-realms/stages/gear-raid-1/stage-22"
+  }
 }

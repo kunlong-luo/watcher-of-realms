@@ -481,5 +481,13 @@
     "condition": "队友存活且伤害不足才用贪婪替换菈雅；否则保留双治疗",
     "new_candidate": "贪婪",
     "status": "未实测"
+  },
+  "latest_battle_report": {
+    "as_of": "2027-01-01",
+    "result": "失败",
+    "kills": 8,
+    "used_lineup": "未明确",
+    "diagnosis": "不明；前序推荐未通过验证",
+    "recommendation": "暂停并转攻装备Ⅲ22"
   }
 }

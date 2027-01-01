@@ -291,7 +291,7 @@
       "three_piece": "Infernal Roar / Ageless Wrath",
       "stats": "攻击%优先，暴击95–100%，暴伤与有效攻速",
       "artifact": "法老王之冠 +10",
-      "note": "当前攻击11,823、暴伤375%；试把部分暴伤主属性换攻击%，比较相同禁疗窗口伤害。"
+      "note": "2026-12-14历史面板攻击11,823/暴伤375%；2027-01-01更新攻击17,086、暴击107.7%、暴伤338%、攻速464、怒气恢复5%。优先保持新装复测。"
     },
     {
       "name": "维尔娜",
@@ -458,6 +458,20 @@
     },
     "test": "优先手动交换喀美特2–3件攻击%主属性饰品；尝试16000–18000攻击、95–100%暴击、250%+暴伤，非硬门槛；保持其余阵容与技能时机，记录同关伤害、漏怪、回血。",
     "limits": "当前装备面板未知，伤害计算公式及怪物魔抗未核实，不能保证通关。",
-    "source": "https://fastidious.gg/heroes/khamet"
+    "source": "https://fastidious.gg/heroes/khamet",
+    "updated_panel": {
+      "as_of": "2027-01-01",
+      "battle_power": 87414,
+      "hp": 21192,
+      "attack": 17086,
+      "defense": 1254,
+      "attack_speed": 464,
+      "crit_rate_pct": 107.7,
+      "crit_damage_pct": 338,
+      "healing_effect": 0,
+      "rage_regen_pct": 5,
+      "natural_rage": 14,
+      "status": "已达到建议试测区间，优先实战；未通关验证"
+    }
   }
 }

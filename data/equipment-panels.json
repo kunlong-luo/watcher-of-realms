@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-14",
-  "scope": "截图对应的面板快照；基础与额外加成分别记录，总值为二者相加。未显示的晋升、具体套装、佩戴神器不推断；攻速为游戏面板数值而非百分比。暴击率保留原始面板数值，包括超过100%的情况。",
+  "as_of": "2027-01-01",
+  "scope": "截图对应的面板快照；基础与额外加成分别记录，总值为二者相加。未显示的晋升、具体套装、佩戴神器不推断；攻速为游戏面板数值而非百分比。暴击率保留原始面板数值，包括超过100%的情况。 最新喀美特截图未显示装备强化等级，五件具体强化值均为空；旧装备面板保留于Git历史。",
   "records": [
     {
       "name": "艾吉奥",
@@ -900,13 +900,13 @@
     },
     {
       "name": "喀美特",
-      "as_of": "2026-12-14",
+      "as_of": "2027-01-01",
       "source": {
         "type": "用户装备面板截图",
-        "filename": "IMG_3716.jpeg",
+        "filename": "IMG_4577.jpeg",
         "image_stored_in_repo": false
       },
-      "battle_power": 71939,
+      "battle_power": 87414,
       "base": {
         "hp": 10874,
         "attack": 4633,
@@ -919,40 +919,47 @@
         "natural_rage": 14
       },
       "bonus": {
-        "hp": 8157,
-        "attack": 7190,
-        "defense": 509,
-        "attack_speed": 214,
-        "crit_rate_pct": 95.5,
-        "crit_damage_pct": 225,
+        "hp": 10318,
+        "attack": 12453,
+        "defense": 503,
+        "attack_speed": 364,
+        "crit_rate_pct": 107.7,
+        "crit_damage_pct": 188,
         "healing_effect": 0,
-        "rage_regen_pct": 14,
+        "rage_regen_pct": 5,
         "natural_rage": 0
       },
       "total": {
-        "hp": 19031,
-        "attack": 11823,
-        "defense": 1260,
-        "attack_speed": 314,
-        "crit_rate_pct": 95.5,
-        "crit_damage_pct": 375,
+        "hp": 21192,
+        "attack": 17086,
+        "defense": 1254,
+        "attack_speed": 464,
+        "crit_rate_pct": 107.7,
+        "crit_damage_pct": 338,
         "healing_effect": 0,
-        "rage_regen_pct": 14,
+        "rage_regen_pct": 5,
         "natural_rage": 14
       },
       "gear": {
         "enhancement_levels": [
-          16,
-          16,
-          16,
-          16,
-          16
+          null,
+          null,
+          null,
+          null,
+          null
         ],
         "set_names": null,
         "individual_main_stats": null
       },
       "promotion": null,
-      "equipped_artifact": null
+      "equipped_artifact": null,
+      "observed_extra": {
+        "magic_resistance": 2272,
+        "cost": 19,
+        "block": 1,
+        "redeploy_seconds": 60,
+        "attack_interval_seconds": 1.3
+      }
     }
   ]
 }

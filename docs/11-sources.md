@@ -200,3 +200,11 @@
 2026-12-31 玛格达新增：用户确认持有六星60级；[官方公告中文名](https://news.17173.com/content/11142026/154106588.shtml)、[国际服公开图鉴](https://minislop.studio/en/watcher-of-realms/heroes/magda)、[Fastidious](https://fastidious.gg/heroes/magda)核对Magda、传说诅咒战士；公开技能不作为用户已满技能、觉醒或专属持有证据。
 
 2026-12-31 尤诺米娅新增：[官方中文公告](https://www.taptap.cn/moment/656429526909191440)、[国际服图鉴](https://minislop.studio/en/watcher-of-realms/heroes/eunomia)、[Fastidious](https://fastidious.gg/heroes/eunomia)，用户确认六星60级；未确认技能、觉醒、专属，公开机制不作为实际培养证据。
+
+## 2027-01-01 装备副本Ⅰ第22关补充
+
+**2027-01-01 最新复核：** 已确认仅击杀8个，旧编队不再作为默认首测；暂停盲试。新对照（未实测）：维诺玛、阿比祖仅领主席位；玛格达、别西卜、喀美特、维尔娜、勒席尔、德洛丽丝、哈洛、菈雅。玛格达六星60级，技能、觉醒未知，暂不投入水晶。用户确认无飞行，按实际地面敌人处理。历史国服攻略不是当前国际服同配置通关证据。
+
+- [2025-06-12 国服第22–24关图文攻略](https://www.taptap.cn/moment/681820785450419592)：推荐玛格达+别西卜；原作者配有碧翠丝、树奶等，与账号配置不同，未核到本账号相近练度的当前国际服完整通关。
+- [国际服同版本英雄图鉴](https://minislop.studio/en/watcher-of-realms/heroes/magda)：玛格达20费地面魔法战士，向前2格、相邻与攻击范围内增益、终结技触发击退。技能来源非官方，游戏内为准；满技能收益不得视为当前已解锁。
+- [技能数值参考](https://worindex.com/hero.php?h=magda&m=artifact-material-raid,gear-raid-i,arena-aoe-dps)：基础穿透/伤害增益各10%，相应技能满级为15%/20%。
